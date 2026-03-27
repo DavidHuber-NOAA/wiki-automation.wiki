@@ -1,3 +1,38 @@
+## March 26, 2026
+_Thursday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4711](https://github.com/NOAA-EMC/global-workflow/pull/4711) | global-workflow | Fix the meta gempak job so it can run in production mode | 🟢 Open |
+| [#4667](https://github.com/NOAA-EMC/global-workflow/pull/4667) | global-workflow | Do not `module reset` or load prod_util when running ecflow | 🟢 Open |
+
+### 🐛 Issues
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4718](https://github.com/NOAA-EMC/global-workflow/issues/4718) | global-workflow | Remove unused GSI-monitor code | 🟢 Open |
+| [#4717](https://github.com/NOAA-EMC/global-workflow/issues/4717) | global-workflow | Use MOM6 logs to trigger ocean post-processing jobs `GFS V17` | 🟢 Open |
+| [#14](https://github.com/NCO-HPC/prod_util/issues/14) | prod_util | Add a few useful general utilities from the global workflow | 🟢 Open |
+| [#4686](https://github.com/NOAA-EMC/global-workflow/issues/4686) | global-workflow | Make postamble.sh a script instead of a function and trap it in each J-Job | 🟢 Open |
+| [#4685](https://github.com/NOAA-EMC/global-workflow/issues/4685) | global-workflow | Make set_data_dir.sh a script instead of function and call it as needed | ✅ Closed |
+| [#4683](https://github.com/NOAA-EMC/global-workflow/issues/4683) | global-workflow | Make set_trace.sh a script instead of function and call it as needed | ✅ Closed |
+| [#4567](https://github.com/NOAA-EMC/global-workflow/issues/4567) | global-workflow | Remove UKMET and ECMWF GEMPAK references/scripts from the workflow `GFS V17` | 🟢 Open |
+| [#4550](https://github.com/NOAA-EMC/global-workflow/issues/4550) | global-workflow | Explicitly source config files and .env files in J-Jobs `ee2` `GFS V17` `GCAFS V1` | 🟢 Open |
+| [#4549](https://github.com/NOAA-EMC/global-workflow/issues/4549) | global-workflow | Reference ush/ scripts as needed instead of sourcing `jjob_shell_setup.sh` `ee2` `GFS V17` `GCAFS V1` | 🟢 Open |
+| [#4547](https://github.com/NOAA-EMC/global-workflow/issues/4547) | global-workflow | Extract the contents of the jjob_header.sh and preamble.sh scripts and sub-scripts and use only the appropriate parts as needed `Epic` `ee2` `GFS V16` `GCAFS V1` | 🟢 Open |
+| [#4546](https://github.com/NOAA-EMC/global-workflow/issues/4546) | global-workflow | EE2 Updates For GCAFS v1 and GFS v17 `Epic` `ee2` `GFS V17` `GCAFS V1` | 🟢 Open |
+| [#4436](https://github.com/NOAA-EMC/global-workflow/issues/4436) | global-workflow | gfs_gempakmeta job fails when run in production-like method `ee2` `GFS V17` `ecflow` | 🟢 Open |
+
+### 🌿 Branch Work
+| Branch | Work Commits |
+|--------|--------------|
+| `global-workflow/feature/realtime_meta` | Fix pycodestyle · Change ! -f to -f poescript |
+
+
+### 💾 Work Summary
+Today, I focused on improving the code quality in the `global-workflow/feature/realtime_meta` branch by fixing pycodestyle issues and updating the conditional logic from `! -f` to `-f` in the poescript component. These changes were aimed at ensuring better adherence to coding standards and enhancing the functionality of the feature I'm developing. While there were no pull requests or commits on PR branches today, I made significant progress on refining this feature in preparation for future integration.
+
+---
 ## March 25, 2026
 _Wednesday_
 
