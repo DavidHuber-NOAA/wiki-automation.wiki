@@ -1,5 +1,8 @@
 # Progress Report, workflow for operational GEFS
 
+- **February 2026**: This month, I focused on enhancing the GSI diagnostic file handling by implementing a new structure that utilizes DATAROOT storage, which streamlines downstream processing for diagnostic jobs. I also worked on updating the configuration for the Ursa and Hercules systems to support the latest version of MET and METplus, while removing outdated support for other systems. Additionally, I addressed several maintenance tasks, including refining the warm restart archiving processes for both GDAS and the v17 branch, ensuring that the archiving logic is accurate and efficient. Throughout the month, I also updated the CODEOWNERS file to reflect current responsibilities and made adjustments to the production crontab to align with recent changes.
+
+
 - **March 2026**: This month, I focused on enhancing the real-time capabilities of the GFS version 17, particularly around tropical cyclone quality control and output management. I implemented several hotfixes to address bugs and streamline processes, including adjustments to the `scron` script and updates to the fix file paths on WCOSS2. Additionally, I worked on de-templating COM declarations to improve code clarity and maintainability. Throughout the month, I also merged significant updates to ensure compatibility with the latest versions of spack-stack and MET/METplus, reinforcing the overall robustness of our workflow.
 
 
