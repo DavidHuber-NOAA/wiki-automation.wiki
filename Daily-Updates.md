@@ -1,3 +1,39 @@
+## March 31, 2026
+_Tuesday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4734](https://github.com/NOAA-EMC/global-workflow/pull/4734) | global-workflow | Revert "Re-enable and upgrade verif-global to use spack-stack 2.0.0, metplus 6, met 12" | 🟣 Merged |
+| [#4739](https://github.com/NOAA-EMC/global-workflow/pull/4739) | global-workflow | Do not assign anyone to issues by default | 🟢 Open |
+| [#4738](https://github.com/NOAA-EMC/global-workflow/pull/4738) | global-workflow | Only check if HOMEglobal is defined when loading modules | 🟢 Open |
+| [#4737](https://github.com/NOAA-EMC/global-workflow/pull/4737) | global-workflow | Remove Jet and S4 references | 🟢 Open |
+| [#4736](https://github.com/NOAA-EMC/global-workflow/pull/4736) | global-workflow | Call err_exit on fatal error | 🟢 Open |
+| [#4735](https://github.com/NOAA-EMC/global-workflow/pull/4735) | global-workflow | Re-enable and upgrade verif-global to use spack-stack 2.0.0, metplus 6, met 12 | 🟢 Open |
+| [#13](https://github.com/NCO-HPC/prod_util/pull/13) | prod_util | Add error checking and hardening to err_chk and err_exit | 🟢 Open |
+
+### 🐛 Issues
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4733](https://github.com/NOAA-EMC/global-workflow/issues/4733) | global-workflow | Add a post-processing module and use spack-stack 2.1.0 for it | 🟢 Open |
+| [#14](https://github.com/NCO-HPC/prod_util/issues/14) | prod_util | Add a few useful general utilities from the global workflow | 🟢 Open |
+| [#4127](https://github.com/NOAA-EMC/global-workflow/issues/4127) | global-workflow | Update verif-global hash to support newer MET/METplus | 🟢 Open |
+
+### 🌿 Branch Work
+| Branch | Work Commits |
+|--------|--------------|
+| `global-workflow/feature/homeglobal_load` | Only check if HOMEglobal is defined when loading modules · Revert "Re-enable and upgrade verif-global to use spack-stack 2.0.0, metplus 6, met 12" (#4734) |
+| `global-workflow/feature/vg_update` | Revert "Re-enable and upgrade verif-global to use spack-stack 2.0.0, metplus 6, met 12" (#4734) |
+| `global-workflow/fix/wave_prep_err_exit` | Call err_exit on fatal error · Revert "Re-enable and upgrade verif-global to use spack-stack 2.0.0, metplus 6, met 12" (#4734) |
+| `global-workflow/fix/wave_prep_v17_err_exit` | Call err_exit on fatal error |
+| `global-workflow/remove_jet_s4` | Remove Jet and S4 references · Revert "Re-enable and upgrade verif-global to use spack-stack 2.0.0, metplus 6, met 12" (#4734) |
+| `prod_util/feature/harden_err_scripts` | Check for two other undefined ECF variables · convert tabs to spaces · Add check for inability to cd to DATA. · Add error checking and hardening to err_chk and err_exit |
+
+
+### 💾 Work Summary
+Today, I focused on reverting the recent upgrade of the verif-global package to ensure compatibility with MET/METplus v9/v3 while we address ongoing issues. I merged [#4734](https://github.com/NOAA-EMC/global-workflow/pull/4734) and made additional changes across several branches to ensure that the reversion is consistently applied, including updates to the HOMEglobal loading logic and error handling in the wave preparation scripts. Additionally, I worked on updating the NCO bug report issue template to prevent automatic assignments and the addition of the defunct `triage` label, which I have proposed in [#4739](https://github.com/NOAA-EMC/global-workflow/pull/4739).
+
+---
 ## March 30, 2026
 _Monday_
 
