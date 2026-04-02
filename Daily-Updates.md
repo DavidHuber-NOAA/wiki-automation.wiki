@@ -1,3 +1,36 @@
+## April 01, 2026
+_Wednesday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4740](https://github.com/NOAA-EMC/global-workflow/pull/4740) | global-workflow | [GCAFS v1] Remove sorc runtime dependencies | 🟣 Merged |
+| [#4739](https://github.com/NOAA-EMC/global-workflow/pull/4739) | global-workflow | Do not assign anyone to issues by default | 🟣 Merged |
+| [#4738](https://github.com/NOAA-EMC/global-workflow/pull/4738) | global-workflow | Only check if HOMEglobal is defined when loading modules | 🟣 Merged |
+| [#4737](https://github.com/NOAA-EMC/global-workflow/pull/4737) | global-workflow | Remove Jet and S4 references | 🟣 Merged |
+| [#4742](https://github.com/NOAA-EMC/global-workflow/pull/4742) | global-workflow | [GFS v17] Remove sorc runtime dependencies | 🟢 Open |
+| [#4736](https://github.com/NOAA-EMC/global-workflow/pull/4736) | global-workflow | Call err_exit on fatal error | 🟢 Open |
+| [#4707](https://github.com/NOAA-EMC/global-workflow/pull/4707) | global-workflow | De-template COM in v17 | 🟢 Open |
+| [#13](https://github.com/NCO-HPC/prod_util/pull/13) | prod_util | Add error checking and hardening to err_chk and err_exit | 🟢 Open |
+
+### 🐛 Issues
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4686](https://github.com/NOAA-EMC/global-workflow/issues/4686) | global-workflow | Make postamble.sh a script instead of a function and trap it in each J-Job | ✅ Closed |
+
+### 🌿 Branch Work
+| Branch | Work Commits |
+|--------|--------------|
+| `global-workflow/feature/homeglobal_load` | Remove Jet and S4 references (#4737) |
+| `global-workflow/fix/remove_sorc_dep_17` | HOMEglobal -> HOMEgfs |
+| `global-workflow/fix/sorc_refs_gcafs` | Update code owners |
+| `global-workflow/fix/wave_prep_err_exit` | Call err_exit if NCLEN fails |
+
+
+### 💾 Work Summary
+Today, I focused on cleaning up the global workflow repository by merging several pull requests aimed at removing outdated dependencies and references. I successfully merged [#4740](https://github.com/NOAA-EMC/global-workflow/pull/4740) to eliminate sorc runtime dependencies from the GCAFS environment, and [#4737](https://github.com/NOAA-EMC/global-workflow/pull/4737) to remove the last references to Jet and S4. Additionally, I made updates to ensure that the NCO bug report issue template no longer assigns anyone by default, as seen in [#4739](https://github.com/NOAA-EMC/global-workflow/pull/4739). I also worked directly in branches to change `HOMEglobal` to `HOMEgfs` and to implement error handling for NCLEN failures, further streamlining our codebase.
+
+---
 ## March 31, 2026
 _Tuesday_
 
