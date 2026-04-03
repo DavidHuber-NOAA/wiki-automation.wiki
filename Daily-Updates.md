@@ -1,3 +1,31 @@
+## April 02, 2026
+_Thursday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4742](https://github.com/NOAA-EMC/global-workflow/pull/4742) | global-workflow | [GFS v17] Remove sorc runtime dependencies | 🟢 Open |
+| [#4736](https://github.com/NOAA-EMC/global-workflow/pull/4736) | global-workflow | Call err_exit on fatal error | 🟢 Open |
+| [#4707](https://github.com/NOAA-EMC/global-workflow/pull/4707) | global-workflow | De-template COM in v17 | 🟢 Open |
+| [#4667](https://github.com/NOAA-EMC/global-workflow/pull/4667) | global-workflow | [GFS v17] Introduction of ecFlow support for GFS v17 | 🟢 Open |
+| [#13](https://github.com/NCO-HPC/prod_util/pull/13) | prod_util | Add error checking and hardening to err_chk and err_exit | 🟢 Open |
+
+### 🐛 Issues
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4684](https://github.com/NOAA-EMC/global-workflow/issues/4684) | global-workflow | Make timer.sh a script instead of a function and call it as needed (nowhere yet) | 🟢 Open |
+| [#4553](https://github.com/NOAA-EMC/global-workflow/issues/4553) | global-workflow | Inherit `HOME${NET}` in the ecf script and set `HOMEglobal` | 🟢 Open |
+
+### 🌿 Branch Work
+| Branch | Work Commits |
+|--------|--------------|
+| `prod_util/feature/harden_err_scripts` | Remove COREROOT from err_exit |
+
+
+### 💾 Work Summary
+Today, I focused on enhancing the error handling scripts by removing the COREROOT variable from the `err_exit` function in the `prod_util/feature/harden_err_scripts` branch. This change aims to streamline the error reporting process and improve the overall robustness of the scripts. Although I didn't create any pull requests today, I made significant progress on this branch, which will contribute to better error management in our production environment.
+
+---
 ## April 01, 2026
 _Wednesday_
 
