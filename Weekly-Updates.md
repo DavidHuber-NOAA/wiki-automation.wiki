@@ -1,3 +1,36 @@
+## Week of March 30–03, 2026
+_Automatically maintained log of weekly GitHub activity._
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4740](https://github.com/NOAA-EMC/global-workflow/pull/4740) | global-workflow | [GCAFS v1] Remove sorc runtime dependencies | 🟣 Merged |
+| [#4739](https://github.com/NOAA-EMC/global-workflow/pull/4739) | global-workflow | Do not assign anyone to issues by default | 🟣 Merged |
+| [#4738](https://github.com/NOAA-EMC/global-workflow/pull/4738) | global-workflow | Only check if HOMEglobal is defined when loading modules | 🟣 Merged |
+| [#4737](https://github.com/NOAA-EMC/global-workflow/pull/4737) | global-workflow | Remove Jet and S4 references | 🟣 Merged |
+| [#4734](https://github.com/NOAA-EMC/global-workflow/pull/4734) | global-workflow | Revert "Re-enable and upgrade verif-global to use spack-stack 2.0.0, metplus 6, met 12" | 🟣 Merged |
+| [#4742](https://github.com/NOAA-EMC/global-workflow/pull/4742) | global-workflow | [GFS v17] Remove sorc runtime dependencies | 🟢 Open |
+| [#4736](https://github.com/NOAA-EMC/global-workflow/pull/4736) | global-workflow | Call err_exit on fatal error | 🟢 Open |
+| [#4735](https://github.com/NOAA-EMC/global-workflow/pull/4735) | global-workflow | Re-enable and upgrade verif-global to use spack-stack 2.0.0, metplus 6, met 12 | 🟢 Open |
+| [#4667](https://github.com/NOAA-EMC/global-workflow/pull/4667) | global-workflow | [GFS v17] Introduction of ecFlow support for GFS v17 | 🟢 Open |
+| [#13](https://github.com/NCO-HPC/prod_util/pull/13) | prod_util | Add error checking and hardening to err_chk and err_exit | 🟢 Open |
+
+### 🌿 Branch Work
+| Branch | Work Commits |
+|--------|--------------|
+| `global-workflow/feature/homeglobal_load` | Remove Jet and S4 references (#4737) · Only check if HOMEglobal is defined when loading modules · Revert "Re-enable and upgrade verif-global to use spack-stack 2.0.0, metplus 6, met 12" (#4734) |
+| `global-workflow/feature/vg_update` | Revert "Re-enable and upgrade verif-global to use spack-stack 2.0.0, metplus 6, met 12" (#4734) |
+| `global-workflow/fix/remove_sorc_dep_17` | HOMEglobal -> HOMEgfs |
+| `global-workflow/fix/sorc_refs_gcafs` | Update code owners |
+| `global-workflow/fix/wave_prep_err_exit` | Only check if HOMEglobal is defined when loading modules (#4738) · Call err_exit if NCLEN fails · Do not assign anyone to issues by default (#4739) · Remove Jet and S4 references (#4737) |
+| `global-workflow/fix/wave_prep_v17_err_exit` | Call err_exit on fatal error |
+| `prod_util/feature/harden_err_scripts` | Remove COREROOT from err_exit · Check for two other undefined ECF variables · convert tabs to spaces · Add check for inability to cd to DATA. |
+
+
+### 💾 Work Summary
+This week, I focused on cleaning up the global workflow repository by removing outdated references and dependencies, particularly related to Jet and S4, as seen in my work on [#4737](https://github.com/NOAA-EMC/global-workflow/pull/4737). I also addressed some runtime environment issues by removing sorc dependencies in [#4740](https://github.com/NOAA-EMC/global-workflow/pull/4740) and ensuring that the loading of modules only checks for the HOMEglobal variable when necessary, which I implemented in [#4738](https://github.com/NOAA-EMC/global-workflow/pull/4738). Additionally, I updated the bug report issue template to avoid default assignments and the use of the defunct `triage` label in [#4739](https://github.com/NOAA-EMC/global-workflow/pull/4739). I also worked on reverting the verif-global package to earlier versions while we sort out existing issues, which is reflected in [#4734](https://github.com/NOAA-EMC/global-workflow/pull/4734). Overall, my efforts this week were aimed at streamlining our processes and ensuring a smoother workflow for future development.
+
+---
 ## Week of March 23–27, 2026
 _Automatically maintained log of weekly GitHub activity._
 
