@@ -1,3 +1,35 @@
+## April 06, 2026
+_Monday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4736](https://github.com/NOAA-EMC/global-workflow/pull/4736) | global-workflow | Call err_exit on fatal error | 🟣 Merged |
+| [#4707](https://github.com/NOAA-EMC/global-workflow/pull/4707) | global-workflow | De-template COM in v17 | 🟣 Merged |
+| [#4742](https://github.com/NOAA-EMC/global-workflow/pull/4742) | global-workflow | [GFS v17] Remove sorc runtime dependencies | 🟢 Open |
+| [#4735](https://github.com/NOAA-EMC/global-workflow/pull/4735) | global-workflow | [develop] Re-enable and upgrade verif-global to use spack-stack 2.0.0, metplus 6, met 12 | 🟢 Open |
+| [#4711](https://github.com/NOAA-EMC/global-workflow/pull/4711) | global-workflow | [develop] Fix the meta gempak job so it can run in production mode | 🟢 Open |
+| [#4667](https://github.com/NOAA-EMC/global-workflow/pull/4667) | global-workflow | [GFS v17] Introduction of ecFlow support for GFS v17 | 🟢 Open |
+| [#4657](https://github.com/NOAA-EMC/global-workflow/pull/4657) | global-workflow | [develop] Do not load prod_util or run module reset when running ecflow | 🟢 Open |
+
+### 🐛 Issues
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4718](https://github.com/NOAA-EMC/global-workflow/issues/4718) | global-workflow | Remove unused GSI-monitor code | ✅ Closed |
+| [#4692](https://github.com/NOAA-EMC/global-workflow/issues/4692) | global-workflow | Add a less-strict option when sourcing `set_strict.sh` | ✅ Closed |
+| [#4522](https://github.com/NOAA-EMC/global-workflow/issues/4522) | global-workflow | Expand all templates in J-Jobs | ✅ Closed |
+
+### 🌿 Branch Work
+| Branch | Work Commits |
+|--------|--------------|
+| `global-workflow/feature/realtime_meta` | Increase wallclock request for gempakmeta job · Remove duplicate dependency · Revert production-like workflow changes · Export fend for gempak ush scripts |
+| `global-workflow/fix/remove_sorc_dep_17` | De-template COM in v17 (#4707) |
+
+
+### 💾 Work Summary
+Today, I focused on improving the global workflow by merging two significant pull requests: [#4736](https://github.com/NOAA-EMC/global-workflow/pull/4736), which adds an `err_exit` call in `exgfs_wave_prep.sh` to ensure fatal errors are not masked, and [#4707](https://github.com/NOAA-EMC/global-workflow/pull/4707), which de-templates the COM declarations in GFS v17 for clarity. Additionally, I made adjustments in the `global-workflow/feature/realtime_meta` branch by increasing the wallclock request for the gempakmeta job, removing a duplicate dependency, and reverting some production-like workflow changes. I also continued working on the `global-workflow/fix/remove_sorc_dep_17` branch to finalize the de-templating of COM in v17.
+
+---
 ## April 03, 2026
 _Friday_
 
