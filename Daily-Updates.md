@@ -1,3 +1,33 @@
+## April 07, 2026
+_Tuesday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4742](https://github.com/NOAA-EMC/global-workflow/pull/4742) | global-workflow | [GFS v17] Remove sorc runtime dependencies | 🟢 Open |
+| [#4735](https://github.com/NOAA-EMC/global-workflow/pull/4735) | global-workflow | [develop] Re-enable and upgrade verif-global to use spack-stack 2.0.0, metplus 6, met 12 | 🟢 Open |
+| [#4711](https://github.com/NOAA-EMC/global-workflow/pull/4711) | global-workflow | [develop] Fix the meta gempak job so it can run in production mode | 🟢 Open |
+
+### 🐛 Issues
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#2525](https://github.com/reviewdog/reviewdog/issues/2525) | reviewdog | Reviewdog does not make consistent recommendations when applied to bash array index math | 🟢 Open |
+| [#4684](https://github.com/NOAA-EMC/global-workflow/issues/4684) | global-workflow | Make timer.sh a script instead of a function and call it as needed (nowhere yet) | ✅ Closed |
+| [#4625](https://github.com/NOAA-EMC/global-workflow/issues/4625) | global-workflow | Bring WDQMS processing to GFS v17+ | 🟢 Open |
+| [#4434](https://github.com/NOAA-EMC/global-workflow/issues/4434) | global-workflow | Create a low resolution GFS v17 test case | ✅ Closed |
+
+### 🌿 Branch Work
+| Branch | Work Commits |
+|--------|--------------|
+| `global-workflow/feature/err_exit_messages` | Add a couple missing err_exit messages · Add messages to all err_exit/err_chk calls |
+| `global-workflow/feature/install_gfs` | Initial import of setup script |
+| `global-workflow/fix/remove_sorc_dep_17` | Reviewdog flag |
+
+
+### 💾 Work Summary
+Today, I focused on enhancing error messaging and improving the installation process for our global workflow. In the [global-workflow/feature/err_exit_messages] branch, I added missing error exit messages to all relevant calls, ensuring better clarity for debugging. Additionally, I initiated the setup script in the [global-workflow/feature/install_gfs] branch to streamline the installation process, while also implementing a Reviewdog flag in the [global-workflow/fix/remove_sorc_dep_17] branch to improve our code quality checks.
+
+---
 ## April 06, 2026
 _Monday_
 
