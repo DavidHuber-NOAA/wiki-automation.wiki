@@ -1,3 +1,20 @@
+## April 08, 2026
+_Wednesday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4711](https://github.com/NOAA-EMC/global-workflow/pull/4711) | global-workflow | [develop] Fix the meta gempak job so it can run in production mode | 🟢 Open |
+
+### 🐛 Issues
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4764](https://github.com/NOAA-EMC/global-workflow/issues/4764) | global-workflow | Add a setup script for GFS v17 | 🟢 Open |
+
+### 💾 Work Summary
+_No activity recorded for April 08, 2026._
+
+---
 ## April 07, 2026
 _Tuesday_
 
