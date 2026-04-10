@@ -1,3 +1,29 @@
+## April 09, 2026
+_Thursday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4742](https://github.com/NOAA-EMC/global-workflow/pull/4742) | global-workflow | [GFS v17] Remove sorc runtime dependencies | 🟣 Merged |
+| [#4667](https://github.com/NOAA-EMC/global-workflow/pull/4667) | global-workflow | [GFS v17] Introduction of ecFlow support for GFS v17 | 🟢 Open |
+
+### 🐛 Issues
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4635](https://github.com/NOAA-EMC/global-workflow/issues/4635) | global-workflow | WGRIB is undefined on WCOSS2 `ee2` `ecflow` | 🟢 Open |
+| [#4553](https://github.com/NOAA-EMC/global-workflow/issues/4553) | global-workflow | Inherit `HOME${NET}` in the ecf script and set `HOMEglobal` | 🟢 Open |
+
+### 🌿 Branch Work
+| Branch | Work Commits |
+|--------|--------------|
+| `global-workflow/feature/install_gfs` | Fix and refine setup script for GFS · Replace gcafs with gfs |
+| `global-workflow/fix/ecf_v17` | Add missing set +x · Remove extra set -x · Re-establish scripts link · Remove links (for real) |
+
+
+### 💾 Work Summary
+Today, I merged the changes from [#4742](https://github.com/NOAA-EMC/global-workflow/pull/4742), which successfully removed runtime dependencies on sorc from the GFS v17 development branch. I also focused on refining the setup script for GFS in the feature branch, ensuring that gcafs was replaced with gfs for clarity and functionality. Additionally, I addressed some issues in the ecf_v17 fix branch by adding a missing `set +x` and removing an unnecessary `set -x`, while re-establishing the scripts link to maintain consistency across our workflow.
+
+---
 ## April 08, 2026
 _Wednesday_
 
