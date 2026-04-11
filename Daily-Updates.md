@@ -1,3 +1,30 @@
+## April 10, 2026
+_Friday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#2118](https://github.com/NOAA-EMC/GDASApp/pull/2118) | GDASApp | Do not load prod_util when running ecflow | 🟣 Merged |
+| [#2095](https://github.com/NOAA-EMC/GDASApp/pull/2095) | GDASApp | Do not load prod-util when running ecflow | 🟢 Open |
+| [#4667](https://github.com/NOAA-EMC/global-workflow/pull/4667) | global-workflow | [GFS v17] Introduction of ecFlow support for GFS v17 | 🟢 Open |
+| [#4657](https://github.com/NOAA-EMC/global-workflow/pull/4657) | global-workflow | [develop] Do not load prod_util or run module reset when running ecflow | 🟢 Open |
+
+### 🐛 Issues
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4773](https://github.com/NOAA-EMC/global-workflow/issues/4773) | global-workflow | Remove extraneous directory separators (i.e. `//`) from paths as much as possible | 🟢 Open |
+| [#4717](https://github.com/NOAA-EMC/global-workflow/issues/4717) | global-workflow | Use MOM6 logs to trigger ocean post-processing jobs `GFS V17` | ✅ Closed |
+
+### 🌿 Branch Work
+| Branch | Work Commits |
+|--------|--------------|
+| `global-workflow/fix/ecf_v17` | Add missing ex-script · Correct FORECAST_HOUR for atmanlprod jobs. · Revert ex-script to executable type · Remove more dead links |
+
+
+### 💾 Work Summary
+Today, I merged the changes from [#2118](https://github.com/NOAA-EMC/GDASApp/pull/2118), which prevents the loading of prod_util when running ecflow cases to avoid variable clobbering issues. Additionally, I worked on the `global-workflow/fix/ecf_v17` branch, where I added a missing ex-script, corrected the FORECAST_HOUR for atmanlprod jobs, and reverted the ex-script to its executable type. These updates are crucial for ensuring that our workflows run smoothly without unnecessary dependencies.
+
+---
 ## April 09, 2026
 _Thursday_
 
