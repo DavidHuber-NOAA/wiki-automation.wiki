@@ -1,3 +1,36 @@
+## April 13, 2026
+_Monday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#2095](https://github.com/NOAA-EMC/GDASApp/pull/2095) | GDASApp | Do not load prod-util when running ecflow | 🟢 Open |
+| [#4667](https://github.com/NOAA-EMC/global-workflow/pull/4667) | global-workflow | [GFS v17] Introduction of ecFlow support for GFS v17 | 🟢 Open |
+| [#4657](https://github.com/NOAA-EMC/global-workflow/pull/4657) | global-workflow | [develop] Do not load prod_util or run module reset when running ecflow | 🟢 Open |
+
+### 🐛 Issues
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4692](https://github.com/NOAA-EMC/global-workflow/issues/4692) | global-workflow | Add a less-strict option when sourcing `set_strict.sh` | 🟢 Open |
+| [#4686](https://github.com/NOAA-EMC/global-workflow/issues/4686) | global-workflow | Make postamble.sh a script instead of a function and trap it in each J-Job | 🟢 Open |
+| [#4685](https://github.com/NOAA-EMC/global-workflow/issues/4685) | global-workflow | Make set_data_dir.sh a script instead of function and call it as needed | 🟢 Open |
+| [#4683](https://github.com/NOAA-EMC/global-workflow/issues/4683) | global-workflow | Make set_trace.sh a script instead of function and call it as needed | 🟢 Open |
+| [#4568](https://github.com/NOAA-EMC/global-workflow/issues/4568) | global-workflow | Create a symbolic link to WW3 source code | 🟢 Open |
+| [#4552](https://github.com/NOAA-EMC/global-workflow/issues/4552) | global-workflow | Set PYTHONPATH in the J-Job | 🟢 Open |
+| [#4551](https://github.com/NOAA-EMC/global-workflow/issues/4551) | global-workflow | Standard variables are explicitly declared at the top of each J-Job `ee2` | 🟢 Open |
+| [#4548](https://github.com/NOAA-EMC/global-workflow/issues/4548) | global-workflow | Author scripts for each of the bash_utils.sh functions `ee2` | 🟢 Open |
+
+### 🌿 Branch Work
+| Branch | Work Commits |
+|--------|--------------|
+| `global-workflow/fix/ecf_v17` | Reinstate set +x |
+| `global-workflow/fix/ecflow_load` | Make new ush scripts executable · Update GDASApp hash to include prod_util ecf fix |
+
+
+### 💾 Work Summary
+Today, I focused on enhancing the global workflow by reinstating the executable permission for certain scripts and ensuring that the new ush scripts are also executable. I updated the GDASApp hash to incorporate the recent ecf fix from prod_util, which should improve our overall functionality. These changes are aimed at streamlining our processes and ensuring that all necessary components are properly configured for execution.
+
+---
 ## April 10, 2026
 _Friday_
 
