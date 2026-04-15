@@ -1,3 +1,31 @@
+## April 14, 2026
+_Tuesday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4783](https://github.com/NOAA-EMC/global-workflow/pull/4783) | global-workflow | [dev/gfs.v17] Bring in EE2 Updates Flagged/Fixed in GCAFS review | 🟢 Open |
+| [#4667](https://github.com/NOAA-EMC/global-workflow/pull/4667) | global-workflow | [GFS v17] Introduction of ecFlow support for GFS v17 | 🟢 Open |
+| [#4657](https://github.com/NOAA-EMC/global-workflow/pull/4657) | global-workflow | [develop] Do not load prod_util or run module reset when running ecflow | 🟢 Open |
+
+### 🐛 Issues
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4779](https://github.com/NOAA-EMC/global-workflow/issues/4779) | global-workflow | Expand setup_gfs_for_nco.py to make the J-Job and ex-scripts trackable | 🟢 Open |
+| [#4778](https://github.com/NOAA-EMC/global-workflow/issues/4778) | global-workflow | Remove CDATE from the Rocoto XML and ecflow definitions | 🟢 Open |
+| [#4777](https://github.com/NOAA-EMC/global-workflow/issues/4777) | global-workflow | GFS coupled restart capability is failing | 🟢 Open |
+| [#4625](https://github.com/NOAA-EMC/global-workflow/issues/4625) | global-workflow | Bring WDQMS processing to GFS v17+ | 🟢 Open |
+
+### 🌿 Branch Work
+| Branch | Work Commits |
+|--------|--------------|
+| `global-workflow/feature/ee2_updates_from_gcafs` | HOMEglobal to HOMEgfs |
+
+
+### 💾 Work Summary
+Today, I focused on updating the global workflow by renaming the HOMEglobal variable to HOMEgfs in the branch `global-workflow/feature/ee2_updates_from_gcafs`. This change is aimed at improving consistency across our codebase and aligning with the new naming conventions we've established. I didn't work on any pull requests or commits on PR branches today, but I made sure to thoroughly test the updates in the branch to ensure everything functions as expected.
+
+---
 ## April 13, 2026
 _Monday_
 
