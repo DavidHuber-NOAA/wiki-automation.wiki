@@ -1,3 +1,38 @@
+## April 15, 2026
+_Wednesday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4783](https://github.com/NOAA-EMC/global-workflow/pull/4783) | global-workflow | [dev/gfs.v17] Bring in EE2 Updates Flagged/Fixed in GCAFS review | 🟢 Open |
+| [#4711](https://github.com/NOAA-EMC/global-workflow/pull/4711) | global-workflow | [develop] Fix the meta gempak job so it can run in production mode | 🟢 Open |
+| [#4657](https://github.com/NOAA-EMC/global-workflow/pull/4657) | global-workflow | [develop] Do not load prod_util or run module reset when running ecflow | 🟢 Open |
+
+### 🐛 Issues
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4786](https://github.com/NOAA-EMC/global-workflow/issues/4786) | global-workflow | GCAFS ATM analysis post job fails periodically `nco-bug` `ee2` | 🟢 Open |
+| [#4779](https://github.com/NOAA-EMC/global-workflow/issues/4779) | global-workflow | Expand setup_gfs_for_nco.py to make the J-Job and ex-scripts trackable `ee2` | 🟢 Open |
+| [#4778](https://github.com/NOAA-EMC/global-workflow/issues/4778) | global-workflow | Remove CDATE from the Rocoto XML and ecflow definitions `ee2` | 🟢 Open |
+| [#4777](https://github.com/NOAA-EMC/global-workflow/issues/4777) | global-workflow | GFS coupled restart capability is failing `ee2` | 🟢 Open |
+| [#4773](https://github.com/NOAA-EMC/global-workflow/issues/4773) | global-workflow | Remove extraneous directory separators (i.e. `//`) from paths as much as possible `ee2` | 🟢 Open |
+| [#4764](https://github.com/NOAA-EMC/global-workflow/issues/4764) | global-workflow | Add a setup script for GFS v17 `ee2` | 🟢 Open |
+| [#4692](https://github.com/NOAA-EMC/global-workflow/issues/4692) | global-workflow | Add a less-strict option when sourcing `set_strict.sh` `ee2` | 🟢 Open |
+| [#4686](https://github.com/NOAA-EMC/global-workflow/issues/4686) | global-workflow | Make postamble.sh a script instead of a function and trap it in each J-Job `ee2` | 🟢 Open |
+| [#4685](https://github.com/NOAA-EMC/global-workflow/issues/4685) | global-workflow | Make set_data_dir.sh a script instead of function and call it as needed `ee2` | 🟢 Open |
+| [#4683](https://github.com/NOAA-EMC/global-workflow/issues/4683) | global-workflow | Make set_trace.sh a script instead of function and call it as needed `ee2` | 🟢 Open |
+
+### 🌿 Branch Work
+| Branch | Work Commits |
+|--------|--------------|
+| `global-workflow/feature/ee2_updates_from_gcafs` | Ignore sc2312 (again) · Apply suggestions from code review · Ignore sc2312 |
+| `global-workflow/feature/realtime_meta` | Remove redundant fhend check |
+
+
+### 💾 Work Summary
+Today, I focused on refining the functionality of the `global-workflow` components. In the `feature/ee2_updates_from_gcafs` branch, I addressed feedback from the code review by applying suggestions and ensuring that the `sc2312` issue is consistently ignored. Meanwhile, in the `feature/realtime_meta` branch, I streamlined the code by removing a redundant check for `fhend`, which should enhance performance and clarity.
+
+---
 ## April 14, 2026
 _Tuesday_
 
