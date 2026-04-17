@@ -1,3 +1,38 @@
+## April 16, 2026
+_Thursday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4657](https://github.com/NOAA-EMC/global-workflow/pull/4657) | global-workflow | [develop] Do not load prod_util or run module reset when running ecflow | 🟣 Merged |
+| [#4793](https://github.com/NOAA-EMC/global-workflow/pull/4793) | global-workflow | [develop] Add informative error messages to all err_exit calls | 🟢 Open |
+| [#4783](https://github.com/NOAA-EMC/global-workflow/pull/4783) | global-workflow | [dev/gfs.v17] Bring in EE2 Updates Flagged/Fixed in GCAFS review | 🟢 Open |
+| [#4711](https://github.com/NOAA-EMC/global-workflow/pull/4711) | global-workflow | [develop] Fix the meta gempak job so it can run in production mode | 🟢 Open |
+| [#2095](https://github.com/NOAA-EMC/GDASApp/pull/2095) | GDASApp | Do not load prod-util when running ecflow | 🟢 Open |
+| [#4667](https://github.com/NOAA-EMC/global-workflow/pull/4667) | global-workflow | [GFS v17] Introduction of ecFlow support for GFS v17 | 🟢 Open |
+
+### 🐛 Issues
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4790](https://github.com/NOAA-EMC/global-workflow/issues/4790) | global-workflow | Change default account on ursa to hfv3gfs | 🟢 Open |
+| [#4779](https://github.com/NOAA-EMC/global-workflow/issues/4779) | global-workflow | Expand setup_gfs_for_nco.py and setup_gcafs_for_nco.py to make the J-Job and ex-scripts trackable `ee2` | 🟢 Open |
+| [#4777](https://github.com/NOAA-EMC/global-workflow/issues/4777) | global-workflow | GFS coupled restart capability is failing `ee2` | 🟢 Open |
+| [#4692](https://github.com/NOAA-EMC/global-workflow/issues/4692) | global-workflow | Add a less-strict option when sourcing `set_strict.sh` `ee2` | 🟢 Open |
+| [#4683](https://github.com/NOAA-EMC/global-workflow/issues/4683) | global-workflow | Replace set_trace calls with set -x `ee2` | 🟢 Open |
+| [#4568](https://github.com/NOAA-EMC/global-workflow/issues/4568) | global-workflow | Create a symbolic link to WW3 source code | ✅ Closed |
+| [#4553](https://github.com/NOAA-EMC/global-workflow/issues/4553) | global-workflow | Inherit `HOME${NET}` in the ecf script and set `HOMEglobal` | ✅ Closed |
+
+### 🌿 Branch Work
+| Branch | Work Commits |
+|--------|--------------|
+| `global-workflow/feature/err_exit_messages` | Echo useful tropcy_relocate message · Correct || to && · Add missing error messages · [develop] Do not load prod_util or run module reset when running ecflow (#4657) |
+| `global-workflow/feature/realtime_meta` | Remove gdas from gempakmeta (doesn't exist) and increase memory request · Do not reset fhr · Use cpfs when writing to COM instead of mv · Switch to nagrib2_nc from nagrib |
+
+
+### 💾 Work Summary
+Today, I merged the changes from [#4657](https://github.com/NOAA-EMC/global-workflow/pull/4657), which ensures that the prod_util module is not unloaded when running an ecflow suite, addressing a critical issue with module management. Additionally, I worked on the `global-workflow/feature/err_exit_messages` branch, where I improved the error messaging for the tropcy_relocate process and corrected logical operators for better clarity. I also made adjustments in the `global-workflow/feature/realtime_meta` branch by removing the non-existent gdas from gempakmeta, increasing the memory request, and ensuring that the output to COM uses cpfs instead of mv, which should enhance the overall efficiency of our workflows.
+
+---
 ## April 15, 2026
 _Wednesday_
 
