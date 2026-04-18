@@ -1,3 +1,31 @@
+## Week of April 13–17, 2026
+_Automatically maintained log of weekly GitHub activity._
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#2095](https://github.com/NOAA-EMC/GDASApp/pull/2095) | GDASApp | Do not load prod-util when running ecflow | 🟣 Merged |
+| [#4667](https://github.com/NOAA-EMC/global-workflow/pull/4667) | global-workflow | [GFS v17] Introduction of ecFlow support for GFS v17 | 🟣 Merged |
+| [#4657](https://github.com/NOAA-EMC/global-workflow/pull/4657) | global-workflow | [develop] Do not load prod_util or run module reset when running ecflow | 🟣 Merged |
+| [#4793](https://github.com/NOAA-EMC/global-workflow/pull/4793) | global-workflow | [develop] Add informative error messages to all err_exit calls | 🟢 Open |
+| [#4783](https://github.com/NOAA-EMC/global-workflow/pull/4783) | global-workflow | [dev/gfs.v17] Bring in EE2 Updates Flagged/Fixed in GCAFS review | 🟢 Open |
+| [#4711](https://github.com/NOAA-EMC/global-workflow/pull/4711) | global-workflow | [develop] Fix the meta gempak job so it can run in production mode | 🟢 Open |
+
+### 🌿 Branch Work
+| Branch | Work Commits |
+|--------|--------------|
+| `GDASApp/release/gfs.v17` | Do not load prod-util when running ecflow (#2095) |
+| `global-workflow/feature/ee2_updates_from_gcafs` | Update dev/jobs/JGLOBAL_ATMOS_SFCANL_GCYCLE · Added new j-job header expansions to refactored sfcanl jobs · [GFS v17] Introduction of ecFlow support for GFS v17 (#4667) · Ignore sc2312 (again) |
+| `global-workflow/feature/err_exit_messages` | Correct JEDI LETKF error messages. · Corrected chgres_forenkf error message · Correct observer error message · Echo useful tropcy_relocate message |
+| `global-workflow/feature/realtime_meta` | Remove gdas from gempakmeta (doesn't exist) and increase memory request · Do not reset fhr · Use cpfs when writing to COM instead of mv · Switch to nagrib2_nc from nagrib |
+| `global-workflow/fix/ecf_v17` | Update GDASApp to head of release/gfs.v17 · Reinstate set +x |
+| `global-workflow/fix/ecflow_load` | Make new ush scripts executable · Update GDASApp hash to include prod_util ecf fix |
+
+
+### 💾 Work Summary
+This week, I focused on enhancing the GDASApp and global-workflow repositories to improve compatibility with ecFlow, particularly for GFS v17. I merged several pull requests, including [#2095](https://github.com/NOAA-EMC/GDASApp/pull/2095), which prevents loading prod_util when running in an ecflow environment, and [#4667](https://github.com/NOAA-EMC/global-workflow/pull/4667), which introduces ecFlow support for GFS v17. Additionally, I worked on various branches to refine job scripts, correct error messages, and ensure that the necessary modules are loaded correctly without unnecessary resets during ecflow runs. These changes aim to streamline our workflows and enhance the overall functionality of our systems in ecflow contexts.
+
+---
 ## Week of April 06–10, 2026
 _Automatically maintained log of weekly GitHub activity._
 
