@@ -1,3 +1,63 @@
+## April 20, 2026
+_Monday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4793](https://github.com/NOAA-EMC/global-workflow/pull/4793) | global-workflow | [develop] Add informative error messages to all err_exit calls | 🟢 Open |
+
+### 🐛 Issues
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4829](https://github.com/NOAA-EMC/global-workflow/issues/4829) | global-workflow | Multiple Branch Awareness in the MCP | 🟢 Open |
+| [#4828](https://github.com/NOAA-EMC/global-workflow/issues/4828) | global-workflow | Remove kludges for pygithub and upgrade to spack-stack 2.1 | 🟢 Open |
+| [#4827](https://github.com/NOAA-EMC/global-workflow/issues/4827) | global-workflow | Bring WDQMS processing to Develop | 🟢 Open |
+| [#4826](https://github.com/NOAA-EMC/global-workflow/issues/4826) | global-workflow | (dev/gcafs.v1) Remove hard-coded paths from package | 🟢 Open |
+| [#4825](https://github.com/NOAA-EMC/global-workflow/issues/4825) | global-workflow | (dev/gfs.v17) Remove hard-coded paths from package | 🟢 Open |
+| [#4824](https://github.com/NOAA-EMC/global-workflow/issues/4824) | global-workflow | (develop) Remove hard-coded paths from package | 🟢 Open |
+| [#4823](https://github.com/NOAA-EMC/global-workflow/issues/4823) | global-workflow | (dev/gcafs.v1) Develop a forecast manager for the global workflow | 🟢 Open |
+| [#4822](https://github.com/NOAA-EMC/global-workflow/issues/4822) | global-workflow | (dev/gfs.v17) Develop a forecast manager for the global workflow | 🟢 Open |
+| [#4821](https://github.com/NOAA-EMC/global-workflow/issues/4821) | global-workflow | (develop) Develop a forecast manager for the global workflow | 🟢 Open |
+| [#4820](https://github.com/NOAA-EMC/global-workflow/issues/4820) | global-workflow | (dev/gcafs.v1) Write a standard variable jinja template mimicking jjob_standard_vars.sh | 🟢 Open |
+| [#4819](https://github.com/NOAA-EMC/global-workflow/issues/4819) | global-workflow | (dev/gfs.v17) Write a standard variable jinja template mimicking jjob_standard_vars.sh | 🟢 Open |
+| [#4818](https://github.com/NOAA-EMC/global-workflow/issues/4818) | global-workflow | (develop) Write a standard variable jinja template mimicking jjob_standard_vars.sh | 🟢 Open |
+| [#4817](https://github.com/NOAA-EMC/global-workflow/issues/4817) | global-workflow | (dev/gfs.v17) GFS coupled restart capability is failing | 🟢 Open |
+| [#4816](https://github.com/NOAA-EMC/global-workflow/issues/4816) | global-workflow | (develop) GFS coupled restart capability is failing | 🟢 Open |
+| [#4815](https://github.com/NOAA-EMC/global-workflow/issues/4815) | global-workflow | (dev/gfs.v17) Modify the use of DATAROOT in the workflow | 🟢 Open |
+| [#4814](https://github.com/NOAA-EMC/global-workflow/issues/4814) | global-workflow | (develop) Modify the use of DATAROOT in the workflow | 🟢 Open |
+| [#4813](https://github.com/NOAA-EMC/global-workflow/issues/4813) | global-workflow | (dev/gcafs.v1) Add reason for failure into 'FATAL ERROR' message | 🟢 Open |
+| [#4812](https://github.com/NOAA-EMC/global-workflow/issues/4812) | global-workflow | (dev/gfs.v17) Add reason for failure into 'FATAL ERROR' message | 🟢 Open |
+| [#4811](https://github.com/NOAA-EMC/global-workflow/issues/4811) | global-workflow | (develop) Add reason for failure into 'FATAL ERROR' message | 🟢 Open |
+| [#4810](https://github.com/NOAA-EMC/global-workflow/issues/4810) | global-workflow | (dev/gfs.v17) Remove EXPDIR from scripts | 🟢 Open |
+| [#4809](https://github.com/NOAA-EMC/global-workflow/issues/4809) | global-workflow | (develop) Remove EXPDIR from scripts | 🟢 Open |
+| [#4808](https://github.com/NOAA-EMC/global-workflow/issues/4808) | global-workflow | (dev/gfs.v17) Rename wave/prep to wave/init | 🟢 Open |
+| [#4807](https://github.com/NOAA-EMC/global-workflow/issues/4807) | global-workflow | (develop) Rename wave/prep to wave/init | 🟢 Open |
+| [#4806](https://github.com/NOAA-EMC/global-workflow/issues/4806) | global-workflow | (develop) Explicitly source config files and .env files in J-Jobs | 🟢 Open |
+| [#4805](https://github.com/NOAA-EMC/global-workflow/issues/4805) | global-workflow | (dev/gcafs.v1) Explicitly source config files and .env files in J-Jobs | 🟢 Open |
+| [#4804](https://github.com/NOAA-EMC/global-workflow/issues/4804) | global-workflow | (dev/gfs.v17) Explicitly source config files and .env files J-Jobs | 🟢 Open |
+| [#4802](https://github.com/NOAA-EMC/global-workflow/issues/4802) | global-workflow | Develop a forecast manager for the global workflow | 🟢 Open |
+| [#1994](https://github.com/JCSDA/spack-stack/issues/1994) | spack-stack | Update global_workflow_env with the most recent required libraries | 🟢 Open |
+| [#4801](https://github.com/NOAA-EMC/global-workflow/issues/4801) | global-workflow | (dev/gfs.v17) Switch to VARglobal, inherit `HOME${NET}` in the ecf scripts, and set `HOMEglobal` | 🟢 Open |
+| [#4777](https://github.com/NOAA-EMC/global-workflow/issues/4777) | global-workflow | GFS coupled restart capability is failing `ee2` | 🟢 Open |
+| [#4686](https://github.com/NOAA-EMC/global-workflow/issues/4686) | global-workflow | Make postamble.sh a script instead of a function and trap it in each J-Job `ee2` | ✅ Closed |
+| [#4625](https://github.com/NOAA-EMC/global-workflow/issues/4625) | global-workflow | Bring WDQMS processing to dev/gfs.v17 | 🟢 Open |
+| [#4599](https://github.com/NOAA-EMC/global-workflow/issues/4599) | global-workflow | Disable certain module commands when running ecflow `ecflow` | ✅ Closed |
+| [#4551](https://github.com/NOAA-EMC/global-workflow/issues/4551) | global-workflow | Standard variables are explicitly declared at the top of each J-Job `ee2` | ✅ Closed |
+| [#4549](https://github.com/NOAA-EMC/global-workflow/issues/4549) | global-workflow | Reference ush/ scripts as needed instead of sourcing `jjob_shell_setup.sh` `ee2` `GFS V17` `GCAFS V1` | ✅ Closed |
+| [#4548](https://github.com/NOAA-EMC/global-workflow/issues/4548) | global-workflow | Author scripts for each of the bash_utils.sh functions `ee2` | ✅ Closed |
+| [#4539](https://github.com/NOAA-EMC/global-workflow/issues/4539) | global-workflow | Collect dcom tropcyc data `Static Data Mgmt` | 🟢 Open |
+| [#4422](https://github.com/NOAA-EMC/global-workflow/issues/4422) | global-workflow | Check config.resources for jobs over-utilizing CPUs | 🟢 Open |
+
+### 🌿 Branch Work
+| Branch | Work Commits |
+|--------|--------------|
+| `global-workflow/feature/err_exit_messages` | Apply suggestions from code review |
+
+
+### 💾 Work Summary
+Today, I focused on improving the error exit messages in the global workflow. I applied suggestions from the code review to enhance clarity and consistency in the messaging, ensuring that users receive clear feedback when errors occur. This work is crucial for improving the overall user experience and making debugging easier for developers.
+
+---
 ## April 17, 2026
 _Friday_
 
