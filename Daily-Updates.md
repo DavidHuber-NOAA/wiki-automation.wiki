@@ -1,3 +1,35 @@
+## April 21, 2026
+_Tuesday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4832](https://github.com/NOAA-EMC/global-workflow/pull/4832) | global-workflow | (dev/gfs.v17) Fix scripts to properly handle failures in piped commands | 🟢 Open |
+| [#4793](https://github.com/NOAA-EMC/global-workflow/pull/4793) | global-workflow | [develop] Add informative error messages to all err_exit calls | 🟢 Open |
+| [#4735](https://github.com/NOAA-EMC/global-workflow/pull/4735) | global-workflow | [develop] Re-enable and upgrade verif-global to use spack-stack 2.0.0, metplus 6, met 12 | 🟢 Open |
+| [#4711](https://github.com/NOAA-EMC/global-workflow/pull/4711) | global-workflow | [develop] Fix the meta gempak job so it can run in production mode | 🟢 Open |
+| [#13](https://github.com/NCO-HPC/prod_util/pull/13) | prod_util | Add error checking and hardening to err_chk and err_exit | 🟢 Open |
+
+### 🐛 Issues
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4777](https://github.com/NOAA-EMC/global-workflow/issues/4777) | global-workflow | GFS coupled restart capability is failing `ee2` | 🟢 Open |
+| [#4764](https://github.com/NOAA-EMC/global-workflow/issues/4764) | global-workflow | Add a setup script for GFS v17 `ee2` | ✅ Closed |
+
+### 🌿 Branch Work
+| Branch | Work Commits |
+|--------|--------------|
+| `global-workflow/feature/homeglobal_17` | Fix merge errors · More instances of gfs->global |
+| `global-workflow/feature/pipefail_v17` | Capture error rather than ignore it · Return cpreq to ln; move radstat back to original location · Enable pipefail checking |
+| `global-workflow/feature/realtime_meta` | Increase Gempak meta memory to 40GB · Remove working directories before creating them |
+| `global-workflow/feature/vg_update` | Update verif-global hash for improved standalone features |
+| `prod_util/feature/harden_err_scripts` | Remove COREROOT from err_exit · Check for two other undefined ECF variables · convert tabs to spaces · Add check for inability to cd to DATA. |
+
+
+### 💾 Work Summary
+Today, I focused on refining several features within the global workflow and production utility branches. I addressed merge errors and improved error handling by capturing issues rather than ignoring them, while also enhancing memory allocation for Gempak meta processing. Additionally, I updated the verification global hash to support improved standalone features and ensured that my scripts were more robust by checking for undefined variables and standardizing formatting. Overall, my work aimed to enhance the reliability and efficiency of our workflows.
+
+---
 ## April 20, 2026
 _Monday_
 
