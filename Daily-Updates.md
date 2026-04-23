@@ -1,3 +1,33 @@
+## April 22, 2026
+_Wednesday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4793](https://github.com/NOAA-EMC/global-workflow/pull/4793) | global-workflow | [develop] Add informative error messages to all err_exit calls | 🟣 Merged |
+| [#13](https://github.com/NCO-HPC/prod_util/pull/13) | prod_util | Add error checking and hardening to err_chk and err_exit | 🟣 Merged |
+| [#4832](https://github.com/NOAA-EMC/global-workflow/pull/4832) | global-workflow | (dev/gfs.v17) Fix scripts to properly handle failures in piped commands | 🟢 Open |
+
+### 🐛 Issues
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4822](https://github.com/NOAA-EMC/global-workflow/issues/4822) | global-workflow | (dev/gfs.v17) Develop a forecast manager for the global workflow | 🟢 Open |
+| [#4816](https://github.com/NOAA-EMC/global-workflow/issues/4816) | global-workflow | (develop) GFS coupled restart capability is failing | 🟢 Open |
+| [#4811](https://github.com/NOAA-EMC/global-workflow/issues/4811) | global-workflow | (develop) Add reason for failure into 'FATAL ERROR' message | ✅ Closed |
+| [#4802](https://github.com/NOAA-EMC/global-workflow/issues/4802) | global-workflow | Develop a forecast manager for the global workflow | 🟢 Open |
+| [#11](https://github.com/NCO-HPC/prod_util/issues/11) | prod_util | Check for undefined variables in err_chk and err_exit | ✅ Closed |
+
+### 🌿 Branch Work
+| Branch | Work Commits |
+|--------|--------------|
+| `global-workflow/feature/err_exit_messages` | Increase wallclock for gempak jobs to 10 minutes |
+| `global-workflow/feature/pipefail_v17` | Use develop's find · Revert find · Remove gsidiags copies |
+
+
+### 💾 Work Summary
+Today, I focused on enhancing error handling across multiple projects. I merged [#4793](https://github.com/NOAA-EMC/global-workflow/pull/4793), which adds informative error messages to all `err_exit` calls in the global-workflow repository, addressing a flagged issue for GCAFS. Additionally, I merged [#13](https://github.com/NCO-HPC/prod_util/pull/13), which introduced script-hardening features to the `err_chk` and `err_exit` scripts, ensuring that undefined variables are checked and correcting the use of the `-s` flag. I also increased the wallclock for gempak jobs to 10 minutes in the `global-workflow/feature/err_exit_messages` branch and made adjustments in the `global-workflow/feature/pipefail_v17` branch related to the `find` command and gsidiags copies.
+
+---
 ## April 21, 2026
 _Tuesday_
 
