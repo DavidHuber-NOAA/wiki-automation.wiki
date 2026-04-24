@@ -1,3 +1,30 @@
+## April 23, 2026
+_Thursday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#76](https://github.com/NOAA-EMC/NCEPLIBS-prod_util/pull/76) | NCEPLIBS-prod_util | Bring in updates from NCO v2.0.15 | 🟢 Open |
+| [#4839](https://github.com/NOAA-EMC/global-workflow/pull/4839) | global-workflow | Rename HOMEgfs to HOMEglobal; inherit HOMEgfs and set HOMEglobal in ecf scripts | 🟢 Open |
+| [#16](https://github.com/NCO-HPC/prod_util/pull/16) | prod_util | Add the option to source setpdy.sh directly | 🟢 Open |
+| [#4832](https://github.com/NOAA-EMC/global-workflow/pull/4832) | global-workflow | (dev/gfs.v17) Fix scripts to properly handle failures in piped commands | 🟢 Open |
+
+### 🐛 Issues
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4841](https://github.com/NOAA-EMC/global-workflow/issues/4841) | global-workflow | Modify the scrontab scripts to cycle through all launched CI tests | 🟢 Open |
+
+### 🌿 Branch Work
+| Branch | Work Commits |
+|--------|--------------|
+| `NCEPLIBS-prod_util/feature/nco_v2.0.15` | Sleep when killing a Slurm jobID · Bring in updates from NCO v2.0.15 |
+| `prod_util/feature/source_setpdy` | Cleanup setpdy.sh · Use export instead of declare · Add the capability to source setpdy directly |
+
+
+### 💾 Work Summary
+Today, I focused on enhancing the functionality and maintainability of the NCEPLIBS and prod_util projects. In the [NCEPLIBS-prod_util/feature/nco_v2.0.15] branch, I implemented a sleep mechanism when killing a Slurm jobID and integrated updates from NCO v2.0.15 to ensure compatibility. Meanwhile, in the [prod_util/feature/source_setpdy] branch, I cleaned up the setpdy.sh script by replacing declare with export and added the capability to source setpdy directly, streamlining the setup process for users.
+
+---
 ## April 22, 2026
 _Wednesday_
 
