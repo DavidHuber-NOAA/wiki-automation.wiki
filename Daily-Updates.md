@@ -1,3 +1,34 @@
+## May 5, 2026
+_Tuesday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#73](https://github.com/NOAA-EMC/wxflow/pull/73) | wxflow | Do not log `self` and do not write ANSI color codes when writing/piping output to a file | 🟣 Merged |
+| [#4887](https://github.com/NOAA-EMC/global-workflow/pull/4887) | global-workflow | Reinstate updates from dev/gfs.v17_20260505 following hotfixes | 🟢 Open |
+| [#4870](https://github.com/NOAA-EMC/global-workflow/pull/4870) | global-workflow | Create master scrontab script when running multiple cases | 🟢 Open |
+| [#4856](https://github.com/NOAA-EMC/global-workflow/pull/4856) | global-workflow | (develop) Reduce debug output from logit decorator | 🟢 Open |
+
+### 🐛 Issues
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4884](https://github.com/NOAA-EMC/global-workflow/issues/4884) | global-workflow | (GFS v17) Create a rocoto XML to run verification and archiving jobs alongside ecflow | 🟢 Open |
+| [#4868](https://github.com/NOAA-EMC/global-workflow/issues/4868) | global-workflow | Check all COMIN and COMOUT variables point to input/output directories | 🟢 Open |
+| [#1151](https://github.com/ufs-community/UFS_UTILS/issues/1151) | UFS_UTILS | GCAFS stability test failures in global_cycle/cycle.f90 | ✅ Closed |
+| [#70](https://github.com/NOAA-EMC/wxflow/issues/70) | wxflow | Detect when logging is directed to a file and remove formatting characters | ✅ Closed |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/no_self branch) | Update wxflow hash to head of develop |
+| global-workflow (feature/update_v17 branch) | [dev/gfs.v17] Fix gempak meta job so it can run in production mode (#486… |
+
+
+### 💾 Work Summary
+Merged [#73](https://github.com/NOAA-EMC/wxflow/pull/73) in wxflow to prevent logging of `self` and eliminate ANSI color codes in file output, enhancing log readability. Continued work on several open pull requests in global-workflow, including [#4887](https://github.com/NOAA-EMC/global-workflow/pull/4887) to reinstate updates from dev/gfs.v17_20260505 following hotfixes, and [#4870](https://github.com/NOAA-EMC/global-workflow/pull/4870) to create a master scrontab script to manage multiple cases efficiently. In-progress work included updating the wxflow hash to head of develop in branch global-workflow/feature/no_self and addressing the gempak meta job issue in branch global-workflow/feature/update_v17 to ensure production mode compatibility.
+
+---
+
 ## April 23, 2026
 _Thursday_
 
@@ -20,11 +51,11 @@ _Thursday_
 | `NCEPLIBS-prod_util/feature/nco_v2.0.15` | Sleep when killing a Slurm jobID · Bring in updates from NCO v2.0.15 |
 | `prod_util/feature/source_setpdy` | Cleanup setpdy.sh · Use export instead of declare · Add the capability to source setpdy directly |
 
-
 ### 💾 Work Summary
 Today, I focused on enhancing the functionality and maintainability of the NCEPLIBS and prod_util projects. In the [NCEPLIBS-prod_util/feature/nco_v2.0.15] branch, I implemented a sleep mechanism when killing a Slurm jobID and integrated updates from NCO v2.0.15 to ensure compatibility. Meanwhile, in the [prod_util/feature/source_setpdy] branch, I cleaned up the setpdy.sh script by replacing declare with export and added the capability to source setpdy directly, streamlining the setup process for users.
 
 ---
+
 ## April 22, 2026
 _Wednesday_
 
@@ -50,11 +81,11 @@ _Wednesday_
 | `global-workflow/feature/err_exit_messages` | Increase wallclock for gempak jobs to 10 minutes |
 | `global-workflow/feature/pipefail_v17` | Use develop's find · Revert find · Remove gsidiags copies |
 
-
 ### 💾 Work Summary
 Today, I focused on enhancing error handling across multiple projects. I merged [#4793](https://github.com/NOAA-EMC/global-workflow/pull/4793), which adds informative error messages to all `err_exit` calls in the global-workflow repository, addressing a flagged issue for GCAFS. Additionally, I merged [#13](https://github.com/NCO-HPC/prod_util/pull/13), which introduced script-hardening features to the `err_chk` and `err_exit` scripts, ensuring that undefined variables are checked and correcting the use of the `-s` flag. I also increased the wallclock for gempak jobs to 10 minutes in the `global-workflow/feature/err_exit_messages` branch and made adjustments in the `global-workflow/feature/pipefail_v17` branch related to the `find` command and gsidiags copies.
 
 ---
+
 ## April 21, 2026
 _Tuesday_
 
@@ -82,11 +113,11 @@ _Tuesday_
 | `global-workflow/feature/vg_update` | Update verif-global hash for improved standalone features |
 | `prod_util/feature/harden_err_scripts` | Remove COREROOT from err_exit · Check for two other undefined ECF variables · convert tabs to spaces · Add check for inability to cd to DATA. |
 
-
 ### 💾 Work Summary
 Today, I focused on refining several features within the global workflow and production utility branches. I addressed merge errors and improved error handling by capturing issues rather than ignoring them, while also enhancing memory allocation for Gempak meta processing. Additionally, I updated the verification global hash to support improved standalone features and ensured that my scripts were more robust by checking for undefined variables and standardizing formatting. Overall, my work aimed to enhance the reliability and efficiency of our workflows.
 
 ---
+
 ## April 20, 2026
 _Monday_
 
@@ -142,11 +173,11 @@ _Monday_
 |--------|--------------|
 | `global-workflow/feature/err_exit_messages` | Apply suggestions from code review |
 
-
 ### 💾 Work Summary
 Today, I focused on improving the error exit messages in the global workflow. I applied suggestions from the code review to enhance clarity and consistency in the messaging, ensuring that users receive clear feedback when errors occur. This work is crucial for improving the overall user experience and making debugging easier for developers.
 
 ---
+
 ## April 17, 2026
 _Friday_
 
@@ -178,11 +209,11 @@ _Friday_
 | `global-workflow/feature/err_exit_messages` | Correct JEDI LETKF error messages. · Corrected chgres_forenkf error message · Correct observer error message |
 | `global-workflow/fix/ecf_v17` | Update GDASApp to head of release/gfs.v17 |
 
-
 ### 💾 Work Summary
 Today, I focused on enhancing the GDASApp and global-workflow repositories by implementing ecFlow support and addressing issues related to the loading of prod_util. I merged [#2095](https://github.com/NOAA-EMC/GDASApp/pull/2095) to ensure that prod_util is not loaded when running in an ecflow environment, which is crucial for maintaining suite stability. Additionally, I worked on [#4667](https://github.com/NOAA-EMC/global-workflow/pull/4667) to introduce ecFlow support for GFS v17, making sure that modules are not reset during ecflow cases. I also made several updates to job configurations and error messages across various branches to improve overall functionality and clarity.
 
 ---
+
 ## April 16, 2026
 _Thursday_
 
@@ -213,11 +244,11 @@ _Thursday_
 | `global-workflow/feature/err_exit_messages` | Echo useful tropcy_relocate message · Correct || to && · Add missing error messages · [develop] Do not load prod_util or run module reset when running ecflow (#4657) |
 | `global-workflow/feature/realtime_meta` | Remove gdas from gempakmeta (doesn't exist) and increase memory request · Do not reset fhr · Use cpfs when writing to COM instead of mv · Switch to nagrib2_nc from nagrib |
 
-
 ### 💾 Work Summary
 Today, I merged the changes from [#4657](https://github.com/NOAA-EMC/global-workflow/pull/4657), which ensures that the prod_util module is not unloaded when running an ecflow suite, addressing a critical issue with module management. Additionally, I worked on the `global-workflow/feature/err_exit_messages` branch, where I improved the error messaging for the tropcy_relocate process and corrected logical operators for better clarity. I also made adjustments in the `global-workflow/feature/realtime_meta` branch by removing the non-existent gdas from gempakmeta, increasing the memory request, and ensuring that the output to COM uses cpfs instead of mv, which should enhance the overall efficiency of our workflows.
 
 ---
+
 ## April 15, 2026
 _Wednesday_
 
@@ -248,11 +279,11 @@ _Wednesday_
 | `global-workflow/feature/ee2_updates_from_gcafs` | Ignore sc2312 (again) · Apply suggestions from code review · Ignore sc2312 |
 | `global-workflow/feature/realtime_meta` | Remove redundant fhend check |
 
-
 ### 💾 Work Summary
 Today, I focused on refining the functionality of the `global-workflow` components. In the `feature/ee2_updates_from_gcafs` branch, I addressed feedback from the code review by applying suggestions and ensuring that the `sc2312` issue is consistently ignored. Meanwhile, in the `feature/realtime_meta` branch, I streamlined the code by removing a redundant check for `fhend`, which should enhance performance and clarity.
 
 ---
+
 ## April 14, 2026
 _Tuesday_
 
@@ -276,11 +307,11 @@ _Tuesday_
 |--------|--------------|
 | `global-workflow/feature/ee2_updates_from_gcafs` | HOMEglobal to HOMEgfs |
 
-
 ### 💾 Work Summary
 Today, I focused on updating the global workflow by renaming the HOMEglobal variable to HOMEgfs in the branch `global-workflow/feature/ee2_updates_from_gcafs`. This change is aimed at improving consistency across our codebase and aligning with the new naming conventions we've established. I didn't work on any pull requests or commits on PR branches today, but I made sure to thoroughly test the updates in the branch to ensure everything functions as expected.
 
 ---
+
 ## April 13, 2026
 _Monday_
 
@@ -309,11 +340,11 @@ _Monday_
 | `global-workflow/fix/ecf_v17` | Reinstate set +x |
 | `global-workflow/fix/ecflow_load` | Make new ush scripts executable · Update GDASApp hash to include prod_util ecf fix |
 
-
 ### 💾 Work Summary
 Today, I focused on enhancing the global workflow by reinstating the executable permission for certain scripts and ensuring that the new ush scripts are also executable. I updated the GDASApp hash to incorporate the recent ecf fix from prod_util, which should improve our overall functionality. These changes are aimed at streamlining our processes and ensuring that all necessary components are properly configured for execution.
 
 ---
+
 ## April 10, 2026
 _Friday_
 
@@ -336,11 +367,11 @@ _Friday_
 |--------|--------------|
 | `global-workflow/fix/ecf_v17` | Add missing ex-script · Correct FORECAST_HOUR for atmanlprod jobs. · Revert ex-script to executable type · Remove more dead links |
 
-
 ### 💾 Work Summary
 Today, I merged the changes from [#2118](https://github.com/NOAA-EMC/GDASApp/pull/2118), which prevents the loading of prod_util when running ecflow cases to avoid variable clobbering issues. Additionally, I worked on the `global-workflow/fix/ecf_v17` branch, where I added a missing ex-script, corrected the FORECAST_HOUR for atmanlprod jobs, and reverted the ex-script to its executable type. These updates are crucial for ensuring that our workflows run smoothly without unnecessary dependencies.
 
 ---
+
 ## April 09, 2026
 _Thursday_
 
@@ -362,11 +393,11 @@ _Thursday_
 | `global-workflow/feature/install_gfs` | Fix and refine setup script for GFS · Replace gcafs with gfs |
 | `global-workflow/fix/ecf_v17` | Add missing set +x · Remove extra set -x · Re-establish scripts link · Remove links (for real) |
 
-
 ### 💾 Work Summary
 Today, I merged the changes from [#4742](https://github.com/NOAA-EMC/global-workflow/pull/4742), which successfully removed runtime dependencies on sorc from the GFS v17 development branch. I also focused on refining the setup script for GFS in the feature branch, ensuring that gcafs was replaced with gfs for clarity and functionality. Additionally, I addressed some issues in the ecf_v17 fix branch by adding a missing `set +x` and removing an unnecessary `set -x`, while re-establishing the scripts link to maintain consistency across our workflow.
 
 ---
+
 ## April 08, 2026
 _Wednesday_
 
@@ -384,6 +415,7 @@ _Wednesday_
 _No activity recorded for April 08, 2026._
 
 ---
+
 ## April 07, 2026
 _Tuesday_
 
@@ -409,11 +441,11 @@ _Tuesday_
 | `global-workflow/feature/install_gfs` | Initial import of setup script |
 | `global-workflow/fix/remove_sorc_dep_17` | Reviewdog flag |
 
-
 ### 💾 Work Summary
 Today, I focused on enhancing error messaging and improving the installation process for our global workflow. In the [global-workflow/feature/err_exit_messages] branch, I added missing error exit messages to all relevant calls, ensuring better clarity for debugging. Additionally, I initiated the setup script in the [global-workflow/feature/install_gfs] branch to streamline the installation process, while also implementing a Reviewdog flag in the [global-workflow/fix/remove_sorc_dep_17] branch to improve our code quality checks.
 
 ---
+
 ## April 06, 2026
 _Monday_
 
@@ -441,11 +473,11 @@ _Monday_
 | `global-workflow/feature/realtime_meta` | Increase wallclock request for gempakmeta job · Remove duplicate dependency · Revert production-like workflow changes · Export fend for gempak ush scripts |
 | `global-workflow/fix/remove_sorc_dep_17` | De-template COM in v17 (#4707) |
 
-
 ### 💾 Work Summary
 Today, I focused on improving the global workflow by merging two significant pull requests: [#4736](https://github.com/NOAA-EMC/global-workflow/pull/4736), which adds an `err_exit` call in `exgfs_wave_prep.sh` to ensure fatal errors are not masked, and [#4707](https://github.com/NOAA-EMC/global-workflow/pull/4707), which de-templates the COM declarations in GFS v17 for clarity. Additionally, I made adjustments in the `global-workflow/feature/realtime_meta` branch by increasing the wallclock request for the gempakmeta job, removing a duplicate dependency, and reverting some production-like workflow changes. I also continued working on the `global-workflow/fix/remove_sorc_dep_17` branch to finalize the de-templating of COM in v17.
 
 ---
+
 ## April 03, 2026
 _Friday_
 
@@ -459,6 +491,7 @@ _No issue activity for this date._
 _No activity recorded for April 03, 2026._
 
 ---
+
 ## April 02, 2026
 _Thursday_
 
@@ -482,11 +515,11 @@ _Thursday_
 |--------|--------------|
 | `prod_util/feature/harden_err_scripts` | Remove COREROOT from err_exit |
 
-
 ### 💾 Work Summary
 Today, I focused on enhancing the error handling scripts by removing the COREROOT variable from the `err_exit` function in the `prod_util/feature/harden_err_scripts` branch. This change aims to streamline the error reporting process and improve the overall robustness of the scripts. Although I didn't create any pull requests today, I made significant progress on this branch, which will contribute to better error management in our production environment.
 
 ---
+
 ## April 01, 2026
 _Wednesday_
 
@@ -515,11 +548,11 @@ _Wednesday_
 | `global-workflow/fix/sorc_refs_gcafs` | Update code owners |
 | `global-workflow/fix/wave_prep_err_exit` | Call err_exit if NCLEN fails |
 
-
 ### 💾 Work Summary
 Today, I focused on cleaning up the global workflow repository by merging several pull requests aimed at removing outdated dependencies and references. I successfully merged [#4740](https://github.com/NOAA-EMC/global-workflow/pull/4740) to eliminate sorc runtime dependencies from the GCAFS environment, and [#4737](https://github.com/NOAA-EMC/global-workflow/pull/4737) to remove the last references to Jet and S4. Additionally, I made updates to ensure that the NCO bug report issue template no longer assigns anyone by default, as seen in [#4739](https://github.com/NOAA-EMC/global-workflow/pull/4739). I also worked directly in branches to change `HOMEglobal` to `HOMEgfs` and to implement error handling for NCLEN failures, further streamlining our codebase.
 
 ---
+
 ## March 31, 2026
 _Tuesday_
 
@@ -551,11 +584,11 @@ _Tuesday_
 | `global-workflow/remove_jet_s4` | Remove Jet and S4 references · Revert "Re-enable and upgrade verif-global to use spack-stack 2.0.0, metplus 6, met 12" (#4734) |
 | `prod_util/feature/harden_err_scripts` | Check for two other undefined ECF variables · convert tabs to spaces · Add check for inability to cd to DATA. · Add error checking and hardening to err_chk and err_exit |
 
-
 ### 💾 Work Summary
 Today, I focused on reverting the recent upgrade of the verif-global package to ensure compatibility with MET/METplus v9/v3 while we address ongoing issues. I merged [#4734](https://github.com/NOAA-EMC/global-workflow/pull/4734) and made additional changes across several branches to ensure that the reversion is consistently applied, including updates to the HOMEglobal loading logic and error handling in the wave preparation scripts. Additionally, I worked on updating the NCO bug report issue template to prevent automatic assignments and the addition of the defunct `triage` label, which I have proposed in [#4739](https://github.com/NOAA-EMC/global-workflow/pull/4739).
 
 ---
+
 ## March 30, 2026
 _Monday_
 
@@ -571,6 +604,7 @@ _No issue activity for this date._
 _No activity recorded for March 30, 2026._
 
 ---
+
 ## March 27, 2026
 _Friday_
 
@@ -584,6 +618,7 @@ _No issue activity for this date._
 _No activity recorded for March 27, 2026._
 
 ---
+
 ## March 26, 2026
 _Thursday_
 
@@ -614,11 +649,11 @@ _Thursday_
 |--------|--------------|
 | `global-workflow/feature/realtime_meta` | Fix pycodestyle · Change ! -f to -f poescript |
 
-
 ### 💾 Work Summary
 Today, I focused on improving the code quality in the `global-workflow/feature/realtime_meta` branch by fixing pycodestyle issues and updating the conditional logic from `! -f` to `-f` in the poescript component. These changes were aimed at ensuring better adherence to coding standards and enhancing the functionality of the feature I'm developing. While there were no pull requests or commits on PR branches today, I made significant progress on refining this feature in preparation for future integration.
 
 ---
+
 ## March 25, 2026
 _Wednesday_
 
@@ -644,4 +679,3 @@ On March 25, 2026, the developer merged PR #4455, which re-enabled the verif-glo
 Automatically generated daily activity summaries.
 
 ---
-
