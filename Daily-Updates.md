@@ -1,3 +1,34 @@
+## May 6, 2026
+_Wednesday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4887](https://github.com/NOAA-EMC/global-workflow/pull/4887) | global-workflow | (dev/gfs.v17) Reinstate updates from dev/gfs.v17_20260505 following hotfixes | 🟣 Merged |
+| [#4870](https://github.com/NOAA-EMC/global-workflow/pull/4870) | global-workflow | (develop) Create master scrontab script when running multiple cases | 🟣 Merged |
+| [#4891](https://github.com/NOAA-EMC/global-workflow/pull/4891) | global-workflow | (dev/gfs.v17) Introduce master scron job | ⬜ Draft |
+| [#4839](https://github.com/NOAA-EMC/global-workflow/pull/4839) | global-workflow | (dev/gfs.v17) Rename HOMEgfs to HOMEglobal; inherit HOMEgfs and set HOMEglobal in ecf scripts | ⬜ Draft |
+
+### 🐛 Issues
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4884](https://github.com/NOAA-EMC/global-workflow/issues/4884) | global-workflow | (GFS v17) Create a rocoto XML to run verification and archiving jobs alongside ecflow | 🟢 Open |
+| [#4841](https://github.com/NOAA-EMC/global-workflow/issues/4841) | global-workflow | Modify the scrontab scripts to cycle through all launched CI tests | ✅ Closed |
+| [#4812](https://github.com/NOAA-EMC/global-workflow/issues/4812) | global-workflow | (dev/gfs.v17) Add reason for failure into 'FATAL ERROR' message | 🟢 Open |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/homeglobal_17 branch) | Update GDASApp hash to include updated ioda · Update gdasapp hash to include newest v17 jcb-gdas hash · HOMEgfs->HOMEglobal in build script |
+| global-workflow (feature/scron_master_v17 branch) | Introduce scron master script to dev/gfs.v17 |
+| GDASApp (feature/homeglobal_v17 branch) | Update ioda hash · Update jcb-gdas hash to head of release/v17 |
+
+
+### 💾 Work Summary
+Merged PRs [#4887](https://github.com/NOAA-EMC/global-workflow/pull/4887) and [#4870](https://github.com/NOAA-EMC/global-workflow/pull/4870) in global-workflow reinstated updates from dev/gfs.v17 and created a master scrontab script for managing multiple cases, respectively. Continued work on branches global-workflow/feature/homeglobal_17 and global-workflow/feature/scron_master_v17, updating GDASApp and gdasapp hashes, and introducing a scron master script. Reviewed PRs [#4796](https://github.com/NOAA-EMC/global-workflow/pull/4796) and [#4879](https://github.com/NOAA-EMC/global-workflow/pull/4879), providing comments to enhance the GFSv17 processing and surface preparation updates.
+
+---
+
 ## May 5, 2026
 _Tuesday_
 
@@ -22,7 +53,6 @@ _Tuesday_
 |---------------------|------------------|
 | global-workflow (feature/no_self branch) | Update wxflow hash to head of develop |
 | global-workflow (feature/update_v17 branch) | [dev/gfs.v17] Fix gempak meta job so it can run in production mode (#486… |
-
 
 ### 💾 Work Summary
 Merged [#73](https://github.com/NOAA-EMC/wxflow/pull/73) in wxflow to prevent logging of `self` and eliminate ANSI color codes in file output, enhancing log readability. Continued work on several open pull requests in global-workflow, including [#4887](https://github.com/NOAA-EMC/global-workflow/pull/4887) to reinstate updates from dev/gfs.v17_20260505 following hotfixes, and [#4870](https://github.com/NOAA-EMC/global-workflow/pull/4870) to create a master scrontab script to manage multiple cases efficiently. In-progress work included updating the wxflow hash to head of develop in branch global-workflow/feature/no_self and addressing the gempak meta job issue in branch global-workflow/feature/update_v17 to ensure production mode compatibility.
