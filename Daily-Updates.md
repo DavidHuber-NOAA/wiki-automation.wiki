@@ -1,3 +1,33 @@
+## May 7, 2026
+_Thursday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#3](https://github.com/lgannoaa/global-workflow/pull/3) | global-workflow | Shfmt ecflow update | 🟣 Merged |
+| [#4893](https://github.com/NOAA-EMC/global-workflow/pull/4893) | global-workflow | (dev/gfs.v17) Make COMOUT directories in regrid J-Job | 🟣 Merged |
+| [#4856](https://github.com/NOAA-EMC/global-workflow/pull/4856) | global-workflow | (develop) Reduce debug output from logit decorator | 🟣 Merged |
+| [#4896](https://github.com/NOAA-EMC/global-workflow/pull/4896) | global-workflow | Do not trap exits within err_exit | 🟢 Open |
+
+### 🐛 Issues
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4884](https://github.com/NOAA-EMC/global-workflow/issues/4884) | global-workflow | (GFS v17) Create a rocoto XML to run verification and archiving jobs alongside ecflow | 🟢 Open |
+| [#4087](https://github.com/NOAA-EMC/global-workflow/issues/4087) | global-workflow | gfs_gempakmeta occasionally runs out of memory | 🟢 Open |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (dev/gfs.v17_candidate branch) | Apply safe shfmt suggestions. · More safe shfmt changes. · chmod +x exglobal_fsm.sh |
+| global-workflow (fix/err_exit_pgmout branch) | Make COMOUT directories in regrid J-Job · Check that pmgout exists before trying to delete it. · Call err_exit if exglobal_stage_ic.py fails |
+| global-workflow (shfmt_ecflow_update branch) | Apply safe shfmt suggestions. · More safe shfmt changes. · chmod +x exglobal_fsm.sh |
+
+
+### 💾 Work Summary
+Merged several pull requests in the global-workflow repository, including updates to shfmt and shellcheck for the exglobal_fsm.sh and setup_ecf_links.sh scripts in [#3](https://github.com/lgannoaa/global-workflow/pull/3). Addressed issues in the regrid J-Job by renaming `COMIN_ATMOS_ANALYSIS` to `COMOUT_ATMOS_ANALYSIS` and ensuring the creation of `COMOUT` directories in [#4893](https://github.com/NOAA-EMC/global-workflow/pull/4893). Reduced debug output from logit decorator in [#4856](https://github.com/NOAA-EMC/global-workflow/pull/4856). Continued work on branches global-workflow/dev/gfs.v17_candidate and global-workflow/fix/err_exit_pgmout, focusing on applying shfmt suggestions and ensuring correct error handling in the err_exit function.
+
+---
+
 ## May 6, 2026
 _Wednesday_
 
@@ -22,7 +52,6 @@ _Wednesday_
 | global-workflow (feature/homeglobal_17 branch) | Update GDASApp hash to include updated ioda · Update gdasapp hash to include newest v17 jcb-gdas hash · HOMEgfs->HOMEglobal in build script |
 | global-workflow (feature/scron_master_v17 branch) | Introduce scron master script to dev/gfs.v17 |
 | GDASApp (feature/homeglobal_v17 branch) | Update ioda hash · Update jcb-gdas hash to head of release/v17 |
-
 
 ### 💾 Work Summary
 Merged PRs [#4887](https://github.com/NOAA-EMC/global-workflow/pull/4887) and [#4870](https://github.com/NOAA-EMC/global-workflow/pull/4870) in global-workflow reinstated updates from dev/gfs.v17 and created a master scrontab script for managing multiple cases, respectively. Continued work on branches global-workflow/feature/homeglobal_17 and global-workflow/feature/scron_master_v17, updating GDASApp and gdasapp hashes, and introducing a scron master script. Reviewed PRs [#4796](https://github.com/NOAA-EMC/global-workflow/pull/4796) and [#4879](https://github.com/NOAA-EMC/global-workflow/pull/4879), providing comments to enhance the GFSv17 processing and surface preparation updates.
