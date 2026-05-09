@@ -1,3 +1,33 @@
+## May 8, 2026
+_Friday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4901](https://github.com/NOAA-EMC/global-workflow/pull/4901) | global-workflow | Add a button to auto-launch CI on GitLab on Derecho | 🟣 Merged |
+| [#4896](https://github.com/NOAA-EMC/global-workflow/pull/4896) | global-workflow | Do not trap exits within err_exit | 🟢 Open |
+| [#4866](https://github.com/NOAA-EMC/global-workflow/pull/4866) | global-workflow | (develop) Capture exglobal_stage_ic.py error instead of exiting immediately | 🟢 Open |
+
+### 🐛 Issues
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4900](https://github.com/NOAA-EMC/global-workflow/issues/4900) | global-workflow | Remove features not needed (or unusable) in production | 🟢 Open |
+| [#4899](https://github.com/NOAA-EMC/global-workflow/issues/4899) | global-workflow | Disable the postamble prior to production testing | 🟢 Open |
+| [#4436](https://github.com/NOAA-EMC/global-workflow/issues/4436) | global-workflow | gfs_gempakmeta job fails when run in production-like method `ee2` `GFS V17` `ecflow` | ✅ Closed |
+| [#4087](https://github.com/NOAA-EMC/global-workflow/issues/4087) | global-workflow | gfs_gempakmeta occasionally runs out of memory | ✅ Closed |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (dev/gfs.v17_candidate branch) | Either call qdel or ecflow_client --kill, not both · Remove debug set -x |
+| global-workflow (fix/err_exit_pgmout branch) | Either call qdel or ecflow_client --kill, not both · Remove debug set -x |
+
+
+### 💾 Work Summary
+Merged [#4901](https://github.com/NOAA-EMC/global-workflow/pull/4901), adding a button to auto-launch CI on GitLab with a 'derecho' boolean input for the pipeline trigger. Continued work on [#4896](https://github.com/NOAA-EMC/global-workflow/pull/4896) to remove traps within `err_exit`, ensuring that `qdel` and ecflow do not exit prematurely. Addressed a silent failure in [#4866](https://github.com/NOAA-EMC/global-workflow/pull/4866) by capturing errors in `exglobal_stage_ic.py`. In-progress work on the global-workflow/dev/gfs.v17_candidate branch involved refining the logic to either call `qdel` or `ecflow_client --kill`, while also removing debug statements. Similar adjustments were made in the global-workflow/fix/err_exit_pgmout branch.
+
+---
+
 ## May 7, 2026
 _Thursday_
 
@@ -21,7 +51,6 @@ _Thursday_
 | global-workflow (dev/gfs.v17_candidate branch) | Apply safe shfmt suggestions. · More safe shfmt changes. · chmod +x exglobal_fsm.sh |
 | global-workflow (fix/err_exit_pgmout branch) | Make COMOUT directories in regrid J-Job · Check that pmgout exists before trying to delete it. · Call err_exit if exglobal_stage_ic.py fails |
 | global-workflow (shfmt_ecflow_update branch) | Apply safe shfmt suggestions. · More safe shfmt changes. · chmod +x exglobal_fsm.sh |
-
 
 ### 💾 Work Summary
 Merged several pull requests in the global-workflow repository, including updates to shfmt and shellcheck for the exglobal_fsm.sh and setup_ecf_links.sh scripts in [#3](https://github.com/lgannoaa/global-workflow/pull/3). Addressed issues in the regrid J-Job by renaming `COMIN_ATMOS_ANALYSIS` to `COMOUT_ATMOS_ANALYSIS` and ensuring the creation of `COMOUT` directories in [#4893](https://github.com/NOAA-EMC/global-workflow/pull/4893). Reduced debug output from logit decorator in [#4856](https://github.com/NOAA-EMC/global-workflow/pull/4856). Continued work on branches global-workflow/dev/gfs.v17_candidate and global-workflow/fix/err_exit_pgmout, focusing on applying shfmt suggestions and ensuring correct error handling in the err_exit function.
