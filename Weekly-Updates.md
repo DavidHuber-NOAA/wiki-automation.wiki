@@ -1,3 +1,39 @@
+## Week of 5/4/2026-5/8/2026
+_Automatically maintained log of weekly GitHub activity._
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4901](https://github.com/NOAA-EMC/global-workflow/pull/4901) | global-workflow | Add a button to auto-launch CI on GitLab on Derecho | 🟣 Merged |
+| [#3](https://github.com/lgannoaa/global-workflow/pull/3) | global-workflow | Shfmt ecflow update | 🟣 Merged |
+| [#4893](https://github.com/NOAA-EMC/global-workflow/pull/4893) | global-workflow | (dev/gfs.v17) Make COMOUT directories in regrid J-Job | 🟣 Merged |
+| [#4887](https://github.com/NOAA-EMC/global-workflow/pull/4887) | global-workflow | (dev/gfs.v17) Reinstate updates from dev/gfs.v17_20260505 following hotfixes | 🟣 Merged |
+| [#4870](https://github.com/NOAA-EMC/global-workflow/pull/4870) | global-workflow | (develop) Create master scrontab script when running multiple cases | 🟣 Merged |
+| [#4856](https://github.com/NOAA-EMC/global-workflow/pull/4856) | global-workflow | (develop) Reduce debug output from logit decorator | 🟣 Merged |
+| [#73](https://github.com/NOAA-EMC/wxflow/pull/73) | wxflow | Do not log `self` and do not write ANSI color codes when writing/piping output to a file | 🟣 Merged |
+| [#4896](https://github.com/NOAA-EMC/global-workflow/pull/4896) | global-workflow | Do not trap exits within err_exit | 🟢 Open |
+| [#4891](https://github.com/NOAA-EMC/global-workflow/pull/4891) | global-workflow | (dev/gfs.v17) Introduce master scron job | ⬜ Draft |
+| [#4866](https://github.com/NOAA-EMC/global-workflow/pull/4866) | global-workflow | (develop) Capture exglobal_stage_ic.py error instead of exiting immediately | 🟢 Open |
+| [#4839](https://github.com/NOAA-EMC/global-workflow/pull/4839) | global-workflow | (dev/gfs.v17) Rename HOMEgfs to HOMEglobal; inherit HOMEgfs and set HOMEglobal in ecf scripts | ⬜ Draft |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (dev/gfs.v17_candidate branch) | (dev/gfs.v17) Reinstate updates from dev/gfs.v17_20260505 following hotf… · Apply safe shfmt suggestions. · More safe shfmt changes. |
+| global-workflow (feature/homeglobal_17 branch) | [dev/gfs.v17] Fix gempak meta job so it can run in production mode (#486… · Update GDASApp hash to include updated ioda · Update gdasapp hash to include newest v17 jcb-gdas hash |
+| global-workflow (feature/no_self branch) | Update wxflow hash to head of develop · Create master scrontab script when running multiple cases (#4870) |
+| global-workflow (feature/scron_master_v17 branch) | Introduce scron master script to dev/gfs.v17 |
+| global-workflow (feature/update_v17 branch) | [dev/gfs.v17] Fix gempak meta job so it can run in production mode (#486… |
+| global-workflow (fix/err_exit_pgmout branch) | (dev/gfs.v17) Reinstate updates from dev/gfs.v17_20260505 following hotf… · Make COMOUT directories in regrid J-Job · Check that pmgout exists before trying to delete it. |
+| global-workflow (shfmt_ecflow_update branch) | (dev/gfs.v17) Reinstate updates from dev/gfs.v17_20260505 following hotf… · Apply safe shfmt suggestions. · More safe shfmt changes. |
+| GDASApp (feature/homeglobal_v17 branch) | Update ioda hash · Update jcb-gdas hash to head of release/v17 |
+
+
+### 💾 Work Summary
+Merged several pull requests in global-workflow, including the addition of a button to auto-launch CI on GitLab and updates to scripts for improved logging and error handling. Addressed issues related to directory management in regrid J-Jobs and reinstated previous updates following hotfixes. Continued work on branches such as global-workflow/dev/gfs.v17_candidate and global-workflow/feature/homeglobal_17, focusing on applying safe shfmt suggestions and updating application hashes. Opened issues to streamline production features and disable unnecessary postamble steps. Reviewed multiple pull requests, providing comments and approvals to enhance the overall functionality and reliability of the workflow.
+
+---
+
 ## Week of 4/20/2026-4/24/2026
 _Automatically maintained log of weekly GitHub activity._
 
@@ -28,7 +64,6 @@ _Automatically maintained log of weekly GitHub activity._
 | GDASApp (feature/homeglobal_v17 branch) | Update gfs variables to global |
 | prod_util (feature/harden_err_scripts branch) | Add error checking and hardening to err_chk and err_exit · Add check for inability to cd to DATA. · convert tabs to spaces |
 | prod_util (feature/source_setpdy branch) | Add the capability to source setpdy directly · Use export instead of declare · Cleanup setpdy.sh |
-
 
 ### 💾 Work Summary
 - Merged [#4842](https://github.com/NOAA-EMC/global-workflow/pull/4842) in global-workflow, implementing a hotfix to update J-Job and ex-script lists in `setup_gfs_for_nco.py` to support ecflow.
