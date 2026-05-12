@@ -1,3 +1,36 @@
+## May 11, 2026
+_Monday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4896](https://github.com/NOAA-EMC/global-workflow/pull/4896) | global-workflow | Do not trap exits within err_exit | 🟣 Merged |
+| [#4891](https://github.com/NOAA-EMC/global-workflow/pull/4891) | global-workflow | (dev/gfs.v17) Introduce master scron job | 🟢 Open |
+| [#4839](https://github.com/NOAA-EMC/global-workflow/pull/4839) | global-workflow | (dev/gfs.v17) Rename HOMEgfs to HOMEglobal; inherit HOMEgfs and set HOMEglobal in ecf scripts | ⬜ Draft |
+
+### 🐛 Issues
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4905](https://github.com/NOAA-EMC/global-workflow/issues/4905) | global-workflow | Run the global workflow without the sorc directory `ee2` | 🟢 Open |
+| [#4884](https://github.com/NOAA-EMC/global-workflow/issues/4884) | global-workflow | (GFS v17) Create a rocoto XML to run verification and archiving jobs alongside ecflow | 🟢 Open |
+| [#4817](https://github.com/NOAA-EMC/global-workflow/issues/4817) | global-workflow | (dev/gfs.v17) GFS coupled restart capability is failing | ✅ Closed |
+| [#4816](https://github.com/NOAA-EMC/global-workflow/issues/4816) | global-workflow | (develop) GFS coupled restart capability is failing | ✅ Closed |
+| [#4801](https://github.com/NOAA-EMC/global-workflow/issues/4801) | global-workflow | (dev/gfs.v17) Switch to VARglobal, inherit `HOME${NET}` in the ecf scripts, and set `HOMEglobal` | 🟢 Open |
+| [#4798](https://github.com/NOAA-EMC/global-workflow/issues/4798) | global-workflow | Write a standard variable jinja template mimicking jjob_standard_vars.sh | 🟢 Open |
+| [#4777](https://github.com/NOAA-EMC/global-workflow/issues/4777) | global-workflow | GFS coupled restart capability is failing `ee2` | ✅ Closed |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/homeglobal_17 branch) | Do not trap exits within err_exit (#4896) · Add rocoto helper functions |
+| global-workflow (feature/scron_master_v17 branch) | Do not trap exits within err_exit (#4896) |
+
+
+### 💾 Work Summary
+Merged [#4896](https://github.com/NOAA-EMC/global-workflow/pull/4896) in global-workflow, which removed traps within `err_exit` to prevent premature exits from `qdel` and ecflow. Added a test for the existence of `pgmout` before attempting to use it. Continued work on the branch global-workflow/feature/homeglobal_17, focusing on the implementation of rocoto helper functions. Progressed on the branch global-workflow/feature/scron_master_v17, which introduces a master scron script for running `generate_workflows.sh` on Gaea, streamlining the creation of multiple scron entries. Opened additional pull requests [#4891](https://github.com/NOAA-EMC/global-workflow/pull/4891) and [#4839](https://github.com/NOAA-EMC/global-workflow/pull/4839) for further enhancements.
+
+---
+
 ## May 8, 2026
 _Friday_
 
@@ -21,7 +54,6 @@ _Friday_
 |---------------------|------------------|
 | global-workflow (dev/gfs.v17_candidate branch) | Either call qdel or ecflow_client --kill, not both · Remove debug set -x |
 | global-workflow (fix/err_exit_pgmout branch) | Either call qdel or ecflow_client --kill, not both · Remove debug set -x |
-
 
 ### 💾 Work Summary
 Merged [#4901](https://github.com/NOAA-EMC/global-workflow/pull/4901), adding a button to auto-launch CI on GitLab with a 'derecho' boolean input for the pipeline trigger. Continued work on [#4896](https://github.com/NOAA-EMC/global-workflow/pull/4896) to remove traps within `err_exit`, ensuring that `qdel` and ecflow do not exit prematurely. Addressed a silent failure in [#4866](https://github.com/NOAA-EMC/global-workflow/pull/4866) by capturing errors in `exglobal_stage_ic.py`. In-progress work on the global-workflow/dev/gfs.v17_candidate branch involved refining the logic to either call `qdel` or `ecflow_client --kill`, while also removing debug statements. Similar adjustments were made in the global-workflow/fix/err_exit_pgmout branch.
