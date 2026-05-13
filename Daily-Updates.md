@@ -1,3 +1,31 @@
+## May 12, 2026
+_Tuesday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4910](https://github.com/NOAA-EMC/global-workflow/pull/4910) | global-workflow | (dev/gcafs.v1) Reduce logging information from wxflow and trace python code | 🟢 Open |
+
+### 🐛 Issues
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4908](https://github.com/NOAA-EMC/global-workflow/issues/4908) | global-workflow | (dev/gfs.v17) Recursive links created by link_workflow.sh | 🟢 Open |
+| [#4805](https://github.com/NOAA-EMC/global-workflow/issues/4805) | global-workflow | (dev/gcafs.v1) Explicitly source config files and .env files in J-Jobs | ✅ Closed |
+| [#4550](https://github.com/NOAA-EMC/global-workflow/issues/4550) | global-workflow | Explicitly source config files and .env files in J-Jobs `ee2` `GFS V17` | 🟢 Open |
+| [#4547](https://github.com/NOAA-EMC/global-workflow/issues/4547) | global-workflow | Extract the contents of the jjob_header.sh and preamble.sh scripts and sub-scripts and use only the appropriate parts as needed `Epic` `ee2` `GFS V17` | 🟢 Open |
+| [#4546](https://github.com/NOAA-EMC/global-workflow/issues/4546) | global-workflow | EE2 Updates For GCAFS v1 and GFS v17 `Epic` `ee2` `GFS V17` | 🟢 Open |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/log_python branch) | Reducing tracing · Exclude wxflow as well · Ignore __init__ modules |
+
+
+### 💾 Work Summary
+Reduced logging information in the wxflow component of the global-workflow repository through the open pull request [#4910](https://github.com/NOAA-EMC/global-workflow/pull/4910). Focused on minimizing the amount of data written to log files, including the removal of ANSI color codes and unnecessary details from `self`. Worked on the branch global-workflow/feature/log_python to further refine logging by excluding wxflow and ignoring `__init__` modules. Addressed various issues such as correcting path separators and adding missing double quotes as part of the logging reduction effort.
+
+---
+
 ## May 11, 2026
 _Monday_
 
@@ -24,7 +52,6 @@ _Monday_
 |---------------------|------------------|
 | global-workflow (feature/homeglobal_17 branch) | Do not trap exits within err_exit (#4896) · Add rocoto helper functions |
 | global-workflow (feature/scron_master_v17 branch) | Do not trap exits within err_exit (#4896) |
-
 
 ### 💾 Work Summary
 Merged [#4896](https://github.com/NOAA-EMC/global-workflow/pull/4896) in global-workflow, which removed traps within `err_exit` to prevent premature exits from `qdel` and ecflow. Added a test for the existence of `pgmout` before attempting to use it. Continued work on the branch global-workflow/feature/homeglobal_17, focusing on the implementation of rocoto helper functions. Progressed on the branch global-workflow/feature/scron_master_v17, which introduces a master scron script for running `generate_workflows.sh` on Gaea, streamlining the creation of multiple scron entries. Opened additional pull requests [#4891](https://github.com/NOAA-EMC/global-workflow/pull/4891) and [#4839](https://github.com/NOAA-EMC/global-workflow/pull/4839) for further enhancements.
