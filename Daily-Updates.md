@@ -1,3 +1,25 @@
+## May 13, 2026
+_Wednesday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4910](https://github.com/NOAA-EMC/global-workflow/pull/4910) | global-workflow | (dev/gcafs.v1) Reduce logging information from wxflow and trace python code | 🟣 Merged |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/log_python branch) | Reduce debug output from logit decorator (#4856) · Update paths for GCAFS ignore |
+
+
+### 💾 Work Summary
+Merged [#4910](https://github.com/NOAA-EMC/global-workflow/pull/4910) in global-workflow, which reduced logging information from wxflow and trace python code, minimizing the amount of data written to log files, including ANSI color codes and unnecessary environment details. Continued work in branch global-workflow/feature/log_python focused on reducing debug output from the logit decorator and updating paths for GCAFS ignore. Reviewed two pull requests, providing comments on [#4911](https://github.com/NOAA-EMC/global-workflow/pull/4911), addressing a package level change for COM paths, and [#4898](https://github.com/NOAA-EMC/global-workflow/pull/4898), which fixed a multiple copying issue in the regrid code.
+
+---
+
 ## May 12, 2026
 _Tuesday_
 
@@ -19,7 +41,6 @@ _Tuesday_
 | Repository (branch) | Work Description |
 |---------------------|------------------|
 | global-workflow (feature/log_python branch) | Reducing tracing · Exclude wxflow as well · Ignore __init__ modules |
-
 
 ### 💾 Work Summary
 Reduced logging information in the wxflow component of the global-workflow repository through the open pull request [#4910](https://github.com/NOAA-EMC/global-workflow/pull/4910). Focused on minimizing the amount of data written to log files, including the removal of ANSI color codes and unnecessary details from `self`. Worked on the branch global-workflow/feature/log_python to further refine logging by excluding wxflow and ignoring `__init__` modules. Addressed various issues such as correcting path separators and adding missing double quotes as part of the logging reduction effort.
