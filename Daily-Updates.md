@@ -1,3 +1,29 @@
+## May 14, 2026
+_Thursday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#2](https://github.com/AntonMFernando-NOAA/global-workflow/pull/2) | global-workflow | Add ecflow scripts and triggers for forecast manager job | 🟣 Merged |
+| [#4839](https://github.com/NOAA-EMC/global-workflow/pull/4839) | global-workflow | (dev/gfs.v17) Rename HOMEgfs to HOMEglobal; inherit HOMEgfs and set HOMEglobal in ecf scripts | ⬜ Draft |
+
+### 🐛 Issues
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#59](https://github.com/DavidHuber-NOAA/global-workflow/issues/59) | global-workflow | Make ecflow updates for the forecast manager | 🟢 Open |
+| [#4808](https://github.com/NOAA-EMC/global-workflow/issues/4808) | global-workflow | (dev/gfs.v17) Rename wave/prep to wave/init | ✅ Closed |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/homeglobal_17 branch) | HOMEgfs->HOMEglobal in WDQMS · Fix typo in wave_post_sbs jjob |
+
+
+### 💾 Work Summary
+Merged [#2](https://github.com/AntonMFernando-NOAA/global-workflow/pull/2) in global-workflow, adding ecflow scripts and triggers for the forecast manager job. Continued work on the branch global-workflow/feature/homeglobal_17, renaming HOMEgfs to HOMEglobal in WDQMS and fixing a typo in the wave_post_sbs jjob. Reviewed and commented on PRs [#4907](https://github.com/NOAA-EMC/global-workflow/pull/4907) and [#4784](https://github.com/NOAA-EMC/global-workflow/pull/4784), focusing on enhancements to the Forecast Manager and the removal of soca gridgen from the v17 workflow, respectively.
+
+---
+
 ## May 13, 2026
 _Wednesday_
 
@@ -13,7 +39,6 @@ _No issue activity for this date._
 | Repository (branch) | Work Description |
 |---------------------|------------------|
 | global-workflow (feature/log_python branch) | Reduce debug output from logit decorator (#4856) · Update paths for GCAFS ignore |
-
 
 ### 💾 Work Summary
 Merged [#4910](https://github.com/NOAA-EMC/global-workflow/pull/4910) in global-workflow, which reduced logging information from wxflow and trace python code, minimizing the amount of data written to log files, including ANSI color codes and unnecessary environment details. Continued work in branch global-workflow/feature/log_python focused on reducing debug output from the logit decorator and updating paths for GCAFS ignore. Reviewed two pull requests, providing comments on [#4911](https://github.com/NOAA-EMC/global-workflow/pull/4911), addressing a package level change for COM paths, and [#4898](https://github.com/NOAA-EMC/global-workflow/pull/4898), which fixed a multiple copying issue in the regrid code.
