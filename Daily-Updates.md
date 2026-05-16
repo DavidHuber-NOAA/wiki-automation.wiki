@@ -1,3 +1,19 @@
+## May 15, 2026
+_Friday_
+
+### 🔀 Pull Requests
+_No pull request activity for this date._
+
+### 🐛 Issues
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4918](https://github.com/NOAA-EMC/global-workflow/issues/4918) | global-workflow | (dev/gfs.v17) Ecflow suite definition missing dependencies | 🟢 Open |
+
+### 💾 Work Summary
+_No activity recorded for May 15, 2026._
+
+---
+
 ## May 14, 2026
 _Thursday_
 
@@ -17,7 +33,6 @@ _Thursday_
 | Repository (branch) | Work Description |
 |---------------------|------------------|
 | global-workflow (feature/homeglobal_17 branch) | HOMEgfs->HOMEglobal in WDQMS · Fix typo in wave_post_sbs jjob |
-
 
 ### 💾 Work Summary
 Merged [#2](https://github.com/AntonMFernando-NOAA/global-workflow/pull/2) in global-workflow, adding ecflow scripts and triggers for the forecast manager job. Continued work on the branch global-workflow/feature/homeglobal_17, renaming HOMEgfs to HOMEglobal in WDQMS and fixing a typo in the wave_post_sbs jjob. Reviewed and commented on PRs [#4907](https://github.com/NOAA-EMC/global-workflow/pull/4907) and [#4784](https://github.com/NOAA-EMC/global-workflow/pull/4784), focusing on enhancements to the Forecast Manager and the removal of soca gridgen from the v17 workflow, respectively.
