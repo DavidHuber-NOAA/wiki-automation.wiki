@@ -1,3 +1,31 @@
+## Week of 5/11/2026-5/15/2026
+_Automatically maintained log of weekly GitHub activity._
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#2](https://github.com/AntonMFernando-NOAA/global-workflow/pull/2) | global-workflow | Add ecflow scripts and triggers for forecast manager job | 🟣 Merged |
+| [#4910](https://github.com/NOAA-EMC/global-workflow/pull/4910) | global-workflow | (dev/gcafs.v1) Reduce logging information from wxflow and trace python code | 🟣 Merged |
+| [#4896](https://github.com/NOAA-EMC/global-workflow/pull/4896) | global-workflow | Do not trap exits within err_exit | 🟣 Merged |
+| [#4891](https://github.com/NOAA-EMC/global-workflow/pull/4891) | global-workflow | (dev/gfs.v17) Introduce master scron job | 🟢 Open |
+| [#4839](https://github.com/NOAA-EMC/global-workflow/pull/4839) | global-workflow | (dev/gfs.v17) Rename HOMEgfs to HOMEglobal; inherit HOMEgfs and set HOMEglobal in ecf scripts | ⬜ Draft |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (dev/gfs.v17 branch) | Do not trap exits within err_exit (#4896) |
+| global-workflow (feature/ecf_fm_17 branch) | Do not trap exits within err_exit (#4896) |
+| global-workflow (feature/homeglobal_17 branch) | Do not trap exits within err_exit (#4896) · Add rocoto helper functions · HOMEgfs->HOMEglobal in WDQMS |
+| global-workflow (feature/log_python branch) | Reducing tracing · Exclude wxflow as well · Ignore __init__ modules |
+| global-workflow (feature/scron_master_v17 branch) | Do not trap exits within err_exit (#4896) |
+| global-workflow (weird_update branch) | Do not trap exits within err_exit (#4896) · Rename sbs->gridded · Rename sbs->gridded inside of J-Jobs |
+
+
+### 💾 Work Summary
+Merged several pull requests in the global-workflow repository, including the addition of ecflow scripts and triggers for the forecast manager job in [#2](https://github.com/AntonMFernando-NOAA/global-workflow/pull/2) and reduced logging information from wxflow in [#4910](https://github.com/NOAA-EMC/global-workflow/pull/4910). Removed traps within `err_exit` in [#4896](https://github.com/NOAA-EMC/global-workflow/pull/4896) to prevent premature exits. Opened issues addressing missing dependencies in ecflow suite definitions [#4918](https://github.com/NOAA-EMC/global-workflow/issues/4918) and recursive links created by `link_workflow.sh` [#4908](https://github.com/NOAA-EMC/global-workflow/issues/4908). Continued in-progress work on branches in global-workflow, focusing on exit trapping, rocoto helper functions, and renaming HOMEgfs to HOMEglobal. Reviewed multiple pull requests, providing comments and approvals as necessary.
+
+---
+
 ## Week of 5/4/2026-5/8/2026
 _Automatically maintained log of weekly GitHub activity._
 
@@ -27,7 +55,6 @@ _Automatically maintained log of weekly GitHub activity._
 | global-workflow (fix/err_exit_pgmout branch) | (dev/gfs.v17) Reinstate updates from dev/gfs.v17_20260505 following hotf… · Make COMOUT directories in regrid J-Job · Check that pmgout exists before trying to delete it. |
 | global-workflow (shfmt_ecflow_update branch) | (dev/gfs.v17) Reinstate updates from dev/gfs.v17_20260505 following hotf… · Apply safe shfmt suggestions. · More safe shfmt changes. |
 | GDASApp (feature/homeglobal_v17 branch) | Update ioda hash · Update jcb-gdas hash to head of release/v17 |
-
 
 ### 💾 Work Summary
 Merged several pull requests in global-workflow, including the addition of a button to auto-launch CI on GitLab and updates to scripts for improved logging and error handling. Addressed issues related to directory management in regrid J-Jobs and reinstated previous updates following hotfixes. Continued work on branches such as global-workflow/dev/gfs.v17_candidate and global-workflow/feature/homeglobal_17, focusing on applying safe shfmt suggestions and updating application hashes. Opened issues to streamline production features and disable unnecessary postamble steps. Reviewed multiple pull requests, providing comments and approvals to enhance the overall functionality and reliability of the workflow.
