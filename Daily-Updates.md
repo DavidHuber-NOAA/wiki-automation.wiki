@@ -1,3 +1,38 @@
+## May 18, 2026
+_Monday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4866](https://github.com/NOAA-EMC/global-workflow/pull/4866) | global-workflow | (develop) Capture exglobal_stage_ic.py error instead of exiting immediately | 🟣 Merged |
+| [#4839](https://github.com/NOAA-EMC/global-workflow/pull/4839) | global-workflow | (dev/gfs.v17) Rename HOMEgfs to HOMEglobal; inherit HOMEgfs and set HOMEglobal in ecf scripts | ⬜ Draft |
+
+### 🐛 Issues
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4927](https://github.com/NOAA-EMC/global-workflow/issues/4927) | global-workflow | Create a C96 ECF suite | 🟢 Open |
+| [#4924](https://github.com/NOAA-EMC/global-workflow/issues/4924) | global-workflow | Undefined jedi_config_yaml in jedi.py | 🟢 Open |
+| [#4884](https://github.com/NOAA-EMC/global-workflow/issues/4884) | global-workflow | (GFS v17) Create a rocoto XML to run verification and archiving jobs alongside ecflow | 🟢 Open |
+| [#4826](https://github.com/NOAA-EMC/global-workflow/issues/4826) | global-workflow | (dev/gcafs.v1) Remove hard-coded paths from package | ✅ Closed |
+| [#4823](https://github.com/NOAA-EMC/global-workflow/issues/4823) | global-workflow | (dev/gcafs.v1) Develop a forecast manager for the global workflow | ✅ Closed |
+| [#4820](https://github.com/NOAA-EMC/global-workflow/issues/4820) | global-workflow | (dev/gcafs.v1) Write a standard variable jinja template mimicking jjob_standard_vars.sh | ✅ Closed |
+| [#4813](https://github.com/NOAA-EMC/global-workflow/issues/4813) | global-workflow | (dev/gcafs.v1) Add reason for failure into 'FATAL ERROR' message | ✅ Closed |
+| [#4786](https://github.com/NOAA-EMC/global-workflow/issues/4786) | global-workflow | GCAFS ATM analysis post job fails periodically `nco-bug` `ee2` | ✅ Closed |
+| [#4546](https://github.com/NOAA-EMC/global-workflow/issues/4546) | global-workflow | EE2 Updates For GFS v17 `Epic` `ee2` `GFS V17` | 🟢 Open |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/homeglobal_17 branch) | Update GDASApp hash to merge updated release/gfs.v17 · Update permissions |
+| global-workflow (feature/hotfix_cmakelists branch) | Revert "(develop) Split sfc analysis job on Derecho (#4920)" · Fake hotfix |
+| global-workflow (feature/revert_v17 branch) | Revert "(develop) Split sfc analysis job on Derecho (#4920)" |
+
+
+### 💾 Work Summary
+Merged PR [#4866](https://github.com/NOAA-EMC/global-workflow/pull/4866) in global-workflow to capture errors in exglobal_stage_ic.py instead of exiting immediately, addressing a silent failure identified during testing of [#4796](https://github.com/NOAA-EMC/global-workflow/pull/4796). Continued work on branch global-workflow/feature/homeglobal_17 to update the GDASApp hash for merging the updated release/gfs.v17 and adjust permissions. Progressed on branch global-workflow/feature/hotfix_cmakelists to revert the changes made in PR [#4920](https://github.com/NOAA-EMC/global-workflow/pull/4920) regarding the split of the sfc analysis job on Derecho. Also worked on branch global-workflow/feature/revert_v17 to revert the same changes from PR [#4920](https://github.com/NOAA-EMC/global-workflow/pull/4920).
+
+---
+
 ## May 15, 2026
 _Friday_
 
