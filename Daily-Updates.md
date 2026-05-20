@@ -1,3 +1,35 @@
+## May 19, 2026
+_Tuesday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4891](https://github.com/NOAA-EMC/global-workflow/pull/4891) | global-workflow | (dev/gfs.v17) Introduce master scron job | 🟣 Merged |
+| [#2145](https://github.com/NOAA-EMC/GDASApp/pull/2145) | GDASApp | (release/gfs.v17) Update HOMEgfs, etc, to HOMEglobal | ⬜ Draft |
+| [#4839](https://github.com/NOAA-EMC/global-workflow/pull/4839) | global-workflow | (dev/gfs.v17) Rename HOMEgfs to HOMEglobal; inherit HOMEgfs and set HOMEglobal in ecf scripts | 🟢 Open |
+
+### 🐛 Issues
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4931](https://github.com/NOAA-EMC/global-workflow/issues/4931) | global-workflow | (develop) Fix multiple copying issue in regrid_gsiSfcIncr_to_tile.sh | 🟢 Open |
+| [#4930](https://github.com/NOAA-EMC/global-workflow/issues/4930) | global-workflow | GitLab CI does not update labels when there is a timeout | 🟢 Open |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (dev/gfs.v17 branch) | Introduce master scron job (#4891) |
+| global-workflow (feature/homeglobal_17 branch) | Introduce master scron job (#4891) · Fix marine ensemble yamls |
+| global-workflow (feature/python_logging_v17 branch) | Introduce master scron job (#4891) · (develop) Reduce debug output from logit decorator (#4856) |
+| GDASApp (feature/homeglobal_v17 branch) | Remove gridgen from marine ensemble YAMLs |
+| GDASApp (feature/python_logging_v17 branch) | Do not logit-decorate init method |
+| EMC_verif-global (feature/fixglobal branch) | FIXgfs->FIXglobal |
+
+
+### 💾 Work Summary
+Merged [#4891](https://github.com/NOAA-EMC/global-workflow/pull/4891) in global-workflow, introducing a master scron job to streamline the workflow execution on Gaea. Continued work in the branch global-workflow/dev/gfs.v17, focusing on the implementation of the master scron job. In the branch global-workflow/feature/homeglobal_17, efforts concentrated on renaming variables from `*gfs` to `*global` to enhance consistency across the codebase. Progressed in GDASApp by removing gridgen from marine ensemble YAMLs in the branch GDASApp/feature/homeglobal_v17. Additionally, addressed logging improvements in the branch GDASApp/feature/python_logging_v17 by ensuring the init method is not logit-decorated.
+
+---
+
 ## May 18, 2026
 _Monday_
 
@@ -26,7 +58,6 @@ _Monday_
 | global-workflow (feature/homeglobal_17 branch) | Update GDASApp hash to merge updated release/gfs.v17 · Update permissions |
 | global-workflow (feature/hotfix_cmakelists branch) | Revert "(develop) Split sfc analysis job on Derecho (#4920)" · Fake hotfix |
 | global-workflow (feature/revert_v17 branch) | Revert "(develop) Split sfc analysis job on Derecho (#4920)" |
-
 
 ### 💾 Work Summary
 Merged PR [#4866](https://github.com/NOAA-EMC/global-workflow/pull/4866) in global-workflow to capture errors in exglobal_stage_ic.py instead of exiting immediately, addressing a silent failure identified during testing of [#4796](https://github.com/NOAA-EMC/global-workflow/pull/4796). Continued work on branch global-workflow/feature/homeglobal_17 to update the GDASApp hash for merging the updated release/gfs.v17 and adjust permissions. Progressed on branch global-workflow/feature/hotfix_cmakelists to revert the changes made in PR [#4920](https://github.com/NOAA-EMC/global-workflow/pull/4920) regarding the split of the sfc analysis job on Derecho. Also worked on branch global-workflow/feature/revert_v17 to revert the same changes from PR [#4920](https://github.com/NOAA-EMC/global-workflow/pull/4920).
