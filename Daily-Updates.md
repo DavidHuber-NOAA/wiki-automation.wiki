@@ -1,3 +1,38 @@
+## May 20, 2026
+_Wednesday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#262](https://github.com/NOAA-EMC/EMC_verif-global/pull/262) | EMC_verif-global | Update to HOMEglobal and FIXglobal | 🟣 Merged |
+| [#2147](https://github.com/NOAA-EMC/GDASApp/pull/2147) | GDASApp | (release/gfs.v17) Do not logit-decorate init method | 🟣 Merged |
+| [#2145](https://github.com/NOAA-EMC/GDASApp/pull/2145) | GDASApp | (release/gfs.v17) Update HOMEgfs, etc, to HOMEglobal | 🟣 Merged |
+| [#4933](https://github.com/NOAA-EMC/global-workflow/pull/4933) | global-workflow | (dev/gfs.v17) Reduce debug output from logit decorator (#4856) | 🟢 Open |
+| [#4932](https://github.com/NOAA-EMC/global-workflow/pull/4932) | global-workflow | HOTFIX Create RESTART directory to prevent FMS from doing it | 🟢 Open |
+| [#4839](https://github.com/NOAA-EMC/global-workflow/pull/4839) | global-workflow | (dev/gfs.v17) Rename HOMEgfs to HOMEglobal; inherit HOMEgfs and set HOMEglobal in ecf scripts | 🟢 Open |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| GDASApp (release/gfs.v17 branch) | (release/gfs.v17) Do not logit-decorate init method (#2147) · (release/gfs.v17) Update HOMEgfs, etc, to HOMEglobal (#2145) |
+| global-workflow (feature/homeglobal_17 branch) | Update verif-global hash to head of release/gfs.v17 · Added HOMEglobal declarations to new ecf scripts · Update GDASApp hash to head of release/gfs.v17 |
+| global-workflow (feature/python_logging_v17 branch) | Remove additional logit and correct jedi_config_dict · Update GDAS hash to head of release/gfs.v17 |
+| global-workflow (hotfix/ecen branch) | HOTFIX Create RESTART directory to prevent MOM6 from doing it · Correct TODO |
+| global-workflow (warmfix/mkdir_restart branch) | HOTFIX Create RESTART directory to prevent MOM6 from doing it · Revert hot fix and fix it properly in the GDASApp |
+| EMC_verif-global (release/gfs.v17 branch) | Update to HOMEglobal and FIXglobal (#262) |
+| GDASApp (feature/homeglobal_v17 branch) | (release/gfs.v17) Do not logit-decorate init method (#2147) |
+| GDASApp (hotfix/mkdir_restart branch) | Create the restart directory so MOM6 doesn't |
+| EMC_verif-global (feature/fixglobal branch) | FIXgfs->FIXglobal |
+
+
+### 💾 Work Summary
+Merged several pull requests in GDASApp and EMC_verif-global, updating variables from `*gfs` to `*global` and removing `logit` decoration from the `PrepOceanObs` `__init__` method to streamline logging. Continued work in branches such as GDASApp/release/gfs.v17 and global-workflow/feature/homeglobal_17, focusing on integrating changes related to HOMEglobal and FIXglobal. Addressed a critical issue in global-workflow/hotfix/ecen by creating a RESTART directory to prevent crashes during high-resolution runs. Ongoing efforts in global-workflow/feature/python_logging_v17 involved refining logging practices to reduce debug output, while also ensuring compatibility with the latest GDASApp and verif-global updates.
+
+---
+
 ## May 19, 2026
 _Tuesday_
 
@@ -23,7 +58,6 @@ _Tuesday_
 | GDASApp (feature/homeglobal_v17 branch) | Remove gridgen from marine ensemble YAMLs |
 | GDASApp (feature/python_logging_v17 branch) | Do not logit-decorate init method |
 | EMC_verif-global (feature/fixglobal branch) | FIXgfs->FIXglobal |
-
 
 ### 💾 Work Summary
 Merged [#4891](https://github.com/NOAA-EMC/global-workflow/pull/4891) in global-workflow, introducing a master scron job to streamline the workflow execution on Gaea. Continued work in the branch global-workflow/dev/gfs.v17, focusing on the implementation of the master scron job. In the branch global-workflow/feature/homeglobal_17, efforts concentrated on renaming variables from `*gfs` to `*global` to enhance consistency across the codebase. Progressed in GDASApp by removing gridgen from marine ensemble YAMLs in the branch GDASApp/feature/homeglobal_v17. Additionally, addressed logging improvements in the branch GDASApp/feature/python_logging_v17 by ensuring the init method is not logit-decorated.
