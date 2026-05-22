@@ -1,3 +1,30 @@
+## May 21, 2026
+_Thursday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4932](https://github.com/NOAA-EMC/global-workflow/pull/4932) | global-workflow | HOTFIX Create RESTART directory to prevent FMS from doing it | 🟣 Merged |
+| [#4933](https://github.com/NOAA-EMC/global-workflow/pull/4933) | global-workflow | (dev/gfs.v17) Reduce debug output from logit decorator (#4856) | 🟢 Open |
+| [#4839](https://github.com/NOAA-EMC/global-workflow/pull/4839) | global-workflow | (dev/gfs.v17) Rename HOMEgfs to HOMEglobal; inherit HOMEgfs and set HOMEglobal in ecf scripts | 🟢 Open |
+
+### 🐛 Issues
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4939](https://github.com/NOAA-EMC/global-workflow/issues/4939) | global-workflow | Move HOMEglobal declaration to J-Jobs from the ecf scripts | 🟢 Open |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/homeglobal_17 branch) | HOTFIX Create RESTART directory to prevent FMS from doing it (#4932) |
+| global-workflow (feature/python_logging_v17 branch) | HOTFIX Create RESTART directory to prevent FMS from doing it (#4932) |
+
+
+### 💾 Work Summary
+Merged [#4932](https://github.com/NOAA-EMC/global-workflow/pull/4932) in global-workflow to create a RESTART directory, addressing a crash issue in FMS at high resolution. Continued work on the branch global-workflow/feature/homeglobal_17 to rename HOMEgfs to HOMEglobal, facilitating easier integration of development pull requests. Progressed on the branch global-workflow/feature/python_logging_v17, focusing on reducing debug output from logit decorators as outlined in [#4933](https://github.com/NOAA-EMC/global-workflow/pull/4933). Reviewed and commented on PRs [#4869](https://github.com/NOAA-EMC/global-workflow/pull/4869) and [#4907](https://github.com/NOAA-EMC/global-workflow/pull/4907) to ensure compliance with project standards and functionality.
+
+---
+
 ## May 20, 2026
 _Wednesday_
 
@@ -26,7 +53,6 @@ _No issue activity for this date._
 | GDASApp (feature/homeglobal_v17 branch) | (release/gfs.v17) Do not logit-decorate init method (#2147) |
 | GDASApp (hotfix/mkdir_restart branch) | Create the restart directory so MOM6 doesn't |
 | EMC_verif-global (feature/fixglobal branch) | FIXgfs->FIXglobal |
-
 
 ### 💾 Work Summary
 Merged several pull requests in GDASApp and EMC_verif-global, updating variables from `*gfs` to `*global` and removing `logit` decoration from the `PrepOceanObs` `__init__` method to streamline logging. Continued work in branches such as GDASApp/release/gfs.v17 and global-workflow/feature/homeglobal_17, focusing on integrating changes related to HOMEglobal and FIXglobal. Addressed a critical issue in global-workflow/hotfix/ecen by creating a RESTART directory to prevent crashes during high-resolution runs. Ongoing efforts in global-workflow/feature/python_logging_v17 involved refining logging practices to reduce debug output, while also ensuring compatibility with the latest GDASApp and verif-global updates.
