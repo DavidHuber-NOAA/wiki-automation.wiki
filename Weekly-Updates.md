@@ -1,3 +1,41 @@
+## Week of 5/18/2026-5/22/2026
+_Automatically maintained log of weekly GitHub activity._
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#262](https://github.com/NOAA-EMC/EMC_verif-global/pull/262) | EMC_verif-global | Update to HOMEglobal and FIXglobal | 🟣 Merged |
+| [#2147](https://github.com/NOAA-EMC/GDASApp/pull/2147) | GDASApp | (release/gfs.v17) Do not logit-decorate init method | 🟣 Merged |
+| [#4932](https://github.com/NOAA-EMC/global-workflow/pull/4932) | global-workflow | HOTFIX Create RESTART directory to prevent FMS from doing it | 🟣 Merged |
+| [#2145](https://github.com/NOAA-EMC/GDASApp/pull/2145) | GDASApp | (release/gfs.v17) Update HOMEgfs, etc, to HOMEglobal | 🟣 Merged |
+| [#4891](https://github.com/NOAA-EMC/global-workflow/pull/4891) | global-workflow | (dev/gfs.v17) Introduce master scron job | 🟣 Merged |
+| [#4866](https://github.com/NOAA-EMC/global-workflow/pull/4866) | global-workflow | (develop) Capture exglobal_stage_ic.py error instead of exiting immediately | 🟣 Merged |
+| [#4933](https://github.com/NOAA-EMC/global-workflow/pull/4933) | global-workflow | (dev/gfs.v17) Reduce debug output from logit decorator (#4856) | 🟢 Open |
+| [#4839](https://github.com/NOAA-EMC/global-workflow/pull/4839) | global-workflow | (dev/gfs.v17) Rename HOMEgfs to HOMEglobal; inherit HOMEgfs and set HOMEglobal in ecf scripts | 🟢 Open |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| GDASApp (release/gfs.v17 branch) | (release/gfs.v17) Do not logit-decorate init method (#2147) · (release/gfs.v17) Update HOMEgfs, etc, to HOMEglobal (#2145) |
+| global-workflow (dev/gfs.v17 branch) | Introduce master scron job (#4891) |
+| global-workflow (feature/homeglobal_17 branch) | Update GDASApp hash to merge updated release/gfs.v17 · Update permissions · Introduce master scron job (#4891) |
+| global-workflow (feature/hotfix_cmakelists branch) | Revert "(develop) Split sfc analysis job on Derecho (#4920)" · Fake hotfix |
+| global-workflow (feature/python_logging_v17 branch) | Introduce master scron job (#4891) · (develop) Reduce debug output from logit decorator (#4856) · Remove additional logit and correct jedi_config_dict |
+| global-workflow (feature/revert_v17 branch) | Revert "(develop) Split sfc analysis job on Derecho (#4920)" |
+| global-workflow (hotfix/ecen branch) | Introduce master scron job (#4891) · HOTFIX Create RESTART directory to prevent MOM6 from doing it · Correct TODO |
+| global-workflow (warmfix/mkdir_restart branch) | Introduce master scron job (#4891) · HOTFIX Create RESTART directory to prevent MOM6 from doing it · Revert hot fix and fix it properly in the GDASApp |
+| EMC_verif-global (release/gfs.v17 branch) | Update to HOMEglobal and FIXglobal (#262) |
+| GDASApp (feature/homeglobal_v17 branch) | Remove gridgen from marine ensemble YAMLs · (release/gfs.v17) Do not logit-decorate init method (#2147) |
+| GDASApp (feature/python_logging_v17 branch) | Do not logit-decorate init method |
+| GDASApp (hotfix/mkdir_restart branch) | Create the restart directory so MOM6 doesn't |
+| EMC_verif-global (feature/fixglobal branch) | FIXgfs->FIXglobal |
+
+
+### 💾 Work Summary
+Merged several pull requests in the NOAA-EMC repositories, including updates to variable names in GDASApp and a hotfix in global-workflow to prevent FMS crashes. Addressed issues related to logging and error handling, specifically removing logit decorations from initialization methods and capturing errors in exglobal_stage_ic.py. Initiated work in branches such as GDASApp/release/gfs.v17 and global-workflow/dev/gfs.v17, focusing on introducing a master scron job and reducing debug output. Opened multiple issues, including [#4939](https://github.com/NOAA-EMC/global-workflow/issues/4939) regarding HOMEglobal declarations and [#4931](https://github.com/NOAA-EMC/global-workflow/issues/4931) for fixing copying issues. Reviewed several pull requests, providing feedback on improvements and error handling.
+
+---
+
 ## Week of 5/11/2026-5/15/2026
 _Automatically maintained log of weekly GitHub activity._
 
@@ -19,7 +57,6 @@ _Automatically maintained log of weekly GitHub activity._
 | global-workflow (feature/log_python branch) | Reducing tracing · Exclude wxflow as well · Ignore __init__ modules |
 | global-workflow (feature/scron_master_v17 branch) | Do not trap exits within err_exit (#4896) |
 | global-workflow (weird_update branch) | Do not trap exits within err_exit (#4896) · Rename sbs->gridded · Rename sbs->gridded inside of J-Jobs |
-
 
 ### 💾 Work Summary
 Merged several pull requests in the global-workflow repository, including the addition of ecflow scripts and triggers for the forecast manager job in [#2](https://github.com/AntonMFernando-NOAA/global-workflow/pull/2) and reduced logging information from wxflow in [#4910](https://github.com/NOAA-EMC/global-workflow/pull/4910). Removed traps within `err_exit` in [#4896](https://github.com/NOAA-EMC/global-workflow/pull/4896) to prevent premature exits. Opened issues addressing missing dependencies in ecflow suite definitions [#4918](https://github.com/NOAA-EMC/global-workflow/issues/4918) and recursive links created by `link_workflow.sh` [#4908](https://github.com/NOAA-EMC/global-workflow/issues/4908). Continued in-progress work on branches in global-workflow, focusing on exit trapping, rocoto helper functions, and renaming HOMEgfs to HOMEglobal. Reviewed multiple pull requests, providing comments and approvals as necessary.
