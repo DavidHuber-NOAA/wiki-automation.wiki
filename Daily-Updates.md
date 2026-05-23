@@ -1,3 +1,17 @@
+## May 22, 2026
+_Friday_
+
+### 🔀 Pull Requests
+_No pull request activity for this date._
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 💾 Work Summary
+_No activity recorded for May 22, 2026._
+
+---
+
 ## May 21, 2026
 _Thursday_
 
@@ -18,7 +32,6 @@ _Thursday_
 |---------------------|------------------|
 | global-workflow (feature/homeglobal_17 branch) | HOTFIX Create RESTART directory to prevent FMS from doing it (#4932) |
 | global-workflow (feature/python_logging_v17 branch) | HOTFIX Create RESTART directory to prevent FMS from doing it (#4932) |
-
 
 ### 💾 Work Summary
 Merged [#4932](https://github.com/NOAA-EMC/global-workflow/pull/4932) in global-workflow to create a RESTART directory, addressing a crash issue in FMS at high resolution. Continued work on the branch global-workflow/feature/homeglobal_17 to rename HOMEgfs to HOMEglobal, facilitating easier integration of development pull requests. Progressed on the branch global-workflow/feature/python_logging_v17, focusing on reducing debug output from logit decorators as outlined in [#4933](https://github.com/NOAA-EMC/global-workflow/pull/4933). Reviewed and commented on PRs [#4869](https://github.com/NOAA-EMC/global-workflow/pull/4869) and [#4907](https://github.com/NOAA-EMC/global-workflow/pull/4907) to ensure compliance with project standards and functionality.
