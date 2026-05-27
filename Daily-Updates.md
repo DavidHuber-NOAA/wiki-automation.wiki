@@ -1,3 +1,29 @@
+## May 26, 2026
+_Tuesday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#23](https://github.com/NOAA-EMC/glopara-cm-tools/pull/23) | glopara-cm-tools | Update production crontab (20260204) | 🟣 Merged |
+| [#25](https://github.com/NOAA-EMC/glopara-cm-tools/pull/25) | glopara-cm-tools | Remove references to HOMEgfs; add scripts needed by the GDA | 🟢 Open |
+
+### 🐛 Issues
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4942](https://github.com/NOAA-EMC/global-workflow/issues/4942) | global-workflow | Annual storm names update `Static Data Mgmt` | 🟢 Open |
+| [#4868](https://github.com/NOAA-EMC/global-workflow/issues/4868) | global-workflow | Check all COMIN and COMOUT variables point to input/output directories | ✅ Closed |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/ecflow_aux branch) | Initial auxillary workflow · Update dates, fix quoting |
+
+
+### 💾 Work Summary
+Merged updates to the production crontab in [#23](https://github.com/NOAA-EMC/glopara-cm-tools/pull/23), ensuring alignment with development needs. Continued work on [#25](https://github.com/NOAA-EMC/glopara-cm-tools/pull/25) to remove references to HOMEgfs and add necessary scripts for the GDA, streamlining module loading by relocating them from GFS. In the branch global-workflow/feature/ecflow_aux, initiated the development of an auxiliary workflow, updating dates and fixing quoting issues. Focused on refining module management by adding the WCOSS2 module and removing unused variables and unnecessary GFS versions, while also addressing typos and applying code review suggestions.
+
+---
+
 ## May 25, 2026
 _Monday_
 
