@@ -1,3 +1,28 @@
+## May 28, 2026
+_Thursday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4933](https://github.com/NOAA-EMC/global-workflow/pull/4933) | global-workflow | (dev/gfs.v17) Reduce debug output from logit decorator | 🟣 Merged |
+| [#4839](https://github.com/NOAA-EMC/global-workflow/pull/4839) | global-workflow | (dev/gfs.v17) Rename HOMEgfs to HOMEglobal; inherit HOMEgfs and set HOMEglobal in ecf scripts | 🟣 Merged |
+| [#4950](https://github.com/NOAA-EMC/global-workflow/pull/4950) | global-workflow | (dev/gfs.v17) Introduce the auxiliary verification and archiving workflow | ⬜ Draft |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/ecflow_aux branch) | (dev/gfs.v17) Reduce debug output from logit decorator (#4933) · (dev/gfs.v17) Rename HOMEgfs to HOMEglobal; inherit HOMEgfs and set HOME… · Add a new log archiving job |
+| global-workflow (feature/homeglobal_17 branch) | (dev/gfs.v17) Reduce debug output from logit decorator (#4933) |
+
+
+### 💾 Work Summary
+Merged changes in global-workflow to reduce debug output from the logit decorator and renamed HOMEgfs to HOMEglobal, facilitating easier integration of development pull requests. Continued work on branch global-workflow/feature/ecflow_aux, which included adding a new log archiving job and ensuring logs are not archived during the auxiliary workflow. Also progressed on branch global-workflow/feature/homeglobal_17, focusing on reducing debug output from the logit decorator. Opened a new pull request, [#4950](https://github.com/NOAA-EMC/global-workflow/pull/4950), to introduce an auxiliary verification and archiving workflow intended to run alongside the ecflow GFS real-time parallel, sharing the same COM space as the primary workflow.
+
+---
+
 ## May 27, 2026
 _Wednesday_
 
@@ -11,7 +36,6 @@ _No issue activity for this date._
 | Repository (branch) | Work Description |
 |---------------------|------------------|
 | global-workflow (feature/ecflow_aux branch) | Fix minor issues |
-
 
 ### 💾 Work Summary
 Fixed minor issues in the global-workflow/feature/ecflow_aux branch, focusing on enhancing functionality and stability. Reviewed PR [#4907](https://github.com/NOAA-EMC/global-workflow/pull/4907) in the global-workflow repository, which addressed the Forecast Manager's capability for real-time product copying to COM, incorporating adaptive and component-aware segment management. Provided comments to improve clarity and implementation details within the proposed changes.
