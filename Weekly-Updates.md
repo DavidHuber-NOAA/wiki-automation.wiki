@@ -1,3 +1,27 @@
+## Week of 5/25/2026-5/29/2026
+_Automatically maintained log of weekly GitHub activity._
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4933](https://github.com/NOAA-EMC/global-workflow/pull/4933) | global-workflow | (dev/gfs.v17) Reduce debug output from logit decorator | 🟣 Merged |
+| [#4839](https://github.com/NOAA-EMC/global-workflow/pull/4839) | global-workflow | (dev/gfs.v17) Rename HOMEgfs to HOMEglobal; inherit HOMEgfs and set HOMEglobal in ecf scripts | 🟣 Merged |
+| [#23](https://github.com/NOAA-EMC/glopara-cm-tools/pull/23) | glopara-cm-tools | Update production crontab (20260204) | 🟣 Merged |
+| [#4950](https://github.com/NOAA-EMC/global-workflow/pull/4950) | global-workflow | (dev/gfs.v17) Introduce the auxiliary verification and archiving workflow | 🟢 Open |
+| [#25](https://github.com/NOAA-EMC/glopara-cm-tools/pull/25) | glopara-cm-tools | Remove references to HOMEgfs; add scripts needed by the GDA | 🟢 Open |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (dev/gfs.v17 branch) | (dev/gfs.v17) Reduce debug output from logit decorator (#4933) · (dev/gfs.v17) Rename HOMEgfs to HOMEglobal; inherit HOMEgfs and set HOME… |
+| global-workflow (feature/ecflow_aux branch) | Initial auxillary workflow · Update dates, fix quoting · Fix minor issues |
+
+
+### 💾 Work Summary
+Merged several pull requests in the global-workflow repository, including updates to reduce debug output from the logit decorator and renaming HOMEgfs to HOMEglobal for better integration with ECF scripts. Continued work on the auxiliary verification and archiving workflow, addressing minor issues and updating necessary scripts. In glopara-cm-tools, updated the production crontab and removed references to HOMEgfs while adding required modules for the GDA. Opened issues for templating the auxiliary workflow and updating annual storm names. Reviewed multiple pull requests, providing comments and suggestions for improvements. In-progress tasks include refining the auxiliary workflow and implementing changes related to log output and environment variables in both global-workflow and glopara-cm-tools.
+
+---
+
 ## Week of 5/18/2026-5/22/2026
 _Automatically maintained log of weekly GitHub activity._
 
@@ -29,7 +53,6 @@ _Automatically maintained log of weekly GitHub activity._
 | GDASApp (feature/python_logging_v17 branch) | Do not logit-decorate init method |
 | GDASApp (hotfix/mkdir_restart branch) | Create the restart directory so MOM6 doesn't |
 | EMC_verif-global (feature/fixglobal branch) | FIXgfs->FIXglobal |
-
 
 ### 💾 Work Summary
 Merged several pull requests in the NOAA-EMC repositories, including updates to variable names in GDASApp and a hotfix in global-workflow to prevent FMS crashes. Addressed issues related to logging and error handling, specifically removing logit decorations from initialization methods and capturing errors in exglobal_stage_ic.py. Initiated work in branches such as GDASApp/release/gfs.v17 and global-workflow/dev/gfs.v17, focusing on introducing a master scron job and reducing debug output. Opened multiple issues, including [#4939](https://github.com/NOAA-EMC/global-workflow/issues/4939) regarding HOMEglobal declarations and [#4931](https://github.com/NOAA-EMC/global-workflow/issues/4931) for fixing copying issues. Reviewed several pull requests, providing feedback on improvements and error handling.
