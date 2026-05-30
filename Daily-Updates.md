@@ -1,3 +1,31 @@
+## May 29, 2026
+_Friday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4950](https://github.com/NOAA-EMC/global-workflow/pull/4950) | global-workflow | (dev/gfs.v17) Introduce the auxiliary verification and archiving workflow | 🟢 Open |
+
+### 🐛 Issues
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#61](https://github.com/DavidHuber-NOAA/global-workflow/issues/61) | global-workflow | Template the auxiliary workflow | 🟢 Open |
+| [#4918](https://github.com/NOAA-EMC/global-workflow/issues/4918) | global-workflow | (dev/gfs.v17) Ecflow suite definition missing dependencies | 🟢 Open |
+| [#59](https://github.com/DavidHuber-NOAA/global-workflow/issues/59) | global-workflow | Make ecflow updates for the forecast manager | ✅ Closed |
+| [#56](https://github.com/DavidHuber-NOAA/global-workflow/issues/56) | global-workflow | Inherit HOMEgfs in the ecf scripts | ✅ Closed |
+| [#4625](https://github.com/NOAA-EMC/global-workflow/issues/4625) | global-workflow | Bring WDQMS processing to dev/gfs.v17 | ✅ Closed |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/ecflow_aux branch) | Rename auxiliary XML · Move the new archive script to the correct location · HOMEgfs->HOMEglobal |
+
+
+### 💾 Work Summary
+Introduced an auxiliary verification and archiving workflow in the open pull request [#4950](https://github.com/NOAA-EMC/global-workflow/pull/4950) for the global-workflow repository. This workflow is designed to run alongside the ecflow GFS real-time parallel, sharing the same COM space as the primary workflow. Completed several tasks, including renaming the auxiliary XML, moving the new archive script to the correct location, and updating various scripts to enhance functionality and clarity. In-progress work on the branch global-workflow/feature/ecflow_aux involved similar changes, focusing on renaming and relocating files to ensure proper integration within the overall system architecture.
+
+---
+
 ## May 28, 2026
 _Thursday_
 
@@ -16,7 +44,6 @@ _No issue activity for this date._
 |---------------------|------------------|
 | global-workflow (feature/ecflow_aux branch) | (dev/gfs.v17) Reduce debug output from logit decorator (#4933) · (dev/gfs.v17) Rename HOMEgfs to HOMEglobal; inherit HOMEgfs and set HOME… · Add a new log archiving job |
 | global-workflow (feature/homeglobal_17 branch) | (dev/gfs.v17) Reduce debug output from logit decorator (#4933) |
-
 
 ### 💾 Work Summary
 Merged changes in global-workflow to reduce debug output from the logit decorator and renamed HOMEgfs to HOMEglobal, facilitating easier integration of development pull requests. Continued work on branch global-workflow/feature/ecflow_aux, which included adding a new log archiving job and ensuring logs are not archived during the auxiliary workflow. Also progressed on branch global-workflow/feature/homeglobal_17, focusing on reducing debug output from the logit decorator. Opened a new pull request, [#4950](https://github.com/NOAA-EMC/global-workflow/pull/4950), to introduce an auxiliary verification and archiving workflow intended to run alongside the ecflow GFS real-time parallel, sharing the same COM space as the primary workflow.
