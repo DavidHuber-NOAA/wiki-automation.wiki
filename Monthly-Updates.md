@@ -1,5 +1,7 @@
 # Progress Report
 
+- **May 2026**: Merged updates in global-workflow included a transition from HOMEgfs and FIXgfs to HOMEglobal and FIXglobal, enhancing clarity in variable naming. Reduced debug output from logging decorators improved log readability across multiple scripts, particularly in the wxflow and Python ex-scripts. Addressed critical issues by creating a RESTART directory to prevent crashes at high resolution and removing unnecessary logging from initialization methods. Ongoing work in the dev/gfs.v17 branch focused on reinstating updates and fixing directory creation in regrid jobs. New issues were opened to address workflow templates, annual storm name updates, and various logging and dependency concerns, ensuring continuous improvement and maintenance of the project.
+
 - **April 2026**:
   - Merged updates in global-workflow to fix the gempak meta job, enabling it to run in production mode alongside the GFS forecast.
   - Removed logging of the `__init__` method in global-workflow to reduce unnecessary debug output.
