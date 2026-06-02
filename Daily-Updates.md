@@ -1,3 +1,35 @@
+## June 1, 2026
+_Monday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4957](https://github.com/NOAA-EMC/global-workflow/pull/4957) | global-workflow | GFSv16.3.31 - Tropical storm name updates for 2026-2027 hurricane seasons | 🟣 Merged |
+| [#4958](https://github.com/NOAA-EMC/global-workflow/pull/4958) | global-workflow | (dev/gfs.v17) Update the location of the master GRIB2 analysis files | ⬜ Draft |
+| [#4950](https://github.com/NOAA-EMC/global-workflow/pull/4950) | global-workflow | (dev/gfs.v17) Introduce the auxiliary verification and archiving workflow | 🟢 Open |
+
+### 🐛 Issues
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4955](https://github.com/NOAA-EMC/global-workflow/issues/4955) | global-workflow | Reconcile develop and dev/gfs.v17 branches (through 5/31/2026) | 🟢 Open |
+| [#4942](https://github.com/NOAA-EMC/global-workflow/issues/4942) | global-workflow | Annual storm names update `Static Data Mgmt` | 🟢 Open |
+| [#4927](https://github.com/NOAA-EMC/global-workflow/issues/4927) | global-workflow | Create a C96 ECF suite | 🟢 Open |
+| [#4829](https://github.com/NOAA-EMC/global-workflow/issues/4829) | global-workflow | Multiple Branch Awareness in the MCP | 🟢 Open |
+| [#4812](https://github.com/NOAA-EMC/global-workflow/issues/4812) | global-workflow | (dev/gfs.v17) Add reason for failure into 'FATAL ERROR' message | ✅ Closed |
+| [#4801](https://github.com/NOAA-EMC/global-workflow/issues/4801) | global-workflow | (dev/gfs.v17) Switch to VARglobal, inherit `HOME${NET}` in the ecf scripts, and set `HOMEglobal` | ✅ Closed |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/com_upp_analysis branch) | Update the location of the master GRIB2 analysis files · Correct the location of the GDAS master GRIB2 file. |
+| global-workflow (feature/ecflow_aux branch) | Capture realtime updates to run.ver · Calculate metp start/end dates · pycodestyle |
+
+
+### 💾 Work Summary
+Merged PR [#4957](https://github.com/NOAA-EMC/global-workflow/pull/4957) to update the GFS version to 16.3.31, reflecting the new tropical storm name list for the 2026-2027 hurricane seasons. Continued work on PR [#4958](https://github.com/NOAA-EMC/global-workflow/pull/4958) to change the location of the master GRIB2 analysis files, resolving the last finding of issue #4849. In-progress work in branch global-workflow/feature/com_upp_analysis included updating the location of the GDAS master GRIB2 file. Additional updates in branch global-workflow/feature/ecflow_aux focused on capturing realtime updates to run.ver and calculating metp start/end dates, while ensuring adherence to pycodestyle standards.
+
+---
+
 ## May 29, 2026
 _Friday_
 
@@ -19,7 +51,6 @@ _Friday_
 | Repository (branch) | Work Description |
 |---------------------|------------------|
 | global-workflow (feature/ecflow_aux branch) | Rename auxiliary XML · Move the new archive script to the correct location · HOMEgfs->HOMEglobal |
-
 
 ### 💾 Work Summary
 Introduced an auxiliary verification and archiving workflow in the open pull request [#4950](https://github.com/NOAA-EMC/global-workflow/pull/4950) for the global-workflow repository. This workflow is designed to run alongside the ecflow GFS real-time parallel, sharing the same COM space as the primary workflow. Completed several tasks, including renaming the auxiliary XML, moving the new archive script to the correct location, and updating various scripts to enhance functionality and clarity. In-progress work on the branch global-workflow/feature/ecflow_aux involved similar changes, focusing on renaming and relocating files to ensure proper integration within the overall system architecture.
