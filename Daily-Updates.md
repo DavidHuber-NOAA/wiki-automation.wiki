@@ -1,3 +1,31 @@
+## June 2, 2026
+_Tuesday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4950](https://github.com/NOAA-EMC/global-workflow/pull/4950) | global-workflow | (dev/gfs.v17) Introduce the auxiliary verification and archiving workflow | 🟣 Merged |
+| [#4958](https://github.com/NOAA-EMC/global-workflow/pull/4958) | global-workflow | (dev/gfs.v17) Update the location of the master GRIB2 analysis files | ⬜ Draft |
+
+### 🐛 Issues
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4635](https://github.com/NOAA-EMC/global-workflow/issues/4635) | global-workflow | WGRIB is undefined on WCOSS2 `ee2` `ecflow` | ✅ Closed |
+| [#4170](https://github.com/NOAA-EMC/global-workflow/issues/4170) | global-workflow | Standardize script spacing, formatting, etc | 🟢 Open |
+| [#4165](https://github.com/NOAA-EMC/global-workflow/issues/4165) | global-workflow | NoahMP fails during for C96 ensemble forecasts | 🟢 Open |
+| [#4139](https://github.com/NOAA-EMC/global-workflow/issues/4139) | global-workflow | Support the GW on the Hercules-2 partition | 🟢 Open |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/com_upp_analysis branch) | Allow gw_cistat to take a positional argument · (dev/gfs.v17) Introduce the auxiliary verification and archiving workflo… · Corrected the UPP yaml analysis and forecast sections |
+
+
+### 💾 Work Summary
+Merged [#4950](https://github.com/NOAA-EMC/global-workflow/pull/4950) in global-workflow, introducing an auxiliary verification and archiving workflow designed to operate alongside the ecflow GFS real-time parallel. Updated the location of the master GRIB2 analysis files in [#4958](https://github.com/NOAA-EMC/global-workflow/pull/4958), moving them to a new directory structure to address findings from issue #4849. Continued work in the branch global-workflow/feature/com_upp_analysis, allowing gw_cistat to accept a positional argument, while also correcting the UPP yaml analysis and forecast sections. Reviewed [#4954](https://github.com/NOAA-EMC/global-workflow/pull/4954) and provided comments regarding the addition of the wavegempak dependency to gfs_arch_tars.
+
+---
+
 ## June 1, 2026
 _Monday_
 
@@ -23,7 +51,6 @@ _Monday_
 |---------------------|------------------|
 | global-workflow (feature/com_upp_analysis branch) | Update the location of the master GRIB2 analysis files · Correct the location of the GDAS master GRIB2 file. |
 | global-workflow (feature/ecflow_aux branch) | Capture realtime updates to run.ver · Calculate metp start/end dates · pycodestyle |
-
 
 ### 💾 Work Summary
 Merged PR [#4957](https://github.com/NOAA-EMC/global-workflow/pull/4957) to update the GFS version to 16.3.31, reflecting the new tropical storm name list for the 2026-2027 hurricane seasons. Continued work on PR [#4958](https://github.com/NOAA-EMC/global-workflow/pull/4958) to change the location of the master GRIB2 analysis files, resolving the last finding of issue #4849. In-progress work in branch global-workflow/feature/com_upp_analysis included updating the location of the GDAS master GRIB2 file. Additional updates in branch global-workflow/feature/ecflow_aux focused on capturing realtime updates to run.ver and calculating metp start/end dates, while ensuring adherence to pycodestyle standards.
