@@ -1,3 +1,25 @@
+## June 3, 2026
+_Wednesday_
+
+### 🔀 Pull Requests
+_No pull request activity for this date._
+
+### 🐛 Issues
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4779](https://github.com/NOAA-EMC/global-workflow/issues/4779) | global-workflow | Expand setup_gfs_for_nco.py and setup_gcafs_for_nco.py to make the J-Job and ex-scripts trackable `ee2` | 🟢 Open |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| spack-stack (update/gw_env branch) | Update esmf for the global-workflow · Remove unused packages from the global-wrokflow environment |
+
+
+### 💾 Work Summary
+Updated esmf for the global-workflow in branch spack-stack/update/gw_env, while also removing unused packages from the global-workflow environment to streamline dependencies. Reviewed PR [#4965](https://github.com/NOAA-EMC/global-workflow/pull/4965), which focused on updating operations to utilize a new GSI tag along with various bugfixes, and provided comments to enhance clarity and implementation.
+
+---
+
 ## June 2, 2026
 _Tuesday_
 
@@ -19,7 +41,6 @@ _Tuesday_
 | Repository (branch) | Work Description |
 |---------------------|------------------|
 | global-workflow (feature/com_upp_analysis branch) | Allow gw_cistat to take a positional argument · (dev/gfs.v17) Introduce the auxiliary verification and archiving workflo… · Corrected the UPP yaml analysis and forecast sections |
-
 
 ### 💾 Work Summary
 Merged [#4950](https://github.com/NOAA-EMC/global-workflow/pull/4950) in global-workflow, introducing an auxiliary verification and archiving workflow designed to operate alongside the ecflow GFS real-time parallel. Updated the location of the master GRIB2 analysis files in [#4958](https://github.com/NOAA-EMC/global-workflow/pull/4958), moving them to a new directory structure to address findings from issue #4849. Continued work in the branch global-workflow/feature/com_upp_analysis, allowing gw_cistat to accept a positional argument, while also correcting the UPP yaml analysis and forecast sections. Reviewed [#4954](https://github.com/NOAA-EMC/global-workflow/pull/4954) and provided comments regarding the addition of the wavegempak dependency to gfs_arch_tars.
