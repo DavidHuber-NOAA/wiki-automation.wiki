@@ -1,3 +1,19 @@
+## June 4, 2026
+_Thursday_
+
+### 🔀 Pull Requests
+_No pull request activity for this date._
+
+### 🐛 Issues
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4779](https://github.com/NOAA-EMC/global-workflow/issues/4779) | global-workflow | Expand setup_gfs_for_nco.py and setup_gcafs_for_nco.py to make the J-Job and ex-scripts trackable `ee2` | 🟢 Open |
+
+### 💾 Work Summary
+_No activity recorded for June 04, 2026._
+
+---
+
 ## June 3, 2026
 _Wednesday_
 
@@ -13,7 +29,6 @@ _No pull request activity for this date._
 | Repository (branch) | Work Description |
 |---------------------|------------------|
 | spack-stack (update/gw_env branch) | Update esmf for the global-workflow · Remove unused packages from the global-wrokflow environment |
-
 
 ### 💾 Work Summary
 Updated esmf for the global-workflow in branch spack-stack/update/gw_env, while also removing unused packages from the global-workflow environment to streamline dependencies. Reviewed PR [#4965](https://github.com/NOAA-EMC/global-workflow/pull/4965), which focused on updating operations to utilize a new GSI tag along with various bugfixes, and provided comments to enhance clarity and implementation.
