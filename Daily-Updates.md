@@ -1,3 +1,19 @@
+## June 5, 2026
+_Friday_
+
+### 🔀 Pull Requests
+_No pull request activity for this date._
+
+### 🐛 Issues
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4779](https://github.com/NOAA-EMC/global-workflow/issues/4779) | global-workflow | Expand setup_gfs_for_nco.py and setup_gcafs_for_nco.py to make the J-Job and ex-scripts trackable `ee2` | 🟢 Open |
+
+### 💾 Work Summary
+_No activity recorded for June 05, 2026._
+
+---
+
 ## June 4, 2026
 _Thursday_
 
