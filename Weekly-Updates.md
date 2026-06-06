@@ -1,3 +1,26 @@
+## Week of 6/1/2026-6/5/2026
+_Automatically maintained log of weekly GitHub activity._
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4957](https://github.com/NOAA-EMC/global-workflow/pull/4957) | global-workflow | GFSv16.3.31 - Tropical storm name updates for 2026-2027 hurricane seasons | 🟣 Merged |
+| [#4950](https://github.com/NOAA-EMC/global-workflow/pull/4950) | global-workflow | (dev/gfs.v17) Introduce the auxiliary verification and archiving workflow | 🟣 Merged |
+| [#4958](https://github.com/NOAA-EMC/global-workflow/pull/4958) | global-workflow | (dev/gfs.v17) Update the location of the master GRIB2 analysis files | ⬜ Draft |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| spack-stack (update/gw_env branch) | Update esmf for the global-workflow · Remove unused packages from the global-wrokflow environment |
+| global-workflow (feature/com_upp_analysis branch) | Update the location of the master GRIB2 analysis files · Correct the location of the GDAS master GRIB2 file. · Allow gw_cistat to take a positional argument |
+| global-workflow (feature/ecflow_aux branch) | Capture realtime updates to run.ver · Calculate metp start/end dates · pycodestyle |
+
+
+### 💾 Work Summary
+Merged [#4957](https://github.com/NOAA-EMC/global-workflow/pull/4957) to update the GFS version for the 2026-2027 hurricane season and completed [#4950](https://github.com/NOAA-EMC/global-workflow/pull/4950) to introduce an auxiliary verification and archiving workflow in global-workflow. Continued work on [#4958](https://github.com/NOAA-EMC/global-workflow/pull/4958) to update the location of master GRIB2 analysis files, correcting the GDAS master GRIB2 file location and allowing gw_cistat to accept a positional argument. In-progress tasks included updating ESMF and removing unused packages in the spack-stack/update/gw_env branch, as well as capturing real-time updates and calculating metp start/end dates in the global-workflow/feature/ecflow_aux branch. Opened issue [#4955](https://github.com/NOAA-EMC/global-workflow/issues/4955) to reconcile develop and dev/gfs.v17 branches. Reviewed multiple PRs, providing comments for improvements.
+
+---
+
 ## Week of 5/25/2026-5/29/2026
 _Automatically maintained log of weekly GitHub activity._
 
@@ -15,7 +38,6 @@ _Automatically maintained log of weekly GitHub activity._
 |---------------------|------------------|
 | global-workflow (dev/gfs.v17 branch) | (dev/gfs.v17) Reduce debug output from logit decorator (#4933) · (dev/gfs.v17) Rename HOMEgfs to HOMEglobal; inherit HOMEgfs and set HOME… |
 | global-workflow (feature/ecflow_aux branch) | Initial auxillary workflow · Update dates, fix quoting · Fix minor issues |
-
 
 ### 💾 Work Summary
 Merged several pull requests in the global-workflow repository, including updates to reduce debug output from the logit decorator and renaming HOMEgfs to HOMEglobal for better integration with ECF scripts. Continued work on the auxiliary verification and archiving workflow, addressing minor issues and updating necessary scripts. In glopara-cm-tools, updated the production crontab and removed references to HOMEgfs while adding required modules for the GDA. Opened issues for templating the auxiliary workflow and updating annual storm names. Reviewed multiple pull requests, providing comments and suggestions for improvements. In-progress tasks include refining the auxiliary workflow and implementing changes related to log output and environment variables in both global-workflow and glopara-cm-tools.
