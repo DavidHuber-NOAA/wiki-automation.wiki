@@ -1,3 +1,19 @@
+## June 8, 2026
+_Monday_
+
+### 🔀 Pull Requests
+_No pull request activity for this date._
+
+### 🐛 Issues
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4799](https://github.com/NOAA-EMC/global-workflow/issues/4799) | global-workflow | Write a script to check for dead links in DATA | 🟢 Open |
+
+### 💾 Work Summary
+Reviewed PR [#4977](https://github.com/NOAA-EMC/global-workflow/pull/4977) in the global-workflow repository, focusing on the implementation of tracking changes in /jobs and /scripts via linking. Provided comments and suggestions to enhance clarity and functionality. Engaged in discussions regarding the proposed changes, ensuring alignment with project standards and best practices.
+
+---
+
 ## June 5, 2026
 _Friday_
 
