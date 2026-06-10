@@ -1,3 +1,22 @@
+## June 9, 2026
+_Tuesday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4983](https://github.com/NOAA-EMC/global-workflow/pull/4983) | global-workflow | HOTFIX: (dev/gfs.v17) Update PARMgfs to PARMglobal in the config files | 🟢 Open |
+
+### 🐛 Issues
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4979](https://github.com/NOAA-EMC/global-workflow/issues/4979) | global-workflow | exglobal_prep_ocean_obs.py should be moved to the global workflow | ✅ Closed |
+| [#4799](https://github.com/NOAA-EMC/global-workflow/issues/4799) | global-workflow | Write a script to check for dead links in DATA | 🟢 Open |
+
+### 💾 Work Summary
+Worked on addressing a failure in the ecflow case related to the PARMgfs variable in config.upp within the global-workflow repository. Updated the variable to PARMglobal in the pull request [#4983](https://github.com/NOAA-EMC/global-workflow/pull/4983) to ensure proper functionality. Modified the UPP_CONFIG path and default_template paths to utilize PARMglobal, enhancing consistency across configuration files. These changes aimed to resolve issues stemming from outdated variable references, thereby improving the overall stability of the workflow.
+
+---
+
 ## June 8, 2026
 _Monday_
 
