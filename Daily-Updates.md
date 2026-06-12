@@ -1,3 +1,31 @@
+## June 11, 2026
+_Thursday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4989](https://github.com/NOAA-EMC/global-workflow/pull/4989) | global-workflow | HOTFIX: (dev/gfs.v17) Update ocean log file location | 🟣 Merged |
+| [#4997](https://github.com/NOAA-EMC/global-workflow/pull/4997) | global-workflow | (dev/gfs.v17) Apply fixes needed for ecflow | 🟢 Open |
+
+### 🐛 Issues
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5004](https://github.com/NOAA-EMC/global-workflow/issues/5004) | global-workflow | (dev/gfs.v17) Further template the auxiliary workflow | 🟢 Open |
+| [#5002](https://github.com/NOAA-EMC/global-workflow/issues/5002) | global-workflow | (dev/gfs.v17) Rework the prep FSM job to trigger only when needed | 🟢 Open |
+| [#4908](https://github.com/NOAA-EMC/global-workflow/issues/4908) | global-workflow | (dev/gfs.v17) Recursive links created by link_workflow.sh | 🟢 Open |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (dev/gfs.v17 branch) | HOTFIX: Update ocean log file location (#4989) |
+| global-workflow (fix/ecflow branch) | Update dev/jobs/JGLOBAL_FSM · Check that we need to increment the date in cycle_end before doing so. |
+
+
+### 💾 Work Summary
+Merged [#4989](https://github.com/NOAA-EMC/global-workflow/pull/4989) in global-workflow, which updated the ocean log file location to the new subdirectory (MOM6_OUTPUT) to resolve issue #4988. Continued work on branch global-workflow/fix/ecflow, applying several small fixes necessary for various jobs in the ecflow workflow, with a focus on updating dev/jobs/JGLOBAL_FSM and checking the need to increment the date in cycle_end before doing so. The updates aimed to enhance the functionality and reliability of the workflow processes within the global-workflow repository. An open pull request [#4997](https://github.com/NOAA-EMC/global-workflow/pull/4997) reflects these ongoing improvements.
+
+---
+
 ## June 10, 2026
 _Wednesday_
 
@@ -17,7 +45,6 @@ _Wednesday_
 | Repository (branch) | Work Description |
 |---------------------|------------------|
 | global-workflow (fix/ecflow branch) | Update PARMgfs to PARMglobal in gfs configs · Update jgfs_fcst_manager.ecf |
-
 
 ### 💾 Work Summary
 Applied several small fixes in the ecflow workflow to ensure various jobs function correctly in the global-workflow repository, as detailed in the open pull request [#4997](https://github.com/NOAA-EMC/global-workflow/pull/4997). Updated the ocean log file location to the new subdirectory (MOM6_OUTPUT) in response to issue [#4988](https://github.com/NOAA-EMC/global-workflow/pull/4989). In-progress work on the branch global-workflow/fix/ecflow involved updating PARMgfs to PARMglobal in GFS configurations and making adjustments to jgfs_fcst_manager.ecf. Additionally, added codeowners for the forecast manager scripts to enhance project maintainability.
