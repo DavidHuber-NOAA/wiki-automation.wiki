@@ -1,3 +1,29 @@
+## June 12, 2026
+_Friday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5012](https://github.com/NOAA-EMC/global-workflow/pull/5012) | global-workflow | (dev/gfs.v17) Archive MPMD logs in DATA instead of piping back to the parent log | ⬜ Draft |
+| [#5011](https://github.com/NOAA-EMC/global-workflow/pull/5011) | global-workflow | (dev/gfs.v17) Fix 2-meter water vapor moist bias in western US | ⬜ Draft |
+
+### 🐛 Issues
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#2716](https://github.com/ufs-community/ufs-weather-model/issues/2716) | ufs-weather-model | C384 p8 forecasts fail to read inputs on WCOSS2 `bug` | 🟢 Open |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/pare_mpmd_output branch) | Do not mv non-existing files · Do not write mpmd logs back to parent log; archive instead · Add an option to cat the MPMD logs |
+| global-workflow (fix/q2m branch) | Update gfs-utils to the head of production/GFS.v17 (including q2m fixes) · Update path for gfs-utils |
+
+
+### 💾 Work Summary
+Worked on archiving MPMD logs in the ${DATA} directory instead of piping them back to the parent log in the global-workflow repository, as per NCO's directive. Fixed the 2-meter water vapor moist bias issue in the western US, contributing to improved accuracy in weather modeling. Continued development in the branch global-workflow/feature/pare_mpmd_output, implementing changes to prevent moving non-existing files and adding an option to concatenate MPMD logs. Updated gfs-utils to the head of production/GFS.v17 in the branch global-workflow/fix/q2m, ensuring the latest fixes were integrated. Reviewed PRs [#5001](https://github.com/NOAA-EMC/global-workflow/pull/5001) and [#5010](https://github.com/NOAA-EMC/global-workflow/pull/5010), providing comments for further improvements.
+
+---
+
 ## June 11, 2026
 _Thursday_
 
@@ -19,7 +45,6 @@ _Thursday_
 |---------------------|------------------|
 | global-workflow (dev/gfs.v17 branch) | HOTFIX: Update ocean log file location (#4989) |
 | global-workflow (fix/ecflow branch) | Update dev/jobs/JGLOBAL_FSM · Check that we need to increment the date in cycle_end before doing so. |
-
 
 ### 💾 Work Summary
 Merged [#4989](https://github.com/NOAA-EMC/global-workflow/pull/4989) in global-workflow, which updated the ocean log file location to the new subdirectory (MOM6_OUTPUT) to resolve issue #4988. Continued work on branch global-workflow/fix/ecflow, applying several small fixes necessary for various jobs in the ecflow workflow, with a focus on updating dev/jobs/JGLOBAL_FSM and checking the need to increment the date in cycle_end before doing so. The updates aimed to enhance the functionality and reliability of the workflow processes within the global-workflow repository. An open pull request [#4997](https://github.com/NOAA-EMC/global-workflow/pull/4997) reflects these ongoing improvements.
