@@ -1,3 +1,30 @@
+## Week of 6/8/2026-6/12/2026
+_Automatically maintained log of weekly GitHub activity._
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4989](https://github.com/NOAA-EMC/global-workflow/pull/4989) | global-workflow | HOTFIX: (dev/gfs.v17) Update ocean log file location | 🟣 Merged |
+| [#5012](https://github.com/NOAA-EMC/global-workflow/pull/5012) | global-workflow | (dev/gfs.v17) Archive MPMD logs in DATA instead of piping back to the parent log | ⬜ Draft |
+| [#5011](https://github.com/NOAA-EMC/global-workflow/pull/5011) | global-workflow | (dev/gfs.v17) Fix 2-meter water vapor moist bias in western US | ⬜ Draft |
+| [#4997](https://github.com/NOAA-EMC/global-workflow/pull/4997) | global-workflow | (dev/gfs.v17) Apply fixes needed for ecflow | 🟢 Open |
+| [#4958](https://github.com/NOAA-EMC/global-workflow/pull/4958) | global-workflow | (dev/gfs.v17) Update the location of the master GRIB2 analysis files | 🟢 Open |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (dev/gfs.v17 branch) | HOTFIX: Update ocean log file location (#4989) |
+| global-workflow (feature/com_upp_analysis branch) | HOTFIX: Update ocean log file location (#4989) |
+| global-workflow (feature/pare_mpmd_output branch) | Add AI disclaimer · Do not mv non-existing files · Do not write mpmd logs back to parent log; archive instead |
+| global-workflow (fix/ecflow branch) | Update PARMgfs to PARMglobal in gfs configs · Update jgfs_fcst_manager.ecf · Update dev/jobs/JGLOBAL_FSM |
+| global-workflow (fix/q2m branch) | HOTFIX: Update ocean log file location (#4989) · Update gfs-utils to the head of production/GFS.v17 (including q2m fixes) · Update path for gfs-utils |
+
+
+### 💾 Work Summary
+Merged PR [#4989](https://github.com/NOAA-EMC/global-workflow/pull/4989) to update the ocean log file location in the global-workflow repository. Continued work on several open PRs, including [#5012](https://github.com/NOAA-EMC/global-workflow/pull/5012) to archive MPMD logs in the DATA directory and [#5011](https://github.com/NOAA-EMC/global-workflow/pull/5011) to fix the 2-meter water vapor moist bias in the western US. Addressed multiple issues, such as [#5004](https://github.com/NOAA-EMC/global-workflow/issues/5004) to further template the auxiliary workflow and [#4996](https://github.com/NOAA-EMC/global-workflow/issues/4996) regarding ecflow's scheduling. Reviewed several PRs, providing comments and feedback to enhance the global-workflow project.
+
+---
+
 ## Week of 6/1/2026-6/5/2026
 _Automatically maintained log of weekly GitHub activity._
 
@@ -14,7 +41,6 @@ _Automatically maintained log of weekly GitHub activity._
 | spack-stack (update/gw_env branch) | Update esmf for the global-workflow · Remove unused packages from the global-wrokflow environment |
 | global-workflow (feature/com_upp_analysis branch) | Update the location of the master GRIB2 analysis files · Correct the location of the GDAS master GRIB2 file. · Allow gw_cistat to take a positional argument |
 | global-workflow (feature/ecflow_aux branch) | Capture realtime updates to run.ver · Calculate metp start/end dates · pycodestyle |
-
 
 ### 💾 Work Summary
 Merged [#4957](https://github.com/NOAA-EMC/global-workflow/pull/4957) to update the GFS version for the 2026-2027 hurricane season and completed [#4950](https://github.com/NOAA-EMC/global-workflow/pull/4950) to introduce an auxiliary verification and archiving workflow in global-workflow. Continued work on [#4958](https://github.com/NOAA-EMC/global-workflow/pull/4958) to update the location of master GRIB2 analysis files, correcting the GDAS master GRIB2 file location and allowing gw_cistat to accept a positional argument. In-progress tasks included updating ESMF and removing unused packages in the spack-stack/update/gw_env branch, as well as capturing real-time updates and calculating metp start/end dates in the global-workflow/feature/ecflow_aux branch. Opened issue [#4955](https://github.com/NOAA-EMC/global-workflow/issues/4955) to reconcile develop and dev/gfs.v17 branches. Reviewed multiple PRs, providing comments for improvements.
