@@ -1,3 +1,34 @@
+## June 15, 2026
+_Monday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4997](https://github.com/NOAA-EMC/global-workflow/pull/4997) | global-workflow | (dev/gfs.v17) Apply fixes needed for ecflow | 🟣 Merged |
+| [#4958](https://github.com/NOAA-EMC/global-workflow/pull/4958) | global-workflow | (dev/gfs.v17) Update the location of the master GRIB2 analysis files | 🟣 Merged |
+| [#5020](https://github.com/NOAA-EMC/global-workflow/pull/5020) | global-workflow | (dev/gfs.v17) Archive MPMD logs in DATA instead of piping back to the parent log | 🟢 Open |
+| [#5011](https://github.com/NOAA-EMC/global-workflow/pull/5011) | global-workflow | (dev/gfs.v17) Fix 2-meter water vapor moist bias in western US | 🟢 Open |
+
+### 🐛 Issues
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5018](https://github.com/NOAA-EMC/global-workflow/issues/5018) | global-workflow | (dev/gfs.v17) Remove NAM references | 🟢 Open |
+| [#5014](https://github.com/NOAA-EMC/global-workflow/issues/5014) | global-workflow | (dev/gfs.v17) Update GDAS and EnKFGDAS ocean filenames to match new UFS format | 🟢 Open |
+| [#4996](https://github.com/NOAA-EMC/global-workflow/issues/4996) | global-workflow | (dev/gfs.v17) ecflow periodically starts running future day's cycles | ✅ Closed |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (dev/gfs.v17 branch) | (dev/gfs.v17) Update the location of the master GRIB2 analysis files (#4… · (dev/gfs.v17) Apply fixes needed for ecflow (#4997) |
+| global-workflow (feature/v17_pare_mpmd branch) | (dev/gfs.v17) Update the location of the master GRIB2 analysis files (#4… · (dev/gfs.v17) Apply fixes needed for ecflow (#4997) · Add AI disclaimer |
+| global-workflow (fix/q2m branch) | (dev/gfs.v17) Update the location of the master GRIB2 analysis files (#4… · (dev/gfs.v17) Apply fixes needed for ecflow (#4997) |
+
+
+### 💾 Work Summary
+Merged fixes in global-workflow for ecflow workflow jobs through [#4997](https://github.com/NOAA-EMC/global-workflow/pull/4997). Updated the location of master GRIB2 analysis files, resolving issue #4849, as seen in [#4958](https://github.com/NOAA-EMC/global-workflow/pull/4958). Continued work on branch global-workflow/dev/gfs.v17, implementing additional fixes and adjustments related to MPMD logging, including archiving logs in the ${DATA} directory instead of piping back to the parent log. In-progress tasks on branch global-workflow/feature/v17_pare_mpmd included adding an AI disclaimer and further refinements to MPMD logging behavior. Also, work on branch global-workflow/fix/q2m aimed to address the 2-meter water vapor moist bias in the western US, as noted in [#5011](https://github.com/NOAA-EMC/global-workflow/pull/5011).
+
+---
+
 ## June 12, 2026
 _Friday_
 
@@ -17,7 +48,6 @@ _Friday_
 |---------------------|------------------|
 | global-workflow (feature/pare_mpmd_output branch) | Do not mv non-existing files · Do not write mpmd logs back to parent log; archive instead · Add an option to cat the MPMD logs |
 | global-workflow (fix/q2m branch) | Update gfs-utils to the head of production/GFS.v17 (including q2m fixes) · Update path for gfs-utils |
-
 
 ### 💾 Work Summary
 Worked on archiving MPMD logs in the ${DATA} directory instead of piping them back to the parent log in the global-workflow repository, as per NCO's directive. Fixed the 2-meter water vapor moist bias issue in the western US, contributing to improved accuracy in weather modeling. Continued development in the branch global-workflow/feature/pare_mpmd_output, implementing changes to prevent moving non-existing files and adding an option to concatenate MPMD logs. Updated gfs-utils to the head of production/GFS.v17 in the branch global-workflow/fix/q2m, ensuring the latest fixes were integrated. Reviewed PRs [#5001](https://github.com/NOAA-EMC/global-workflow/pull/5001) and [#5010](https://github.com/NOAA-EMC/global-workflow/pull/5010), providing comments for further improvements.
