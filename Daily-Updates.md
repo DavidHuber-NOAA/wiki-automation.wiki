@@ -1,3 +1,17 @@
+## June 16, 2026
+_Tuesday_
+
+### 🔀 Pull Requests
+_No pull request activity for this date._
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 💾 Work Summary
+Reviewed PR [#5015](https://github.com/NOAA-EMC/global-workflow/pull/5015) in global-workflow, focusing on the fix for recursive linking in link_workflow.sh as part of the dev/gfs.v17 branch. Provided comments to clarify implementation details and suggested improvements to enhance code readability and maintainability. Engaged in discussions regarding the potential impact of the changes on existing workflows, ensuring alignment with project goals.
+
+---
+
 ## June 15, 2026
 _Monday_
 
@@ -22,7 +36,6 @@ _Monday_
 | global-workflow (dev/gfs.v17 branch) | (dev/gfs.v17) Update the location of the master GRIB2 analysis files (#4… · (dev/gfs.v17) Apply fixes needed for ecflow (#4997) |
 | global-workflow (feature/v17_pare_mpmd branch) | (dev/gfs.v17) Update the location of the master GRIB2 analysis files (#4… · (dev/gfs.v17) Apply fixes needed for ecflow (#4997) · Add AI disclaimer |
 | global-workflow (fix/q2m branch) | (dev/gfs.v17) Update the location of the master GRIB2 analysis files (#4… · (dev/gfs.v17) Apply fixes needed for ecflow (#4997) |
-
 
 ### 💾 Work Summary
 Merged fixes in global-workflow for ecflow workflow jobs through [#4997](https://github.com/NOAA-EMC/global-workflow/pull/4997). Updated the location of master GRIB2 analysis files, resolving issue #4849, as seen in [#4958](https://github.com/NOAA-EMC/global-workflow/pull/4958). Continued work on branch global-workflow/dev/gfs.v17, implementing additional fixes and adjustments related to MPMD logging, including archiving logs in the ${DATA} directory instead of piping back to the parent log. In-progress tasks on branch global-workflow/feature/v17_pare_mpmd included adding an AI disclaimer and further refinements to MPMD logging behavior. Also, work on branch global-workflow/fix/q2m aimed to address the 2-meter water vapor moist bias in the western US, as noted in [#5011](https://github.com/NOAA-EMC/global-workflow/pull/5011).
