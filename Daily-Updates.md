@@ -1,3 +1,26 @@
+## June 17, 2026
+_Wednesday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5020](https://github.com/NOAA-EMC/global-workflow/pull/5020) | global-workflow | (dev/gfs.v17) Archive MPMD logs in DATA instead of piping back to the parent log | 🟣 Merged |
+| [#5011](https://github.com/NOAA-EMC/global-workflow/pull/5011) | global-workflow | (dev/gfs.v17) Fix 2-meter water vapor moist bias in western US | 🟢 Open |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (fix/q2m branch) | Update UFS WM hash |
+
+
+### 💾 Work Summary
+Merged [#5020](https://github.com/NOAA-EMC/global-workflow/pull/5020) in global-workflow to archive MPMD logs in the ${DATA} directory instead of piping them back to the parent log, following NCO guidelines. Continued work on branch global-workflow/fix/q2m to update the UFS WM hash. Reviewed and commented on PRs [#5016](https://github.com/NOAA-EMC/global-workflow/pull/5016) and [#5010](https://github.com/NOAA-EMC/global-workflow/pull/5010) in global-workflow, focusing on renaming ocean output prefixes and updating module files for non-GDAS components to utilize operational modules on wcoss2. Opened [#5011](https://github.com/NOAA-EMC/global-workflow/pull/5011) to address the 2-meter water vapor moist bias in the western US.
+
+---
+
 ## June 16, 2026
 _Tuesday_
 
