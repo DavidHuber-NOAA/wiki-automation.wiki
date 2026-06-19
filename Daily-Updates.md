@@ -1,3 +1,31 @@
+## June 18, 2026
+_Thursday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5011](https://github.com/NOAA-EMC/global-workflow/pull/5011) | global-workflow | (dev/gfs.v17) Fix 2-meter water vapor moist bias in western US | 🟣 Merged |
+| [#5040](https://github.com/NOAA-EMC/global-workflow/pull/5040) | global-workflow | Add a cleanup script for ecflow | 🟢 Open |
+
+### 🐛 Issues
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5018](https://github.com/NOAA-EMC/global-workflow/issues/5018) | global-workflow | (dev/gfs.v17) Remove NAM references | ✅ Closed |
+| [#5014](https://github.com/NOAA-EMC/global-workflow/issues/5014) | global-workflow | (dev/gfs.v17) Update GDAS and EnKFGDAS ocean filenames to match new UFS format | ✅ Closed |
+| [#4799](https://github.com/NOAA-EMC/global-workflow/issues/4799) | global-workflow | Write a script to check for dead links in DATA | ✅ Closed |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/ecflow_cleanup branch) | Add a cleanup script for ecflow · Cleanup · More cleanup |
+| global-workflow (fix/q2m branch) | Update WM hash to head of production/GFS.v17 (including q2m fix) |
+
+
+### 💾 Work Summary
+Merged [#5011](https://github.com/NOAA-EMC/global-workflow/pull/5011) in global-workflow, which fixed the 2-meter water vapor moist bias in the western US. Continued work on the cleanup script for ecflow in the branch global-workflow/feature/ecflow_cleanup, focusing on enhancing the script's functionality and safety. This script is intended to be executed daily as part of ecflow experiments. Updated the WM hash to the head of production/GFS.v17 in the branch global-workflow/fix/q2m, which includes the q2m fix. Commits related to the cleanup script included various improvements and refinements to ensure optimal performance.
+
+---
+
 ## June 17, 2026
 _Wednesday_
 
@@ -14,7 +42,6 @@ _No issue activity for this date._
 | Repository (branch) | Work Description |
 |---------------------|------------------|
 | global-workflow (fix/q2m branch) | Update UFS WM hash |
-
 
 ### 💾 Work Summary
 Merged [#5020](https://github.com/NOAA-EMC/global-workflow/pull/5020) in global-workflow to archive MPMD logs in the ${DATA} directory instead of piping them back to the parent log, following NCO guidelines. Continued work on branch global-workflow/fix/q2m to update the UFS WM hash. Reviewed and commented on PRs [#5016](https://github.com/NOAA-EMC/global-workflow/pull/5016) and [#5010](https://github.com/NOAA-EMC/global-workflow/pull/5010) in global-workflow, focusing on renaming ocean output prefixes and updating module files for non-GDAS components to utilize operational modules on wcoss2. Opened [#5011](https://github.com/NOAA-EMC/global-workflow/pull/5011) to address the 2-meter water vapor moist bias in the western US.
