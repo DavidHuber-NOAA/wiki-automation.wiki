@@ -1,3 +1,29 @@
+## Week of 6/15/2026-6/19/2026
+_Automatically maintained log of weekly GitHub activity._
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5020](https://github.com/NOAA-EMC/global-workflow/pull/5020) | global-workflow | (dev/gfs.v17) Archive MPMD logs in DATA instead of piping back to the parent log | 🟣 Merged |
+| [#5011](https://github.com/NOAA-EMC/global-workflow/pull/5011) | global-workflow | (dev/gfs.v17) Fix 2-meter water vapor moist bias in western US | 🟣 Merged |
+| [#4997](https://github.com/NOAA-EMC/global-workflow/pull/4997) | global-workflow | (dev/gfs.v17) Apply fixes needed for ecflow | 🟣 Merged |
+| [#4958](https://github.com/NOAA-EMC/global-workflow/pull/4958) | global-workflow | (dev/gfs.v17) Update the location of the master GRIB2 analysis files | 🟣 Merged |
+| [#5040](https://github.com/NOAA-EMC/global-workflow/pull/5040) | global-workflow | Add a cleanup script for ecflow | 🟢 Open |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (dev/gfs.v17 branch) | (dev/gfs.v17) Update the location of the master GRIB2 analysis files (#4… · (dev/gfs.v17) Apply fixes needed for ecflow (#4997) |
+| global-workflow (feature/ecflow_cleanup branch) | Add a cleanup script for ecflow · Cleanup · More cleanup |
+| global-workflow (feature/v17_pare_mpmd branch) | (dev/gfs.v17) Update the location of the master GRIB2 analysis files (#4… · (dev/gfs.v17) Apply fixes needed for ecflow (#4997) · Add AI disclaimer |
+| global-workflow (fix/q2m branch) | (dev/gfs.v17) Update the location of the master GRIB2 analysis files (#4… · (dev/gfs.v17) Apply fixes needed for ecflow (#4997) · Update UFS WM hash |
+
+
+### 💾 Work Summary
+Merged several pull requests in the global-workflow repository, including changes to archive MPMD logs in the ${DATA} directory and fixes for the 2-meter water vapor moist bias in the western US. Implemented additional fixes for the ecflow workflow and updated the location of master GRIB2 analysis files. Opened issues related to removing NAM references and updating GDAS ocean filenames to align with the new UFS format. Conducted reviews on multiple pull requests, providing comments on enhancements and bug fixes. Continued in-progress work on branches in global-workflow, focusing on adding a cleanup script for ecflow and further refinements to the master GRIB2 analysis file location.
+
+---
+
 ## Week of 6/8/2026-6/12/2026
 _Automatically maintained log of weekly GitHub activity._
 
@@ -18,7 +44,6 @@ _Automatically maintained log of weekly GitHub activity._
 | global-workflow (feature/pare_mpmd_output branch) | Add AI disclaimer · Do not mv non-existing files · Do not write mpmd logs back to parent log; archive instead |
 | global-workflow (fix/ecflow branch) | Update PARMgfs to PARMglobal in gfs configs · Update jgfs_fcst_manager.ecf · Update dev/jobs/JGLOBAL_FSM |
 | global-workflow (fix/q2m branch) | HOTFIX: Update ocean log file location (#4989) · Update gfs-utils to the head of production/GFS.v17 (including q2m fixes) · Update path for gfs-utils |
-
 
 ### 💾 Work Summary
 Merged PR [#4989](https://github.com/NOAA-EMC/global-workflow/pull/4989) to update the ocean log file location in the global-workflow repository. Continued work on several open PRs, including [#5012](https://github.com/NOAA-EMC/global-workflow/pull/5012) to archive MPMD logs in the DATA directory and [#5011](https://github.com/NOAA-EMC/global-workflow/pull/5011) to fix the 2-meter water vapor moist bias in the western US. Addressed multiple issues, such as [#5004](https://github.com/NOAA-EMC/global-workflow/issues/5004) to further template the auxiliary workflow and [#4996](https://github.com/NOAA-EMC/global-workflow/issues/4996) regarding ecflow's scheduling. Reviewed several PRs, providing comments and feedback to enhance the global-workflow project.
