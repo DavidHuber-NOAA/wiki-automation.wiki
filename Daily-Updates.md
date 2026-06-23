@@ -1,3 +1,32 @@
+## June 22, 2026
+_Monday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#182](https://github.com/NOAA-EMC/gfs-utils/pull/182) | gfs-utils | Make W3MOVDAT inputs all real4 | 🟣 Merged |
+| [#181](https://github.com/NOAA-EMC/gfs-utils/pull/181) | gfs-utils | Convert w3emc outputs to real4 | 🟣 Merged |
+| [#5040](https://github.com/NOAA-EMC/global-workflow/pull/5040) | global-workflow | (dev/gfs.v17) Add a cleanup script for ecflow | 🟢 Open |
+
+### 🐛 Issues
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5052](https://github.com/NOAA-EMC/global-workflow/issues/5052) | global-workflow | Remove all references to config.com | 🟢 Open |
+| [#5049](https://github.com/NOAA-EMC/global-workflow/issues/5049) | global-workflow | Declare COMIN_OBS for rocoto-based runs | 🟢 Open |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| gfs-utils (fix/qctropcy_r4 branch) | Convert w3emc outputs to real4 · Actually use DAYZ_4 |
+| gfs-utils (fix/w3movdat_in branch) | Convert w3emc outputs to real4 (#181) · Make W3MOVDAT inputs all real4 |
+| global-workflow (feature/ecflow_cleanup branch) | Keep DATAROOT directories based on age, not PDY · Make time more explicit |
+
+
+### 💾 Work Summary
+Merged pull requests [#182](https://github.com/NOAA-EMC/gfs-utils/pull/182) and [#181](https://github.com/NOAA-EMC/gfs-utils/pull/181) in gfs-utils addressed bugs by converting W3MOVDAT inputs and w3emc outputs to real4. Continued work on branches gfs-utils/fix/qctropcy_r4 and gfs-utils/fix/w3movdat_in focused on ensuring outputs and inputs were consistently set to real4. In global-workflow, progress was made on branch global-workflow/feature/ecflow_cleanup to implement a cleanup script for ecflow, which will manage DATAROOT directories based on age rather than PDY. Reviewed pull requests [#5013](https://github.com/NOAA-EMC/global-workflow/pull/5013) and [#5045](https://github.com/NOAA-EMC/global-workflow/pull/5045), providing comments for further improvements.
+
+---
+
 ## June 19, 2026
 _Friday_
 
