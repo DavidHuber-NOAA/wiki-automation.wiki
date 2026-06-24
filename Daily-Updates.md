@@ -1,3 +1,33 @@
+## June 23, 2026
+_Tuesday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5056](https://github.com/NOAA-EMC/global-workflow/pull/5056) | global-workflow | Create COMIN_OBS variables in the workflow setup scripts; remove RUN_ENVIR references | ⬜ Draft |
+
+### 🐛 Issues
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5055](https://github.com/NOAA-EMC/global-workflow/issues/5055) | global-workflow | (develop) Create a CI test to check COM directories | 🟢 Open |
+| [#5052](https://github.com/NOAA-EMC/global-workflow/issues/5052) | global-workflow | (dev/gfs.v17) Remove references to config.com | 🟢 Open |
+| [#5049](https://github.com/NOAA-EMC/global-workflow/issues/5049) | global-workflow | Declare COMIN_OBS for rocoto-based runs | 🟢 Open |
+| [#4810](https://github.com/NOAA-EMC/global-workflow/issues/4810) | global-workflow | (dev/gfs.v17) Remove EXPDIR from scripts | ✅ Closed |
+| [#4809](https://github.com/NOAA-EMC/global-workflow/issues/4809) | global-workflow | (develop) Remove EXPDIR from scripts | ✅ Closed |
+| [#4778](https://github.com/NOAA-EMC/global-workflow/issues/4778) | global-workflow | Remove CDATE from the Rocoto XML and ecflow definitions `ee2` | ✅ Closed |
+| [#4705](https://github.com/NOAA-EMC/global-workflow/issues/4705) | global-workflow | Cold start capability for GFS v17 `ee2` | ✅ Closed |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/comin_obs_rocoto branch) | Create COMIN_OBS variables in the workflow setup scripts; remove RUN_ENV… · Export COMIN · Fix typos |
+
+
+### 💾 Work Summary
+Created COMIN_OBS variables in the workflow setup scripts in the global-workflow repository, removing RUN_ENVIR references from J-Jobs. Updated rocoto scripts to allow J-Jobs to inherit COMIN_OBS declarations or call compath.py if not declared. Exported COMIN to ensure proper variable handling across workflows. Fixed typos to enhance code clarity and maintainability. Continued work on the branch global-workflow/feature/comin_obs_rocoto, focusing on the same objectives of refining workflow setup and improving variable management. Opened pull request [#5056](https://github.com/NOAA-EMC/global-workflow/pull/5056) to facilitate review and integration of these changes.
+
+---
+
 ## June 22, 2026
 _Monday_
 
@@ -20,7 +50,6 @@ _Monday_
 | gfs-utils (fix/qctropcy_r4 branch) | Convert w3emc outputs to real4 · Actually use DAYZ_4 |
 | gfs-utils (fix/w3movdat_in branch) | Convert w3emc outputs to real4 (#181) · Make W3MOVDAT inputs all real4 |
 | global-workflow (feature/ecflow_cleanup branch) | Keep DATAROOT directories based on age, not PDY · Make time more explicit |
-
 
 ### 💾 Work Summary
 Merged pull requests [#182](https://github.com/NOAA-EMC/gfs-utils/pull/182) and [#181](https://github.com/NOAA-EMC/gfs-utils/pull/181) in gfs-utils addressed bugs by converting W3MOVDAT inputs and w3emc outputs to real4. Continued work on branches gfs-utils/fix/qctropcy_r4 and gfs-utils/fix/w3movdat_in focused on ensuring outputs and inputs were consistently set to real4. In global-workflow, progress was made on branch global-workflow/feature/ecflow_cleanup to implement a cleanup script for ecflow, which will manage DATAROOT directories based on age rather than PDY. Reviewed pull requests [#5013](https://github.com/NOAA-EMC/global-workflow/pull/5013) and [#5045](https://github.com/NOAA-EMC/global-workflow/pull/5045), providing comments for further improvements.
