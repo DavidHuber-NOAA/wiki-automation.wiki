@@ -1,3 +1,31 @@
+## June 24, 2026
+_Wednesday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5058](https://github.com/NOAA-EMC/global-workflow/pull/5058) | global-workflow | (dev/gfs.v17) Use fhr3 for atmos product DBN alerts | 🟢 Open |
+| [#1163](https://github.com/ufs-community/UFS_UTILS/pull/1163) | UFS_UTILS | Update tf_thaw_set in global_cycle (production/GFS.v17.0.0) | 🟢 Open |
+| [#5056](https://github.com/NOAA-EMC/global-workflow/pull/5056) | global-workflow | (dev/gfs.v17) Create COMIN_OBS variables in the workflow setup scripts; remove RUN_ENVIR references | 🟢 Open |
+
+### 🐛 Issues
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5052](https://github.com/NOAA-EMC/global-workflow/issues/5052) | global-workflow | (dev/gfs.v17) Remove references to config.com | 🟢 Open |
+| [#4825](https://github.com/NOAA-EMC/global-workflow/issues/4825) | global-workflow | (dev/gfs.v17) Remove hard-coded paths from package | 🟢 Open |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/comin_obs_rocoto branch) | Base COMIN_OBS on ROTDIR instead of COMROOT · Remove unused os module |
+| global-workflow (fix/dbn branch) | Use fhr3 for atmos product DBN alerts · Apply suggestion from @DavidHuber-NOAA |
+
+
+### 💾 Work Summary
+Worked on two pull requests in the global-workflow repository, focusing on enhancing the workflow setup for atmospheric product alerts and observations. In PR [#5058](https://github.com/NOAA-EMC/global-workflow/pull/5058), replaced the undefined `fhr` with `fhr3` in `exglobal_atmos_products.sh` for DBN alerts and set a default value for `DBNLOG`. In PR [#5056](https://github.com/NOAA-EMC/global-workflow/pull/5056), removed RUN_ENVIR references from J-Jobs by adding COMIN_OBS declarations to the rocoto scripts. Continued in-progress work on branch global-workflow/feature/comin_obs_rocoto to base COMIN_OBS on ROTDIR instead of COMROOT and remove the unused os module, along with branch global-workflow/fix/dbn to apply the suggestion from @DavidHuber-NOAA.
+
+---
+
 ## June 23, 2026
 _Tuesday_
 
@@ -21,7 +49,6 @@ _Tuesday_
 | Repository (branch) | Work Description |
 |---------------------|------------------|
 | global-workflow (feature/comin_obs_rocoto branch) | Create COMIN_OBS variables in the workflow setup scripts; remove RUN_ENV… · Export COMIN · Fix typos |
-
 
 ### 💾 Work Summary
 Created COMIN_OBS variables in the workflow setup scripts in the global-workflow repository, removing RUN_ENVIR references from J-Jobs. Updated rocoto scripts to allow J-Jobs to inherit COMIN_OBS declarations or call compath.py if not declared. Exported COMIN to ensure proper variable handling across workflows. Fixed typos to enhance code clarity and maintainability. Continued work on the branch global-workflow/feature/comin_obs_rocoto, focusing on the same objectives of refining workflow setup and improving variable management. Opened pull request [#5056](https://github.com/NOAA-EMC/global-workflow/pull/5056) to facilitate review and integration of these changes.
