@@ -1,3 +1,36 @@
+## June 25, 2026
+_Thursday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5059](https://github.com/NOAA-EMC/global-workflow/pull/5059) | global-workflow | (dev/gfs.v17) Add suspend and resume commands for ecflow cycle | 🟣 Merged |
+| [#5066](https://github.com/NOAA-EMC/global-workflow/pull/5066) | global-workflow | (dev/gfs.v17) Add a cleanup script for ecflow | 🟢 Open |
+| [#5062](https://github.com/NOAA-EMC/global-workflow/pull/5062) | global-workflow | (dev/gfs.v17) Move DBN alerts to as early as possible, remove no-longer-needed DBN alerts | ⬜ Draft |
+| [#5058](https://github.com/NOAA-EMC/global-workflow/pull/5058) | global-workflow | (dev/gfs.v17) Use fhr3 for atmos product DBN alerts | 🟢 Open |
+| [#5056](https://github.com/NOAA-EMC/global-workflow/pull/5056) | global-workflow | (dev/gfs.v17) Create COMIN_OBS variables in the workflow setup scripts; remove RUN_ENVIR references | 🟢 Open |
+
+### 🐛 Issues
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5063](https://github.com/NOAA-EMC/global-workflow/issues/5063) | global-workflow | (dev/gfs.v17) Remove nesting options from config.ufs and elsewhere | 🟢 Open |
+| [#4899](https://github.com/NOAA-EMC/global-workflow/issues/4899) | global-workflow | Disable the postamble prior to production testing | 🟢 Open |
+| [#4316](https://github.com/NOAA-EMC/global-workflow/issues/4316) | global-workflow | Update and create new ecflow scripts `ecflow` | ✅ Closed |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/comin_obs_rocoto branch) | Add missing COMIN_OBS for eobs, move NCDC COMIN_OBS declarations to the … · Fix gempak variable name · Set HOMEgfs for obsproc |
+| global-workflow (feature/ecflow_cleanup_v17 branch) | (dev/gfs.v17) Add suspend and resume commands for ecflow cycle (#5059) · Add a cleanup script · Keep syndat directory as well |
+| global-workflow (feature/senddbn_fast branch) | Move analysis DBN alert to the earliest possible point · Move enkfstat notification to the earliest point possible · Remove no-longer-released products from DBN alerts |
+| global-workflow (fix/dbn branch) | Update dev/scripts/exglobal_atmos_products.sh |
+
+
+### 💾 Work Summary
+Merged [#5059](https://github.com/NOAA-EMC/global-workflow/pull/5059) to add suspend and resume commands for the ecflow cycle in global-workflow. Continued work on [#5066](https://github.com/NOAA-EMC/global-workflow/pull/5066) to introduce a cleanup script for ecflow, ensuring it can be executed daily after updating relevant directories. Progressed on [#5062](https://github.com/NOAA-EMC/global-workflow/pull/5062) to optimize DBN alerts by removing unnecessary notifications and repositioning essential alerts to the earliest possible execution point. In the branch global-workflow/feature/comin_obs_rocoto, added missing COMIN_OBS for eobs and corrected NCDC COMIN_OBS declarations. Updated dev/scripts/exglobal_atmos_products.sh in the branch global-workflow/fix/dbn to address gempak variable name issues.
+
+---
+
 ## June 24, 2026
 _Wednesday_
 
@@ -19,7 +52,6 @@ _Wednesday_
 |---------------------|------------------|
 | global-workflow (feature/comin_obs_rocoto branch) | Base COMIN_OBS on ROTDIR instead of COMROOT · Remove unused os module |
 | global-workflow (fix/dbn branch) | Use fhr3 for atmos product DBN alerts · Apply suggestion from @DavidHuber-NOAA |
-
 
 ### 💾 Work Summary
 Worked on two pull requests in the global-workflow repository, focusing on enhancing the workflow setup for atmospheric product alerts and observations. In PR [#5058](https://github.com/NOAA-EMC/global-workflow/pull/5058), replaced the undefined `fhr` with `fhr3` in `exglobal_atmos_products.sh` for DBN alerts and set a default value for `DBNLOG`. In PR [#5056](https://github.com/NOAA-EMC/global-workflow/pull/5056), removed RUN_ENVIR references from J-Jobs by adding COMIN_OBS declarations to the rocoto scripts. Continued in-progress work on branch global-workflow/feature/comin_obs_rocoto to base COMIN_OBS on ROTDIR instead of COMROOT and remove the unused os module, along with branch global-workflow/fix/dbn to apply the suggestion from @DavidHuber-NOAA.
