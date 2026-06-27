@@ -1,3 +1,38 @@
+## Week of 6/22/2026-6/26/2026
+_Automatically maintained log of weekly GitHub activity._
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5059](https://github.com/NOAA-EMC/global-workflow/pull/5059) | global-workflow | (dev/gfs.v17) Add suspend and resume commands for ecflow cycle | 🟣 Merged |
+| [#182](https://github.com/NOAA-EMC/gfs-utils/pull/182) | gfs-utils | Make W3MOVDAT inputs all real4 | 🟣 Merged |
+| [#181](https://github.com/NOAA-EMC/gfs-utils/pull/181) | gfs-utils | Convert w3emc outputs to real4 | 🟣 Merged |
+| [#5067](https://github.com/NOAA-EMC/global-workflow/pull/5067) | global-workflow | (dev/gfs.v17) Adjust analysis triggers to fix occasionally early launched jobs | 🟢 Open |
+| [#5066](https://github.com/NOAA-EMC/global-workflow/pull/5066) | global-workflow | (dev/gfs.v17) Add a cleanup script for ecflow | 🟢 Open |
+| [#5062](https://github.com/NOAA-EMC/global-workflow/pull/5062) | global-workflow | (dev/gfs.v17) Move DBN alerts to as early as possible, remove no-longer-needed DBN alerts | 🟢 Open |
+| [#5058](https://github.com/NOAA-EMC/global-workflow/pull/5058) | global-workflow | (dev/gfs.v17) Use fhr3 for atmos product DBN alerts | 🟢 Open |
+| [#1163](https://github.com/ufs-community/UFS_UTILS/pull/1163) | UFS_UTILS | Update tf_thaw_set in global_cycle (production/GFS.v17.0.0) | 🟢 Open |
+| [#5056](https://github.com/NOAA-EMC/global-workflow/pull/5056) | global-workflow | (dev/gfs.v17) Create COMIN_OBS variables in the workflow setup scripts; remove RUN_ENVIR references | 🟢 Open |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| gfs-utils (fix/qctropcy_r4 branch) | Convert w3emc outputs to real4 · Actually use DAYZ_4 |
+| gfs-utils (fix/w3movdat_in branch) | Convert w3emc outputs to real4 (#181) · Make W3MOVDAT inputs all real4 |
+| global-workflow (dev/gfs.v17 branch) | (dev/gfs.v17) Add suspend and resume commands for ecflow cycle (#5059) |
+| global-workflow (feature/comin_obs_rocoto branch) | Create COMIN_OBS variables in the workflow setup scripts; remove RUN_ENV… · Export COMIN · Fix typos |
+| global-workflow (feature/ecflow_cleanup_v17 branch) | (dev/gfs.v17) Add suspend and resume commands for ecflow cycle (#5059) · Add a cleanup script · Keep syndat directory as well |
+| global-workflow (feature/ecflow_cleanup branch) | Keep DATAROOT directories based on age, not PDY · Make time more explicit |
+| global-workflow (feature/senddbn_fast branch) | (dev/gfs.v17) Add suspend and resume commands for ecflow cycle (#5059) · Move analysis DBN alert to the earliest possible point · Move enkfstat notification to the earliest point possible |
+| global-workflow (fix/analysis_triggers branch) | (dev/gfs.v17) Add suspend and resume commands for ecflow cycle (#5059) · Adjust triggers to give more freedom · Update the fbwind trigger to go off of needed hours' product jobs |
+| global-workflow (fix/dbn branch) | Use fhr3 for atmos product DBN alerts · Apply suggestion from @DavidHuber-NOAA · Update dev/scripts/exglobal_atmos_products.sh |
+
+
+### 💾 Work Summary
+Merged pull requests in [global-workflow] included the addition of suspend and resume commands for the ecflow cycle, along with adjustments to analysis triggers to enhance job scheduling flexibility. In [gfs-utils], completed updates to ensure W3MOVDAT inputs and w3emc outputs are consistently defined as real4. Opened several issues in [global-workflow] to address configuration removals and create CI tests for COM directories. Reviewed multiple pull requests, providing feedback on recursive linking fixes and job updates. In-progress work in [gfs-utils] involves further conversions to real4 and adjustments to workflow setup scripts, while branches in [global-workflow] focus on cleanup scripts and refining DBN alert triggers.
+
+---
+
 ## Week of 6/15/2026-6/19/2026
 _Automatically maintained log of weekly GitHub activity._
 
@@ -17,7 +52,6 @@ _Automatically maintained log of weekly GitHub activity._
 | global-workflow (feature/ecflow_cleanup branch) | Add a cleanup script for ecflow · Cleanup · More cleanup |
 | global-workflow (feature/v17_pare_mpmd branch) | (dev/gfs.v17) Update the location of the master GRIB2 analysis files (#4… · (dev/gfs.v17) Apply fixes needed for ecflow (#4997) · Add AI disclaimer |
 | global-workflow (fix/q2m branch) | (dev/gfs.v17) Update the location of the master GRIB2 analysis files (#4… · (dev/gfs.v17) Apply fixes needed for ecflow (#4997) · Update UFS WM hash |
-
 
 ### 💾 Work Summary
 Merged several pull requests in the global-workflow repository, including changes to archive MPMD logs in the ${DATA} directory and fixes for the 2-meter water vapor moist bias in the western US. Implemented additional fixes for the ecflow workflow and updated the location of master GRIB2 analysis files. Opened issues related to removing NAM references and updating GDAS ocean filenames to align with the new UFS format. Conducted reviews on multiple pull requests, providing comments on enhancements and bug fixes. Continued in-progress work on branches in global-workflow, focusing on adding a cleanup script for ecflow and further refinements to the master GRIB2 analysis file location.
