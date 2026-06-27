@@ -1,3 +1,31 @@
+## June 26, 2026
+_Friday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5067](https://github.com/NOAA-EMC/global-workflow/pull/5067) | global-workflow | (dev/gfs.v17) Adjust analysis triggers to fix occasionally early launched jobs | 🟢 Open |
+| [#5062](https://github.com/NOAA-EMC/global-workflow/pull/5062) | global-workflow | (dev/gfs.v17) Move DBN alerts to as early as possible, remove no-longer-needed DBN alerts | 🟢 Open |
+
+### 🐛 Issues
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4942](https://github.com/NOAA-EMC/global-workflow/issues/4942) | global-workflow | Annual storm names update `Static Data Mgmt` | ✅ Closed |
+| [#4908](https://github.com/NOAA-EMC/global-workflow/issues/4908) | global-workflow | (dev/gfs.v17) Recursive links created by link_workflow.sh | ✅ Closed |
+| [#4321](https://github.com/NOAA-EMC/global-workflow/issues/4321) | global-workflow | Use prod_util's err_exit | 🟢 Open |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/senddbn_fast branch) | Remove incorrect comment · Rearrange DBN alerts to the earliest points possible · Remove extra line |
+| global-workflow (fix/analysis_triggers branch) | Adjust triggers to give more freedom · Update the fbwind trigger to go off of needed hours' product jobs |
+
+
+### 💾 Work Summary
+Adjusted analysis triggers in the global-workflow repository to provide more flexibility for job launches, addressing issues with early-triggered analysis jobs. Updated the fbwind trigger to align with the necessary hours' product jobs. Rearranged DBN alerts to ensure they are triggered as early as possible while removing alerts that are no longer needed. Continued work on the branch global-workflow/feature/senddbn_fast, which involved removing an incorrect comment and eliminating an extra line. Also progressed on the branch global-workflow/fix/analysis_triggers, focusing on adjustments to the triggers for enhanced workflow efficiency. Opened pull requests [#5067](https://github.com/NOAA-EMC/global-workflow/pull/5067) and [#5062](https://github.com/NOAA-EMC/global-workflow/pull/5062) for review.
+
+---
+
 ## June 25, 2026
 _Thursday_
 
@@ -24,7 +52,6 @@ _Thursday_
 | global-workflow (feature/ecflow_cleanup_v17 branch) | (dev/gfs.v17) Add suspend and resume commands for ecflow cycle (#5059) · Add a cleanup script · Keep syndat directory as well |
 | global-workflow (feature/senddbn_fast branch) | Move analysis DBN alert to the earliest possible point · Move enkfstat notification to the earliest point possible · Remove no-longer-released products from DBN alerts |
 | global-workflow (fix/dbn branch) | Update dev/scripts/exglobal_atmos_products.sh |
-
 
 ### 💾 Work Summary
 Merged [#5059](https://github.com/NOAA-EMC/global-workflow/pull/5059) to add suspend and resume commands for the ecflow cycle in global-workflow. Continued work on [#5066](https://github.com/NOAA-EMC/global-workflow/pull/5066) to introduce a cleanup script for ecflow, ensuring it can be executed daily after updating relevant directories. Progressed on [#5062](https://github.com/NOAA-EMC/global-workflow/pull/5062) to optimize DBN alerts by removing unnecessary notifications and repositioning essential alerts to the earliest possible execution point. In the branch global-workflow/feature/comin_obs_rocoto, added missing COMIN_OBS for eobs and corrected NCDC COMIN_OBS declarations. Updated dev/scripts/exglobal_atmos_products.sh in the branch global-workflow/fix/dbn to address gempak variable name issues.
