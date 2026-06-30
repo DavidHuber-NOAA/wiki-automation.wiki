@@ -1,3 +1,43 @@
+## June 29, 2026
+_Monday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5075](https://github.com/NOAA-EMC/global-workflow/pull/5075) | global-workflow | Do not exit for the lack of a JTWC bulletin; disable `set -e` in produciton | ⬜ Draft |
+| [#5066](https://github.com/NOAA-EMC/global-workflow/pull/5066) | global-workflow | (dev/gfs.v17) Add a cleanup script for ecflow | 🟢 Open |
+| [#5062](https://github.com/NOAA-EMC/global-workflow/pull/5062) | global-workflow | (dev/gfs.v17) Move DBN alerts to as early as possible, remove no-longer-needed DBN alerts | 🟢 Open |
+
+### 🐛 Issues
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5082](https://github.com/NOAA-EMC/global-workflow/issues/5082) | global-workflow | (dev/gfs.v17) Review and reconcile contributions to dev/gcafs.v1 and dev/gfs.v17 | 🟢 Open |
+| [#5081](https://github.com/NOAA-EMC/global-workflow/issues/5081) | global-workflow | (dev/gfs.v17) Use the ve/gfs/17.0 virtual environment | 🟢 Open |
+| [#5080](https://github.com/NOAA-EMC/global-workflow/issues/5080) | global-workflow | (dev/gfs.v17) build_all.sh and generate_workflows.sh sometimes fails to fail properly | 🟢 Open |
+| [#5079](https://github.com/NOAA-EMC/global-workflow/issues/5079) | global-workflow | MCP integration into the GitLab pipeline for test failures | 🟢 Open |
+| [#5078](https://github.com/NOAA-EMC/global-workflow/issues/5078) | global-workflow | Post a link to the GitLab pipeline on test failure to the GitHub PR | 🟢 Open |
+| [#5077](https://github.com/NOAA-EMC/global-workflow/issues/5077) | global-workflow | Provide training for global workflow power users on GitLab interaction and pipeline triggering | 🟢 Open |
+| [#5076](https://github.com/NOAA-EMC/global-workflow/issues/5076) | global-workflow | Automated reports on nightly GitLab pipeline status | 🟢 Open |
+| [#5074](https://github.com/NOAA-EMC/global-workflow/issues/5074) | global-workflow | Enable SENDDBN=YES during testing | 🟢 Open |
+| [#5073](https://github.com/NOAA-EMC/global-workflow/issues/5073) | global-workflow | (dev/gfs.v17) syndat_getjtbul.sh reports a non-zero status when no bulletins are available | 🟢 Open |
+| [#5063](https://github.com/NOAA-EMC/global-workflow/issues/5063) | global-workflow | (dev/gfs.v17) Remove nesting options from config.ufs and elsewhere | 🟢 Open |
+| [#4939](https://github.com/NOAA-EMC/global-workflow/issues/4939) | global-workflow | Move HOMEglobal declaration to J-Jobs from the ecf scripts | ✅ Closed |
+| [#4918](https://github.com/NOAA-EMC/global-workflow/issues/4918) | global-workflow | (dev/gfs.v17) Ecflow suite definition missing dependencies | ✅ Closed |
+| [#4643](https://github.com/NOAA-EMC/global-workflow/issues/4643) | global-workflow | Create a GFS v17 set of config files `ee2` | ✅ Closed |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/ecflow_cleanup_v17 branch) | Allow cleanup to cycle backwards to check for older PDYs |
+| global-workflow (feature/senddbn_fast branch) | Reinstate the npoess/goes product DBNs · Apply suggestion from @github-actions[bot] |
+| global-workflow (fix/qctropcy_no_bull branch) | Do not exit syndat_qctropcy for the lack of a bulletin · Do not exit immediately on error in production |
+
+
+### 💾 Work Summary
+Worked on bug fixes in the global-workflow repository, specifically addressing issues related to the qctropcy job and DBN alerts. Implemented changes in the pull request [#5075](https://github.com/NOAA-EMC/global-workflow/pull/5075) to prevent job failure due to missing JTWC bulletins and disabled `set -e` in production mode. Developed a cleanup script for ecflow in pull request [#5066](https://github.com/NOAA-EMC/global-workflow/pull/5066) to enhance daily operations. Modified DBN alert handling in pull request [#5062](https://github.com/NOAA-EMC/global-workflow/pull/5062) by removing obsolete alerts and repositioning necessary ones. Continued work on branches global-workflow/feature/ecflow_cleanup_v17 and global-workflow/feature/senddbn_fast to further refine cleanup processes and DBN reinstatement.
+
+---
+
 ## June 26, 2026
 _Friday_
 
@@ -19,7 +59,6 @@ _Friday_
 |---------------------|------------------|
 | global-workflow (feature/senddbn_fast branch) | Remove incorrect comment · Rearrange DBN alerts to the earliest points possible · Remove extra line |
 | global-workflow (fix/analysis_triggers branch) | Adjust triggers to give more freedom · Update the fbwind trigger to go off of needed hours' product jobs |
-
 
 ### 💾 Work Summary
 Adjusted analysis triggers in the global-workflow repository to provide more flexibility for job launches, addressing issues with early-triggered analysis jobs. Updated the fbwind trigger to align with the necessary hours' product jobs. Rearranged DBN alerts to ensure they are triggered as early as possible while removing alerts that are no longer needed. Continued work on the branch global-workflow/feature/senddbn_fast, which involved removing an incorrect comment and eliminating an extra line. Also progressed on the branch global-workflow/fix/analysis_triggers, focusing on adjustments to the triggers for enhanced workflow efficiency. Opened pull requests [#5067](https://github.com/NOAA-EMC/global-workflow/pull/5067) and [#5062](https://github.com/NOAA-EMC/global-workflow/pull/5062) for review.
