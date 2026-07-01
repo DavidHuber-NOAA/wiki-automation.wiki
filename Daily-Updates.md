@@ -1,3 +1,51 @@
+## June 30, 2026
+_Tuesday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5067](https://github.com/NOAA-EMC/global-workflow/pull/5067) | global-workflow | (dev/gfs.v17) Adjust analysis triggers to fix occasionally early launched jobs | 🟣 Merged |
+| [#5066](https://github.com/NOAA-EMC/global-workflow/pull/5066) | global-workflow | (dev/gfs.v17) Add a cleanup script for ecflow | 🟣 Merged |
+| [#5058](https://github.com/NOAA-EMC/global-workflow/pull/5058) | global-workflow | (dev/gfs.v17) Use fhr3 for atmos product DBN alerts | 🟣 Merged |
+| [#1163](https://github.com/ufs-community/UFS_UTILS/pull/1163) | UFS_UTILS | Update tf_thaw_set in global_cycle (production/GFS.v17.0.0) | 🟣 Merged |
+| [#5062](https://github.com/NOAA-EMC/global-workflow/pull/5062) | global-workflow | (dev/gfs.v17) Move DBN alerts to as early as possible, remove no-longer-needed DBN alerts | 🟢 Open |
+| [#5056](https://github.com/NOAA-EMC/global-workflow/pull/5056) | global-workflow | (dev/gfs.v17) Create COMIN_OBS variables in the workflow setup scripts; remove RUN_ENVIR references | 🟢 Open |
+
+### 🐛 Issues
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5082](https://github.com/NOAA-EMC/global-workflow/issues/5082) | global-workflow | (dev/gfs.v17) Review and reconcile contributions to dev/gcafs.v1 and dev/gfs.v17 `preproduction` | 🟢 Open |
+| [#5081](https://github.com/NOAA-EMC/global-workflow/issues/5081) | global-workflow | (dev/gfs.v17) Use the ve/gfs/17.0 virtual environment `preproduction` | 🟢 Open |
+| [#5073](https://github.com/NOAA-EMC/global-workflow/issues/5073) | global-workflow | (dev/gfs.v17) syndat_getjtbul.sh reports a non-zero status when no bulletins are available `preproduction` | 🟢 Open |
+| [#5052](https://github.com/NOAA-EMC/global-workflow/issues/5052) | global-workflow | (dev/gfs.v17) Remove references to config.com `preproduction` | 🟢 Open |
+| [#5049](https://github.com/NOAA-EMC/global-workflow/issues/5049) | global-workflow | Declare COMIN_OBS for rocoto-based runs `preproduction` | 🟢 Open |
+| [#4899](https://github.com/NOAA-EMC/global-workflow/issues/4899) | global-workflow | Disable the postamble prior to production testing `preproduction` | 🟢 Open |
+| [#4884](https://github.com/NOAA-EMC/global-workflow/issues/4884) | global-workflow | (GFS v17) Create a rocoto XML to run verification and archiving jobs alongside ecflow | ✅ Closed |
+| [#4825](https://github.com/NOAA-EMC/global-workflow/issues/4825) | global-workflow | (dev/gfs.v17) Remove hard-coded paths from package `ee2` | 🟢 Open |
+| [#4822](https://github.com/NOAA-EMC/global-workflow/issues/4822) | global-workflow | (dev/gfs.v17) Develop a forecast manager for the global workflow `preproduction` | 🟢 Open |
+| [#4819](https://github.com/NOAA-EMC/global-workflow/issues/4819) | global-workflow | (dev/gfs.v17) Write a standard variable jinja template mimicking jjob_standard_vars.sh | ✅ Closed |
+| [#4815](https://github.com/NOAA-EMC/global-workflow/issues/4815) | global-workflow | (dev/gfs.v17) Modify the use of DATAROOT in the workflow | ✅ Closed |
+| [#4814](https://github.com/NOAA-EMC/global-workflow/issues/4814) | global-workflow | (develop) Modify the use of DATAROOT in the workflow | ✅ Closed |
+| [#4779](https://github.com/NOAA-EMC/global-workflow/issues/4779) | global-workflow | Expand setup_gfs_for_nco.py and setup_gcafs_for_nco.py to make the J-Job and ex-scripts trackable `ee2` | ✅ Closed |
+| [#4773](https://github.com/NOAA-EMC/global-workflow/issues/4773) | global-workflow | Remove extraneous directory separators (i.e. `//`) from paths as much as possible `ee2` | 🟢 Open |
+| [#4656](https://github.com/NOAA-EMC/global-workflow/issues/4656) | global-workflow | Add detailed documentation on adjusting forecast job resources `ee2` | 🟢 Open |
+| [#4547](https://github.com/NOAA-EMC/global-workflow/issues/4547) | global-workflow | Extract the contents of the jjob_header.sh and preamble.sh scripts and sub-scripts and use only the appropriate parts as needed `Epic` `GFS V17` | 🟢 Open |
+| [#4406](https://github.com/NOAA-EMC/global-workflow/issues/4406) | global-workflow | Live links to COM should be replaced with `cpreq` (with a few exceptions) | ✅ Closed |
+| [#4321](https://github.com/NOAA-EMC/global-workflow/issues/4321) | global-workflow | Use prod_util's err_exit `ee2` | 🟢 Open |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| UFS_UTILS (production/GFS.v17.0.0 branch) | add is_ice (#1155) (#1163) |
+| global-workflow (feature/comin_obs_rocoto branch) | (dev/gfs.v17) Use fhr3 for atmos product DBN alerts (#5058) · (dev/gfs.v17) Adjust analysis triggers to fix occasionally early launche… · (dev/gfs.v17) Add a cleanup script for ecflow (#5066) |
+| global-workflow (feature/senddbn_fast branch) | (dev/gfs.v17) Use fhr3 for atmos product DBN alerts (#5058) · (dev/gfs.v17) Adjust analysis triggers to fix occasionally early launche… · (dev/gfs.v17) Add a cleanup script for ecflow (#5066) |
+
+
+### 💾 Work Summary
+Merged multiple pull requests in the global-workflow repository, including adjustments to analysis triggers to prevent early job launches [#5067](https://github.com/NOAA-EMC/global-workflow/pull/5067), a new cleanup script for ecflow [#5066](https://github.com/NOAA-EMC/global-workflow/pull/5066), and updates to use `fhr3` for atmos product DBN alerts [#5058](https://github.com/NOAA-EMC/global-workflow/pull/5058). Continued work on the UFS_UTILS/production/GFS.v17.0.0 branch to add is_ice [#1155](https://github.com/ufs-community/UFS_UTILS/pull/1163) and in global-workflow/feature/comin_obs_rocoto to implement necessary changes for DBN alerts. Reviewed PR [#5084](https://github.com/NOAA-EMC/global-workflow/pull/5084) regarding ocean and ice product DBN alerts.
+
+---
+
 ## June 29, 2026
 _Monday_
 
@@ -31,7 +79,6 @@ _Monday_
 | global-workflow (feature/ecflow_cleanup_v17 branch) | Allow cleanup to cycle backwards to check for older PDYs |
 | global-workflow (feature/senddbn_fast branch) | Reinstate the npoess/goes product DBNs · Apply suggestion from @github-actions[bot] |
 | global-workflow (fix/qctropcy_no_bull branch) | Do not exit syndat_qctropcy for the lack of a bulletin · Do not exit immediately on error in production |
-
 
 ### 💾 Work Summary
 Worked on bug fixes in the global-workflow repository, specifically addressing issues related to the qctropcy job and DBN alerts. Implemented changes in the pull request [#5075](https://github.com/NOAA-EMC/global-workflow/pull/5075) to prevent job failure due to missing JTWC bulletins and disabled `set -e` in production mode. Developed a cleanup script for ecflow in pull request [#5066](https://github.com/NOAA-EMC/global-workflow/pull/5066) to enhance daily operations. Modified DBN alert handling in pull request [#5062](https://github.com/NOAA-EMC/global-workflow/pull/5062) by removing obsolete alerts and repositioning necessary ones. Continued work on branches global-workflow/feature/ecflow_cleanup_v17 and global-workflow/feature/senddbn_fast to further refine cleanup processes and DBN reinstatement.
