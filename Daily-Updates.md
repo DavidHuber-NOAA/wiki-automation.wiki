@@ -1,3 +1,31 @@
+## July 1, 2026
+_Wednesday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5062](https://github.com/NOAA-EMC/global-workflow/pull/5062) | global-workflow | (dev/gfs.v17) Move DBN alerts to as early as possible, remove no-longer-needed DBN alerts | 🟢 Open |
+
+### 🐛 Issues
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5085](https://github.com/NOAA-EMC/global-workflow/issues/5085) | global-workflow | Add JGLOBAL_FSM to the rocoto mesh | 🟢 Open |
+| [#5063](https://github.com/NOAA-EMC/global-workflow/issues/5063) | global-workflow | (dev/gfs.v17) Remove nesting options from config.ufs and elsewhere | 🟢 Open |
+| [#4806](https://github.com/NOAA-EMC/global-workflow/issues/4806) | global-workflow | (develop) Explicitly source config files and .env files in J-Jobs | ✅ Closed |
+| [#4804](https://github.com/NOAA-EMC/global-workflow/issues/4804) | global-workflow | (dev/gfs.v17) Explicitly source config files and .env files J-Jobs `preproduction` | ✅ Closed |
+| [#4550](https://github.com/NOAA-EMC/global-workflow/issues/4550) | global-workflow | Explicitly source config files and .env files in J-Jobs `ee2` `GFS V17` | ✅ Closed |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/senddbn_fast branch) | Use fhr3 instead of fhr for NPOESS DBN alerts · Add DBN variables to standard list |
+
+
+### 💾 Work Summary
+Worked on the open pull request [#5062](https://github.com/NOAA-EMC/global-workflow/pull/5062) in global-workflow, focusing on moving DBN alerts to the earliest point possible and removing alerts that are no longer needed. Commenced in-progress work in the branch global-workflow/feature/senddbn_fast, implementing changes to use fhr3 instead of fhr for NPOESS DBN alerts and adding DBN variables to the standard list. This work aims to enhance the efficiency of alert management and ensure that only relevant alerts are processed in the workflow.
+
+---
+
 ## June 30, 2026
 _Tuesday_
 
@@ -39,7 +67,6 @@ _Tuesday_
 | UFS_UTILS (production/GFS.v17.0.0 branch) | add is_ice (#1155) (#1163) |
 | global-workflow (feature/comin_obs_rocoto branch) | (dev/gfs.v17) Use fhr3 for atmos product DBN alerts (#5058) · (dev/gfs.v17) Adjust analysis triggers to fix occasionally early launche… · (dev/gfs.v17) Add a cleanup script for ecflow (#5066) |
 | global-workflow (feature/senddbn_fast branch) | (dev/gfs.v17) Use fhr3 for atmos product DBN alerts (#5058) · (dev/gfs.v17) Adjust analysis triggers to fix occasionally early launche… · (dev/gfs.v17) Add a cleanup script for ecflow (#5066) |
-
 
 ### 💾 Work Summary
 Merged multiple pull requests in the global-workflow repository, including adjustments to analysis triggers to prevent early job launches [#5067](https://github.com/NOAA-EMC/global-workflow/pull/5067), a new cleanup script for ecflow [#5066](https://github.com/NOAA-EMC/global-workflow/pull/5066), and updates to use `fhr3` for atmos product DBN alerts [#5058](https://github.com/NOAA-EMC/global-workflow/pull/5058). Continued work on the UFS_UTILS/production/GFS.v17.0.0 branch to add is_ice [#1155](https://github.com/ufs-community/UFS_UTILS/pull/1163) and in global-workflow/feature/comin_obs_rocoto to implement necessary changes for DBN alerts. Reviewed PR [#5084](https://github.com/NOAA-EMC/global-workflow/pull/5084) regarding ocean and ice product DBN alerts.
