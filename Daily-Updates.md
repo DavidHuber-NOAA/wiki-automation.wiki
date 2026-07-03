@@ -1,3 +1,28 @@
+## July 2, 2026
+_Thursday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5062](https://github.com/NOAA-EMC/global-workflow/pull/5062) | global-workflow | (dev/gfs.v17) Move DBN alerts to as early as possible, remove no-longer-needed DBN alerts | 🟢 Open |
+
+### 🐛 Issues
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4773](https://github.com/NOAA-EMC/global-workflow/issues/4773) | global-workflow | Remove extraneous directory separators (i.e. `//`) from paths as much as possible `ee2` | 🟢 Open |
+| [#4321](https://github.com/NOAA-EMC/global-workflow/issues/4321) | global-workflow | Use prod_util's err_exit `ee2` | 🟢 Open |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/senddbn_fast branch) | Add DBN alerts for ocean/ice products |
+
+
+### 💾 Work Summary
+Removed no-longer-needed DBN alerts and moved still-needed DBN alerts to the earliest point possible in the open pull request [#5062](https://github.com/NOAA-EMC/global-workflow/pull/5062) in the global-workflow repository. Added DBN alerts specifically for ocean and ice products in the branch global-workflow/feature/senddbn_fast, focusing on enhancing the alert system for these products.
+
+---
+
 ## July 1, 2026
 _Wednesday_
 
@@ -19,7 +44,6 @@ _Wednesday_
 | Repository (branch) | Work Description |
 |---------------------|------------------|
 | global-workflow (feature/senddbn_fast branch) | Use fhr3 instead of fhr for NPOESS DBN alerts · Add DBN variables to standard list |
-
 
 ### 💾 Work Summary
 Worked on the open pull request [#5062](https://github.com/NOAA-EMC/global-workflow/pull/5062) in global-workflow, focusing on moving DBN alerts to the earliest point possible and removing alerts that are no longer needed. Commenced in-progress work in the branch global-workflow/feature/senddbn_fast, implementing changes to use fhr3 instead of fhr for NPOESS DBN alerts and adding DBN variables to the standard list. This work aims to enhance the efficiency of alert management and ensure that only relevant alerts are processed in the workflow.
