@@ -1,3 +1,32 @@
+## Week of 6/29/2026-7/3/2026
+_Automatically maintained log of weekly GitHub activity._
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5067](https://github.com/NOAA-EMC/global-workflow/pull/5067) | global-workflow | (dev/gfs.v17) Adjust analysis triggers to fix occasionally early launched jobs | 🟣 Merged |
+| [#5066](https://github.com/NOAA-EMC/global-workflow/pull/5066) | global-workflow | (dev/gfs.v17) Add a cleanup script for ecflow | 🟣 Merged |
+| [#5058](https://github.com/NOAA-EMC/global-workflow/pull/5058) | global-workflow | (dev/gfs.v17) Use fhr3 for atmos product DBN alerts | 🟣 Merged |
+| [#1163](https://github.com/ufs-community/UFS_UTILS/pull/1163) | UFS_UTILS | Update tf_thaw_set in global_cycle (production/GFS.v17.0.0) | 🟣 Merged |
+| [#5075](https://github.com/NOAA-EMC/global-workflow/pull/5075) | global-workflow | (dev/gfs.v17) Do not exit for the lack of a JTWC bulletin; disable `set -e` in produciton | 🟢 Open |
+| [#5062](https://github.com/NOAA-EMC/global-workflow/pull/5062) | global-workflow | (dev/gfs.v17) Move DBN alerts to as early as possible, remove no-longer-needed DBN alerts | 🟢 Open |
+| [#5056](https://github.com/NOAA-EMC/global-workflow/pull/5056) | global-workflow | (dev/gfs.v17) Create COMIN_OBS variables in the workflow setup scripts; remove RUN_ENVIR references | 🟢 Open |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| UFS_UTILS (production/GFS.v17.0.0 branch) | add is_ice (#1155) (#1163) |
+| global-workflow (feature/comin_obs_rocoto branch) | (dev/gfs.v17) Use fhr3 for atmos product DBN alerts (#5058) · (dev/gfs.v17) Adjust analysis triggers to fix occasionally early launche… · (dev/gfs.v17) Add a cleanup script for ecflow (#5066) |
+| global-workflow (feature/ecflow_cleanup_v17 branch) | Allow cleanup to cycle backwards to check for older PDYs |
+| global-workflow (feature/senddbn_fast branch) | Reinstate the npoess/goes product DBNs · Apply suggestion from @github-actions[bot] · (dev/gfs.v17) Use fhr3 for atmos product DBN alerts (#5058) |
+| global-workflow (fix/qctropcy_no_bull branch) | Do not exit syndat_qctropcy for the lack of a bulletin · Do not exit immediately on error in production · (dev/gfs.v17) Use fhr3 for atmos product DBN alerts (#5058) |
+
+
+### 💾 Work Summary
+Merged several pull requests in the global-workflow repository, including adjustments to analysis triggers to enhance job launch timing, the addition of a cleanup script for ecflow, and updates to DBN alerts for atmospheric products. Addressed a bug in the qctropcy job related to missing JTWC bulletins by modifying production error handling. Opened multiple issues in global-workflow, focusing on enhancements like integrating JGLOBAL_FSM into the rocoto mesh and reviewing contributions to dev/gcafs.v1 and dev/gfs.v17. Conducted reviews on various pull requests, providing comments and approvals to improve ongoing development efforts. Continued in-progress work in branches related to DBN alerts and ecflow cleanup, aiming to streamline workflow processes.
+
+---
+
 ## Week of 6/22/2026-6/26/2026
 _Automatically maintained log of weekly GitHub activity._
 
@@ -26,7 +55,6 @@ _Automatically maintained log of weekly GitHub activity._
 | global-workflow (feature/senddbn_fast branch) | (dev/gfs.v17) Add suspend and resume commands for ecflow cycle (#5059) · Move analysis DBN alert to the earliest possible point · Move enkfstat notification to the earliest point possible |
 | global-workflow (fix/analysis_triggers branch) | (dev/gfs.v17) Add suspend and resume commands for ecflow cycle (#5059) · Adjust triggers to give more freedom · Update the fbwind trigger to go off of needed hours' product jobs |
 | global-workflow (fix/dbn branch) | Use fhr3 for atmos product DBN alerts · Apply suggestion from @DavidHuber-NOAA · Update dev/scripts/exglobal_atmos_products.sh |
-
 
 ### 💾 Work Summary
 Merged pull requests in [global-workflow] included the addition of suspend and resume commands for the ecflow cycle, along with adjustments to analysis triggers to enhance job scheduling flexibility. In [gfs-utils], completed updates to ensure W3MOVDAT inputs and w3emc outputs are consistently defined as real4. Opened several issues in [global-workflow] to address configuration removals and create CI tests for COM directories. Reviewed multiple pull requests, providing feedback on recursive linking fixes and job updates. In-progress work in [gfs-utils] involves further conversions to real4 and adjustments to workflow setup scripts, while branches in [global-workflow] focus on cleanup scripts and refining DBN alert triggers.
