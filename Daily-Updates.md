@@ -1,3 +1,35 @@
+## July 6, 2026
+_Monday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5075](https://github.com/NOAA-EMC/global-workflow/pull/5075) | global-workflow | (dev/gfs.v17) Do not exit for the lack of a JTWC bulletin; disable `set -e` in produciton | 🟣 Merged |
+| [#5062](https://github.com/NOAA-EMC/global-workflow/pull/5062) | global-workflow | (dev/gfs.v17) Move DBN alerts to as early as possible, remove no-longer-needed DBN alerts | 🟣 Merged |
+| [#5056](https://github.com/NOAA-EMC/global-workflow/pull/5056) | global-workflow | (dev/gfs.v17) Create COMIN_OBS variables in the workflow setup scripts; remove RUN_ENVIR references | 🟣 Merged |
+| [#5093](https://github.com/NOAA-EMC/global-workflow/pull/5093) | global-workflow | (dev/gfs.v17) Cherry-pick multiple EE2-related and stability updates from develop | ⬜ Draft |
+| [#5091](https://github.com/NOAA-EMC/global-workflow/pull/5091) | global-workflow | Add wallclock for a couple jobs on Hera | 🟢 Open |
+
+### 🐛 Issues
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5092](https://github.com/NOAA-EMC/global-workflow/issues/5092) | global-workflow | (dev/gfs.v17) COMOUT_ATMOS_RESTART is declared but never used in sfcanl jobs | 🟢 Open |
+| [#5082](https://github.com/NOAA-EMC/global-workflow/issues/5082) | global-workflow | (dev/gfs.v17) Review and reconcile contributions to dev/gcafs.v1 and dev/gfs.v17 `preproduction` | 🟢 Open |
+| [#5073](https://github.com/NOAA-EMC/global-workflow/issues/5073) | global-workflow | (dev/gfs.v17) syndat_getjtbul.sh reports a non-zero status when no bulletins are available `preproduction` | ✅ Closed |
+| [#5049](https://github.com/NOAA-EMC/global-workflow/issues/5049) | global-workflow | Declare COMIN_OBS for rocoto-based runs `preproduction` | ✅ Closed |
+| [#4467](https://github.com/NOAA-EMC/global-workflow/issues/4467) | global-workflow | Trigger jobs downstream of GSI analyses on logs/data, not job dependencies | 🟢 Open |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (fix/hera_wallclock branch) | Add wallclock for a couple jobs on Hera · Fix typos · Add missing ;; |
+
+
+### 💾 Work Summary
+Merged three pull requests in the global-workflow repository, addressing various issues related to job execution and alert management. Fixed a bug in [#5075](https://github.com/NOAA-EMC/global-workflow/pull/5075) that caused the qctropcy job to fail when a JTWC bulletin was missing. Updated DBN alerts in [#5062](https://github.com/NOAA-EMC/global-workflow/pull/5062) by removing unnecessary alerts and repositioning essential ones. Enhanced workflow setup by creating COMIN_OBS variables and removing RUN_ENVIR references in [#5056](https://github.com/NOAA-EMC/global-workflow/pull/5056). Continued work on the branch global-workflow/fix/hera_wallclock, adding wallclock settings for jobs on Hera and fixing typos.
+
+---
+
 ## July 3, 2026
 _Friday_
 
