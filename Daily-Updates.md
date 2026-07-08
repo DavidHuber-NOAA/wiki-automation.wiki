@@ -1,3 +1,30 @@
+## July 7, 2026
+_Tuesday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#1](https://github.com/TravisElless-NOAA/global-workflow/pull/1) | global-workflow | Add nullglob to the FSM job | 🟣 Merged |
+| [#5097](https://github.com/NOAA-EMC/global-workflow/pull/5097) | global-workflow | (HOTFIX) Do not use DMPDIR as inputs for the FSM | 🟣 Merged |
+
+### 🐛 Issues
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#75](https://github.com/NOAA-EMC/wxflow/issues/75) | wxflow | Create a Python utility like cpfs | 🟢 Open |
+| [#5096](https://github.com/NOAA-EMC/global-workflow/issues/5096) | global-workflow | Delete gsidiag DATAROOT directories at the end of the gsidiag job `GFS v17 - GW Team` | 🟢 Open |
+| [#5092](https://github.com/NOAA-EMC/global-workflow/issues/5092) | global-workflow | (dev/gfs.v17) COMOUT_ATMOS_RESTART is declared but never used in sfcanl jobs `GFS v17 - GW Team` | 🟢 Open |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (global_fsm_fix branch) | (HOTFIX) Do not use DMPDIR as inputs for the FSM (#5097) · Enable nullglob to prevent one-length arrays on null results · Update dev/scripts/exglobal_fsm.sh |
+
+
+### 💾 Work Summary
+Merged PRs in the global-workflow repository, including [#1](https://github.com/TravisElless-NOAA/global-workflow/pull/1), which added `nullglob` to the FSM job to prevent one-size arrays, and [#5097](https://github.com/NOAA-EMC/global-workflow/pull/5097), a hotfix that removed DMPDIR as inputs for the FSM. Continued work on the branch global-workflow/global_fsm_fix, implementing the hotfix to avoid using DMPDIR and enabling `nullglob` to prevent one-length arrays on null results. Updated the script located at dev/scripts/exglobal_fsm.sh to reflect these changes.
+
+---
+
 ## July 6, 2026
 _Monday_
 
@@ -23,7 +50,6 @@ _Monday_
 | Repository (branch) | Work Description |
 |---------------------|------------------|
 | global-workflow (fix/hera_wallclock branch) | Add wallclock for a couple jobs on Hera · Fix typos · Add missing ;; |
-
 
 ### 💾 Work Summary
 Merged three pull requests in the global-workflow repository, addressing various issues related to job execution and alert management. Fixed a bug in [#5075](https://github.com/NOAA-EMC/global-workflow/pull/5075) that caused the qctropcy job to fail when a JTWC bulletin was missing. Updated DBN alerts in [#5062](https://github.com/NOAA-EMC/global-workflow/pull/5062) by removing unnecessary alerts and repositioning essential ones. Enhanced workflow setup by creating COMIN_OBS variables and removing RUN_ENVIR references in [#5056](https://github.com/NOAA-EMC/global-workflow/pull/5056). Continued work on the branch global-workflow/fix/hera_wallclock, adding wallclock settings for jobs on Hera and fixing typos.
