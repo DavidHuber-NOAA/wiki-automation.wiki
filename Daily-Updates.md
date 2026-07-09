@@ -1,3 +1,27 @@
+## July 8, 2026
+_Wednesday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5091](https://github.com/NOAA-EMC/global-workflow/pull/5091) | global-workflow | Add wallclock for a couple jobs on Hera | 🟣 Merged |
+| [#5093](https://github.com/NOAA-EMC/global-workflow/pull/5093) | global-workflow | (dev/gfs.v17) Cherry-pick multiple EE2-related and stability updates from develop and dev/gcafs.v1 | 🟢 Open |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/merge_gcafs_into_dev_gfsv17 branch) | Cherry-pick #4724 (and make it NET-agnostic) |
+| global-workflow (fix/hera_wallclock branch) | Update dev/parm/config/gfs/config.resources.HERA |
+
+
+### 💾 Work Summary
+Merged [#5091](https://github.com/NOAA-EMC/global-workflow/pull/5091) in global-workflow to add wallclock for several jobs on Hera, addressing timeout issues in automated CI. Opened [#5093](https://github.com/NOAA-EMC/global-workflow/pull/5093) to cherry-pick multiple EE2-related and stability updates from develop and dev/gcafs.v1, incorporating changes from previous PRs. Worked on branch global-workflow/feature/merge_gcafs_into_dev_gfsv17 to cherry-pick #4724 and make it NET-agnostic. Continued efforts in branch global-workflow/fix/hera_wallclock to update dev/parm/config/gfs/config.resources.HERA, ensuring proper configuration for job execution on Hera.
+
+---
+
 ## July 7, 2026
 _Tuesday_
 
@@ -18,7 +42,6 @@ _Tuesday_
 | Repository (branch) | Work Description |
 |---------------------|------------------|
 | global-workflow (global_fsm_fix branch) | (HOTFIX) Do not use DMPDIR as inputs for the FSM (#5097) · Enable nullglob to prevent one-length arrays on null results · Update dev/scripts/exglobal_fsm.sh |
-
 
 ### 💾 Work Summary
 Merged PRs in the global-workflow repository, including [#1](https://github.com/TravisElless-NOAA/global-workflow/pull/1), which added `nullglob` to the FSM job to prevent one-size arrays, and [#5097](https://github.com/NOAA-EMC/global-workflow/pull/5097), a hotfix that removed DMPDIR as inputs for the FSM. Continued work on the branch global-workflow/global_fsm_fix, implementing the hotfix to avoid using DMPDIR and enabling `nullglob` to prevent one-length arrays on null results. Updated the script located at dev/scripts/exglobal_fsm.sh to reflect these changes.
