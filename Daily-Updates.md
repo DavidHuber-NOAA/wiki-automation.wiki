@@ -1,3 +1,34 @@
+## July 9, 2026
+_Thursday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5108](https://github.com/NOAA-EMC/global-workflow/pull/5108) | global-workflow | Fix GFS-utils link | 🟣 Merged |
+| [#5111](https://github.com/NOAA-EMC/global-workflow/pull/5111) | global-workflow | Remove ukmet and ecmwf references from the global workflow | 🟢 Open |
+| [#5110](https://github.com/NOAA-EMC/global-workflow/pull/5110) | global-workflow | Add GFS v17 and GCAFS v1 ecflow suites; remove GFS v16 suite | 🟢 Open |
+| [#5109](https://github.com/NOAA-EMC/global-workflow/pull/5109) | global-workflow | (dev/gfs.v17) Fix build failure detection in build_all.sh and generate_workflows.sh | ⬜ Draft |
+| [#5093](https://github.com/NOAA-EMC/global-workflow/pull/5093) | global-workflow | (dev/gfs.v17) Cherry-pick multiple EE2-related and stability updates from develop and dev/gcafs.v1 | 🟢 Open |
+
+### 🐛 Issues
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5106](https://github.com/NOAA-EMC/global-workflow/issues/5106) | global-workflow | GW v1.0 user guide - gfs_utils repo | ✅ Closed |
+| [#5092](https://github.com/NOAA-EMC/global-workflow/issues/5092) | global-workflow | (dev/gfs.v17) COMOUT_ATMOS_RESTART is declared but never used in sfcanl jobs `GFS v17 - GW Team` | 🟢 Open |
+| [#5080](https://github.com/NOAA-EMC/global-workflow/issues/5080) | global-workflow | (dev/gfs.v17) build_all.sh and generate_workflows.sh sometimes fails to fail properly `GFS v17 - GW Team` | 🟢 Open |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/ecflow_additions branch) | Add GFS v17 and GCAFS v1 ecflow suites; remove GFS v16 suite · Update code owners for ecf scripts |
+| global-workflow (feature/remove_null_dirs branch) | Remove ukmet and ecmwf references from the global workflow · Update CODEOWNERS · Remove two missed lines |
+
+
+### 💾 Work Summary
+Merged [#5108](https://github.com/NOAA-EMC/global-workflow/pull/5108) to fix the GFS-utils link, resolving issue #5106. Continued work in branches global-workflow/feature/ecflow_additions and global-workflow/feature/remove_null_dirs, focusing on adding GFS v17 and GCAFS v1 ecflow suites while removing references to GFS v16, ukmet, and ecmwf. Reviewed multiple pull requests, including [#4883](https://github.com/NOAA-EMC/global-workflow/pull/4883) and [#4944](https://github.com/NOAA-EMC/global-workflow/pull/4944), providing comments on updates related to GFS v17 and other workflow enhancements. Updated CODEOWNERS and addressed missed lines in the codebase to improve maintainability.
+
+---
+
 ## July 8, 2026
 _Wednesday_
 
@@ -15,7 +46,6 @@ _No issue activity for this date._
 |---------------------|------------------|
 | global-workflow (feature/merge_gcafs_into_dev_gfsv17 branch) | Cherry-pick #4724 (and make it NET-agnostic) |
 | global-workflow (fix/hera_wallclock branch) | Update dev/parm/config/gfs/config.resources.HERA |
-
 
 ### 💾 Work Summary
 Merged [#5091](https://github.com/NOAA-EMC/global-workflow/pull/5091) in global-workflow to add wallclock for several jobs on Hera, addressing timeout issues in automated CI. Opened [#5093](https://github.com/NOAA-EMC/global-workflow/pull/5093) to cherry-pick multiple EE2-related and stability updates from develop and dev/gcafs.v1, incorporating changes from previous PRs. Worked on branch global-workflow/feature/merge_gcafs_into_dev_gfsv17 to cherry-pick #4724 and make it NET-agnostic. Continued efforts in branch global-workflow/fix/hera_wallclock to update dev/parm/config/gfs/config.resources.HERA, ensuring proper configuration for job execution on Hera.
