@@ -1,3 +1,30 @@
+## July 10, 2026
+_Friday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5110](https://github.com/NOAA-EMC/global-workflow/pull/5110) | global-workflow | Add GFS v17 and GCAFS v1 ecflow suites; remove GFS v16 suite | 🟣 Merged |
+
+### 🐛 Issues
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5117](https://github.com/NOAA-EMC/global-workflow/issues/5117) | global-workflow | Clean up the qc_tropcy_relocate scripts `GFS v17 - GW Team` | 🟢 Open |
+| [#5116](https://github.com/NOAA-EMC/global-workflow/issues/5116) | global-workflow | (dev/gfs.v17) Allow ecflow cases to run in near real time | 🟢 Open |
+| [#5081](https://github.com/NOAA-EMC/global-workflow/issues/5081) | global-workflow | (dev/gfs.v17) Use the ve/gfs/17.0 virtual environment `GFS v17 - GW Team` | 🟢 Open |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/ecflow_additions branch) | Move ecflow suites to dev/ecf · Update .github/CODEOWNERS |
+| global-workflow (feature/no_pdy_dep branch) | Manage PDY in ecflow suite for near-real-time GFS runs · Set a default empty string for PDY |
+
+
+### 💾 Work Summary
+Merged [#5110](https://github.com/NOAA-EMC/global-workflow/pull/5110) in global-workflow, which added GFS v17 and GCAFS v1 ecflow suites while removing the GFS v16 suite. Continued work in the branch global-workflow/feature/ecflow_additions, which involved moving ecflow suites to dev/ecf and updating the .github/CODEOWNERS file. Progressed on the branch global-workflow/feature/no_pdy_dep, focusing on managing PDY in the ecflow suite for near-real-time GFS runs and setting a default empty string for PDY.
+
+---
+
 ## July 9, 2026
 _Thursday_
 
@@ -22,7 +49,6 @@ _Thursday_
 |---------------------|------------------|
 | global-workflow (feature/ecflow_additions branch) | Add GFS v17 and GCAFS v1 ecflow suites; remove GFS v16 suite · Update code owners for ecf scripts |
 | global-workflow (feature/remove_null_dirs branch) | Remove ukmet and ecmwf references from the global workflow · Update CODEOWNERS · Remove two missed lines |
-
 
 ### 💾 Work Summary
 Merged [#5108](https://github.com/NOAA-EMC/global-workflow/pull/5108) to fix the GFS-utils link, resolving issue #5106. Continued work in branches global-workflow/feature/ecflow_additions and global-workflow/feature/remove_null_dirs, focusing on adding GFS v17 and GCAFS v1 ecflow suites while removing references to GFS v16, ukmet, and ecmwf. Reviewed multiple pull requests, including [#4883](https://github.com/NOAA-EMC/global-workflow/pull/4883) and [#4944](https://github.com/NOAA-EMC/global-workflow/pull/4944), providing comments on updates related to GFS v17 and other workflow enhancements. Updated CODEOWNERS and addressed missed lines in the codebase to improve maintainability.
