@@ -1,3 +1,39 @@
+## Week of 7/6/2026-7/10/2026
+_Automatically maintained log of weekly GitHub activity._
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5110](https://github.com/NOAA-EMC/global-workflow/pull/5110) | global-workflow | Add GFS v17 and GCAFS v1 ecflow suites; remove GFS v16 suite | 🟣 Merged |
+| [#5108](https://github.com/NOAA-EMC/global-workflow/pull/5108) | global-workflow | Fix GFS-utils link | 🟣 Merged |
+| [#1](https://github.com/TravisElless-NOAA/global-workflow/pull/1) | global-workflow | Add nullglob to the FSM job | 🟣 Merged |
+| [#5097](https://github.com/NOAA-EMC/global-workflow/pull/5097) | global-workflow | (HOTFIX) Do not use DMPDIR as inputs for the FSM | 🟣 Merged |
+| [#5091](https://github.com/NOAA-EMC/global-workflow/pull/5091) | global-workflow | Add wallclock for a couple jobs on Hera | 🟣 Merged |
+| [#5075](https://github.com/NOAA-EMC/global-workflow/pull/5075) | global-workflow | (dev/gfs.v17) Do not exit for the lack of a JTWC bulletin; disable `set -e` in produciton | 🟣 Merged |
+| [#5062](https://github.com/NOAA-EMC/global-workflow/pull/5062) | global-workflow | (dev/gfs.v17) Move DBN alerts to as early as possible, remove no-longer-needed DBN alerts | 🟣 Merged |
+| [#5056](https://github.com/NOAA-EMC/global-workflow/pull/5056) | global-workflow | (dev/gfs.v17) Create COMIN_OBS variables in the workflow setup scripts; remove RUN_ENVIR references | 🟣 Merged |
+| [#5111](https://github.com/NOAA-EMC/global-workflow/pull/5111) | global-workflow | (develop) Remove ukmet and ecmwf references from the global workflow | 🟢 Open |
+| [#5109](https://github.com/NOAA-EMC/global-workflow/pull/5109) | global-workflow | (dev/gfs.v17) Fix build failure detection in build_all.sh and generate_workflows.sh | 🟢 Open |
+| [#5093](https://github.com/NOAA-EMC/global-workflow/pull/5093) | global-workflow | (dev/gfs.v17) Cherry-pick multiple EE2-related and stability updates from develop and dev/gcafs.v1 | 🟢 Open |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (dev/gfs.v17 branch) | (dev/gfs.v17) Move DBN alerts to as early as possible, remove no-longer-… · (dev/gfs.v17) Create COMIN_OBS variables in the workflow setup scripts; … · (dev/gfs.v17) Do not exit for the lack of a JTWC bulletin; disable `set … |
+| global-workflow (feature/ecflow_additions branch) | Add GFS v17 and GCAFS v1 ecflow suites; remove GFS v16 suite · Update code owners for ecf scripts · Move ecflow suites to dev/ecf |
+| global-workflow (feature/merge_gcafs_into_dev_gfsv17 branch) | (dev/gfs.v17) Move DBN alerts to as early as possible, remove no-longer-… · (dev/gfs.v17) Create COMIN_OBS variables in the workflow setup scripts; … · (dev/gfs.v17) Do not exit for the lack of a JTWC bulletin; disable `set … |
+| global-workflow (feature/no_pdy_dep branch) | (dev/gfs.v17) Move DBN alerts to as early as possible, remove no-longer-… · (dev/gfs.v17) Create COMIN_OBS variables in the workflow setup scripts; … · (dev/gfs.v17) Do not exit for the lack of a JTWC bulletin; disable `set … |
+| global-workflow (feature/remove_null_dirs branch) | Remove ukmet and ecmwf references from the global workflow · Update CODEOWNERS · Remove two missed lines |
+| global-workflow (fix/builds branch) | (dev/gfs.v17) Move DBN alerts to as early as possible, remove no-longer-… · (dev/gfs.v17) Create COMIN_OBS variables in the workflow setup scripts; … · (dev/gfs.v17) Do not exit for the lack of a JTWC bulletin; disable `set … |
+| global-workflow (fix/hera_wallclock branch) | Add wallclock for a couple jobs on Hera · Fix typos · Add missing ;; |
+| global-workflow (global_fsm_fix branch) | (dev/gfs.v17) Move DBN alerts to as early as possible, remove no-longer-… · (dev/gfs.v17) Create COMIN_OBS variables in the workflow setup scripts; … · (dev/gfs.v17) Do not exit for the lack of a JTWC bulletin; disable `set … |
+
+
+### 💾 Work Summary
+Merged multiple pull requests in the global-workflow repository, including the addition of GFS v17 and GCAFS v1 ecflow suites while removing the GFS v16 suite. Fixed the GFS-utils link and addressed various bugs, such as preventing job failures due to missing JTWC bulletins and adding wallclock settings to jobs on Hera. In-progress work in the global-workflow/dev/gfs.v17 branch focused on refining DBN alerts and creating COMIN_OBS variables in workflow setup scripts. Opened issues for script cleanup and improvements to ecflow case execution. Reviewed several pull requests, providing feedback on various enhancements and bug fixes within the global-workflow repository.
+
+---
+
 ## Week of 6/29/2026-7/3/2026
 _Automatically maintained log of weekly GitHub activity._
 
@@ -20,7 +56,6 @@ _Automatically maintained log of weekly GitHub activity._
 | global-workflow (feature/ecflow_cleanup_v17 branch) | Allow cleanup to cycle backwards to check for older PDYs |
 | global-workflow (feature/senddbn_fast branch) | Reinstate the npoess/goes product DBNs · Apply suggestion from @github-actions[bot] · (dev/gfs.v17) Use fhr3 for atmos product DBN alerts (#5058) |
 | global-workflow (fix/qctropcy_no_bull branch) | Do not exit syndat_qctropcy for the lack of a bulletin · Do not exit immediately on error in production · (dev/gfs.v17) Use fhr3 for atmos product DBN alerts (#5058) |
-
 
 ### 💾 Work Summary
 Merged several pull requests in the global-workflow repository, including adjustments to analysis triggers to enhance job launch timing, the addition of a cleanup script for ecflow, and updates to DBN alerts for atmospheric products. Addressed a bug in the qctropcy job related to missing JTWC bulletins by modifying production error handling. Opened multiple issues in global-workflow, focusing on enhancements like integrating JGLOBAL_FSM into the rocoto mesh and reviewing contributions to dev/gcafs.v1 and dev/gfs.v17. Conducted reviews on various pull requests, providing comments and approvals to improve ongoing development efforts. Continued in-progress work in branches related to DBN alerts and ecflow cleanup, aiming to streamline workflow processes.
