@@ -1,3 +1,31 @@
+## July 13, 2026
+_Monday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5111](https://github.com/NOAA-EMC/global-workflow/pull/5111) | global-workflow | (develop) Remove ukmet and ecmwf references from the global workflow | 🟣 Merged |
+| [#5125](https://github.com/NOAA-EMC/global-workflow/pull/5125) | global-workflow | Fix undefined FSM array indexes and trigger on completion logs | 🟢 Open |
+| [#5119](https://github.com/NOAA-EMC/global-workflow/pull/5119) | global-workflow | (dev/gfs.v17) Manage PDY in ecflow suite for near-real-time GFS runs | 🟢 Open |
+
+### 🐛 Issues
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5124](https://github.com/NOAA-EMC/global-workflow/issues/5124) | global-workflow | (dev/gfs.v17) Undefined array indexes in exglobal_fsm.sh `GFS v17 - GW Team` | 🟢 Open |
+| [#5117](https://github.com/NOAA-EMC/global-workflow/issues/5117) | global-workflow | Clean up the qc_tropcy_relocate scripts `GFS v17 - GW Team` | 🟢 Open |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/no_pdy_dep branch) | Rename cycle_end to cycle_begin · Add a cycle_end script and a python ecflow tool for triggering past-due … · Actually use the python script |
+| global-workflow (fix/fsm_logs_and_triggers branch) | Fix undefined FSM array indexes and trigger on completion logs · Make less-verbose comments |
+
+
+### 💾 Work Summary
+Merged [#5111](https://github.com/NOAA-EMC/global-workflow/pull/5111) to remove references to ukmet and ecmwf from the global workflow, reflecting changes in data ingestion. Continued work in global-workflow/feature/no_pdy_dep to rename cycle_end to cycle_begin and add a cycle_end script along with a Python ecflow tool for triggering past-due jobs. Also progressed in global-workflow/fix/fsm_logs_and_triggers to address undefined FSM array indexes and improve logging triggers, while making comments less verbose. Opened [#5125](https://github.com/NOAA-EMC/global-workflow/pull/5125) for review, focusing on the FSM issues, and opened [#5119](https://github.com/NOAA-EMC/global-workflow/pull/5119) to manage PDY in the ecflow suite for near-real-time GFS runs.
+
+---
+
 ## July 10, 2026
 _Friday_
 
@@ -18,7 +46,6 @@ _Friday_
 |---------------------|------------------|
 | global-workflow (feature/ecflow_additions branch) | Move ecflow suites to dev/ecf · Update .github/CODEOWNERS |
 | global-workflow (feature/no_pdy_dep branch) | Manage PDY in ecflow suite for near-real-time GFS runs · Set a default empty string for PDY |
-
 
 ### 💾 Work Summary
 Merged [#5110](https://github.com/NOAA-EMC/global-workflow/pull/5110) in global-workflow, which added GFS v17 and GCAFS v1 ecflow suites while removing the GFS v16 suite. Continued work in the branch global-workflow/feature/ecflow_additions, which involved moving ecflow suites to dev/ecf and updating the .github/CODEOWNERS file. Progressed on the branch global-workflow/feature/no_pdy_dep, focusing on managing PDY in the ecflow suite for near-real-time GFS runs and setting a default empty string for PDY.
