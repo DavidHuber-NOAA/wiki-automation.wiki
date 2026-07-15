@@ -1,3 +1,33 @@
+## July 14, 2026
+_Tuesday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5131](https://github.com/NOAA-EMC/global-workflow/pull/5131) | global-workflow | HOTFIX: (develop) Adjust walltime settings for GAEAC6 | 🟣 Merged |
+| [#5125](https://github.com/NOAA-EMC/global-workflow/pull/5125) | global-workflow | (dev/gfs.v17) Fix undefined FSM array indexes and trigger on completion logs | 🟢 Open |
+
+### 🐛 Issues
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5133](https://github.com/NOAA-EMC/global-workflow/issues/5133) | global-workflow | (dev/gfs.v17) CI should only build and run GFS executables and tests `GFS v17 - GW Team` | 🟢 Open |
+| [#5130](https://github.com/NOAA-EMC/global-workflow/issues/5130) | global-workflow | (dev/gfs.v17) Retain ATM product logs | 🟢 Open |
+| [#5128](https://github.com/NOAA-EMC/global-workflow/issues/5128) | global-workflow | Split forecast_postdet, forecast_predet, and forecast_det into component scripts | 🟢 Open |
+| [#4899](https://github.com/NOAA-EMC/global-workflow/issues/4899) | global-workflow | Disable the postamble prior to production testing `GFS v17 - GW Team` | ✅ Closed |
+| [#4547](https://github.com/NOAA-EMC/global-workflow/issues/4547) | global-workflow | Extract the contents of the jjob_header.sh and preamble.sh scripts and sub-scripts and use only the appropriate parts as needed `Epic` `GFS V17` | ✅ Closed |
+| [#4546](https://github.com/NOAA-EMC/global-workflow/issues/4546) | global-workflow | EE2 Updates For GFS v17 `Epic` `ee2` `GFS V17` | ✅ Closed |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (fix/fsm_logs_and_triggers branch) | Declare empty arrays and populate as target files are found · Updated wave log variable names · Remove braces from fhr for array indexes |
+
+
+### 💾 Work Summary
+Merged [#5131](https://github.com/NOAA-EMC/global-workflow/pull/5131) in global-workflow to implement a hotfix that adjusts walltime settings for Gaea C6, ensuring CI builds can complete while addressing head node issues. Continued work in branch global-workflow/fix/fsm_logs_and_triggers, declaring empty arrays and populating them as target files are found, updating wave log variable names, and removing braces from fhr for array indexes. Opened [#5125](https://github.com/NOAA-EMC/global-workflow/pull/5125) to fix undefined FSM array indexes and improve completion logs, based on an AI-derived solution reviewed by @DavidHuber-NOAA. Reviewed [#5122](https://github.com/NOAA-EMC/global-workflow/pull/5122) and provided comments on assigning pgm to appropriate values and commenting on COM variables in an ex-script.
+
+---
+
 ## July 13, 2026
 _Monday_
 
@@ -19,7 +49,6 @@ _Monday_
 |---------------------|------------------|
 | global-workflow (feature/no_pdy_dep branch) | Rename cycle_end to cycle_begin · Add a cycle_end script and a python ecflow tool for triggering past-due … · Actually use the python script |
 | global-workflow (fix/fsm_logs_and_triggers branch) | Fix undefined FSM array indexes and trigger on completion logs · Make less-verbose comments |
-
 
 ### 💾 Work Summary
 Merged [#5111](https://github.com/NOAA-EMC/global-workflow/pull/5111) to remove references to ukmet and ecmwf from the global workflow, reflecting changes in data ingestion. Continued work in global-workflow/feature/no_pdy_dep to rename cycle_end to cycle_begin and add a cycle_end script along with a Python ecflow tool for triggering past-due jobs. Also progressed in global-workflow/fix/fsm_logs_and_triggers to address undefined FSM array indexes and improve logging triggers, while making comments less verbose. Opened [#5125](https://github.com/NOAA-EMC/global-workflow/pull/5125) for review, focusing on the FSM issues, and opened [#5119](https://github.com/NOAA-EMC/global-workflow/pull/5119) to manage PDY in the ecflow suite for near-real-time GFS runs.
