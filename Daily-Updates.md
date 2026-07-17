@@ -1,3 +1,36 @@
+## July 16, 2026
+_Thursday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5093](https://github.com/NOAA-EMC/global-workflow/pull/5093) | global-workflow | (dev/gfs.v17) Cherry-pick multiple EE2-related and stability updates from develop and dev/gcafs.v1 | 🟣 Merged |
+| [#5125](https://github.com/NOAA-EMC/global-workflow/pull/5125) | global-workflow | (dev/gfs.v17) Fix undefined FSM array indexes and trigger on completion logs | 🟢 Open |
+| [#5109](https://github.com/NOAA-EMC/global-workflow/pull/5109) | global-workflow | (dev/gfs.v17) Fix build failure detection in build_all.sh and generate_workflows.sh | 🟢 Open |
+
+### 🐛 Issues
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5136](https://github.com/NOAA-EMC/global-workflow/issues/5136) | global-workflow | (dev/gfs.v17) Remove unused variables from parm/config/gfs/config.* files `GFS v17 - GW Team` | 🟢 Open |
+| [#75](https://github.com/NOAA-EMC/wxflow/issues/75) | wxflow | Create a Python utility like cpfs | ✅ Closed |
+| [#5082](https://github.com/NOAA-EMC/global-workflow/issues/5082) | global-workflow | (dev/gfs.v17) Review and reconcile contributions to dev/gcafs.v1 and dev/gfs.v17 `GFS v17 - GW Team` | ✅ Closed |
+| [#5063](https://github.com/NOAA-EMC/global-workflow/issues/5063) | global-workflow | (dev/gfs.v17) Remove nesting options from config.ufs and elsewhere | ✅ Closed |
+| [#4656](https://github.com/NOAA-EMC/global-workflow/issues/4656) | global-workflow | Add detailed documentation on adjusting forecast job resources `ee2` | ✅ Closed |
+| [#4321](https://github.com/NOAA-EMC/global-workflow/issues/4321) | global-workflow | Use prod_util's err_exit `ee2` | ✅ Closed |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (dev/gfs.v17 branch) | Cherry-pick multiple EE2-related and stability updates from develop and … |
+| global-workflow (fix/builds branch) | Cherry-pick multiple EE2-related and stability updates from develop and … |
+| global-workflow (fix/fsm_logs_and_triggers branch) | Cherry-pick multiple EE2-related and stability updates from develop and … |
+
+
+### 💾 Work Summary
+Merged [#5093](https://github.com/NOAA-EMC/global-workflow/pull/5093) in global-workflow, incorporating multiple EE2-related and stability updates from develop and dev/gcafs.v1. Addressed undefined FSM array indexes and completion log triggers in [#5125](https://github.com/NOAA-EMC/global-workflow/pull/5125), with an AI-derived solution reviewed by @DavidHuber-NOAA. Fixed build failure detection issues in [#5109](https://github.com/NOAA-EMC/global-workflow/pull/5109), ensuring proper capture of build failures. Continued work on branches global-workflow/dev/gfs.v17, global-workflow/fix/builds, and global-workflow/fix/fsm_logs_and_triggers, focusing on cherry-picking multiple EE2-related and stability updates from develop and dev/gcafs.v1.
+
+---
+
 ## July 15, 2026
 _Wednesday_
 
