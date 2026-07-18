@@ -1,3 +1,30 @@
+## Week of 7/13/2026-7/17/2026
+_Automatically maintained log of weekly GitHub activity._
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5131](https://github.com/NOAA-EMC/global-workflow/pull/5131) | global-workflow | HOTFIX: (develop) Adjust walltime settings for GAEAC6 | 🟣 Merged |
+| [#5111](https://github.com/NOAA-EMC/global-workflow/pull/5111) | global-workflow | (develop) Remove ukmet and ecmwf references from the global workflow | 🟣 Merged |
+| [#5093](https://github.com/NOAA-EMC/global-workflow/pull/5093) | global-workflow | (dev/gfs.v17) Cherry-pick multiple EE2-related and stability updates from develop and dev/gcafs.v1 | 🟣 Merged |
+| [#5125](https://github.com/NOAA-EMC/global-workflow/pull/5125) | global-workflow | (dev/gfs.v17) Fix undefined FSM array indexes and trigger on completion logs | 🟢 Open |
+| [#5119](https://github.com/NOAA-EMC/global-workflow/pull/5119) | global-workflow | (dev/gfs.v17) Manage PDY in ecflow suite for near-real-time GFS runs | 🟢 Open |
+| [#5109](https://github.com/NOAA-EMC/global-workflow/pull/5109) | global-workflow | (dev/gfs.v17) Fix build failure detection in build_all.sh and generate_workflows.sh | 🟢 Open |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (dev/gfs.v17 branch) | Cherry-pick multiple EE2-related and stability updates from develop and … |
+| global-workflow (feature/no_pdy_dep branch) | Rename cycle_end to cycle_begin · Add a cycle_end script and a python ecflow tool for triggering past-due … · Actually use the python script |
+| global-workflow (fix/builds branch) | Cherry-pick multiple EE2-related and stability updates from develop and … |
+| global-workflow (fix/fsm_logs_and_triggers branch) | Fix undefined FSM array indexes and trigger on completion logs · Make less-verbose comments · Declare empty arrays and populate as target files are found |
+
+
+### 💾 Work Summary
+Merged hotfix [#5131](https://github.com/NOAA-EMC/global-workflow/pull/5131) to adjust walltime settings for GAEAC6, enabling CI builds to complete while addressing head node issues. Removed references to ukmet and ecmwf in [#5111](https://github.com/NOAA-EMC/global-workflow/pull/5111) as part of ongoing cleanup efforts. Continued work in the global-workflow/dev/gfs.v17 branch, focusing on cherry-picking EE2-related updates and stability improvements. Addressed undefined FSM array indexes and completion log triggers in the global-workflow/fix/fsm_logs_and_triggers branch. Opened several issues, including [#5141](https://github.com/NOAA-EMC/global-workflow/issues/5141) regarding malformed wave bulletins and [#5124](https://github.com/NOAA-EMC/global-workflow/issues/5124) for undefined array indexes. Reviewed multiple PRs, providing feedback on improvements and bug fixes.
+
+---
+
 ## Week of 7/6/2026-7/10/2026
 _Automatically maintained log of weekly GitHub activity._
 
@@ -27,7 +54,6 @@ _Automatically maintained log of weekly GitHub activity._
 | global-workflow (fix/builds branch) | (dev/gfs.v17) Move DBN alerts to as early as possible, remove no-longer-… · (dev/gfs.v17) Create COMIN_OBS variables in the workflow setup scripts; … · (dev/gfs.v17) Do not exit for the lack of a JTWC bulletin; disable `set … |
 | global-workflow (fix/hera_wallclock branch) | Add wallclock for a couple jobs on Hera · Fix typos · Add missing ;; |
 | global-workflow (global_fsm_fix branch) | (dev/gfs.v17) Move DBN alerts to as early as possible, remove no-longer-… · (dev/gfs.v17) Create COMIN_OBS variables in the workflow setup scripts; … · (dev/gfs.v17) Do not exit for the lack of a JTWC bulletin; disable `set … |
-
 
 ### 💾 Work Summary
 Merged multiple pull requests in the global-workflow repository, including the addition of GFS v17 and GCAFS v1 ecflow suites while removing the GFS v16 suite. Fixed the GFS-utils link and addressed various bugs, such as preventing job failures due to missing JTWC bulletins and adding wallclock settings to jobs on Hera. In-progress work in the global-workflow/dev/gfs.v17 branch focused on refining DBN alerts and creating COMIN_OBS variables in workflow setup scripts. Opened issues for script cleanup and improvements to ecflow case execution. Reviewed several pull requests, providing feedback on various enhancements and bug fixes within the global-workflow repository.
