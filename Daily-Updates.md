@@ -1,3 +1,25 @@
+## July 21, 2026
+_Tuesday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5142](https://github.com/NOAA-EMC/global-workflow/pull/5142) | global-workflow | (dev/gfs.v17) Updates for the auxiliary workflow | ⬜ Draft |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/aux_update branch) | Remove gdas_anlstat from the auxiliary · Revert ROTDIR declaration · Update anlstat option for archiving |
+
+
+### 💾 Work Summary
+Updated settings for the auxiliary workflow in [#5142](https://github.com/NOAA-EMC/global-workflow/pull/5142) to align with current job execution requirements and establish test archives. Removed gdas_anlstat from the auxiliary and reverted the ROTDIR declaration to ensure compatibility. Adjusted the anlstat option for archiving and retained archvrfy directories for Fit2Obs. Utilized pslot for the archive, which is necessary for metp jobs. Continued work on the branch global-workflow/feature/aux_update, implementing the aforementioned changes to enhance the functionality and reliability of the auxiliary workflow.
+
+---
+
 ## July 20, 2026
 _Monday_
 
@@ -16,7 +38,6 @@ _Monday_
 | Repository (branch) | Work Description |
 |---------------------|------------------|
 | global-workflow (feature/aux_update branch) | Create the archive directory if it doesn't already exist · Update paths and dates for auxiliary workflow · Define DO_GSI_ANLSTAT |
-
 
 ### 💾 Work Summary
 Updated settings for the auxiliary workflow in [#5142](https://github.com/NOAA-EMC/global-workflow/pull/5142) to align with current job execution requirements and establish test archives. Created the archive directory if it didn't already exist, updated paths and dates for the auxiliary workflow, and defined DO_GSI_ANLSTAT. Continued work on the branch global-workflow/feature/aux_update, focusing on the same objectives of enhancing the auxiliary workflow's functionality and ensuring proper archiving processes.
