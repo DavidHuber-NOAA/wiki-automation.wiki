@@ -1,3 +1,28 @@
+## July 22, 2026
+_Wednesday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#67](https://github.com/DavidHuber-NOAA/global-workflow/pull/67) | global-workflow | Fix #5143: secure shellcheck/shfmt CI via two-workflow reviewdog pattern | 🟣 Merged |
+| [#5149](https://github.com/NOAA-EMC/global-workflow/pull/5149) | global-workflow | (develop) Create a more secure pair of code analysis workflows | 🟢 Open |
+
+### 🐛 Issues
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5133](https://github.com/NOAA-EMC/global-workflow/issues/5133) | global-workflow | (dev/gfs.v17) CI should only build and run GFS executables and tests `GFS v17 - GW Team` | 🟢 Open |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (fix/workflow branch) | Fix #5143: secure shellcheck/shfmt CI via two-workflow reviewdog pattern… · Fix workflow · Report errors as comments |
+
+
+### 💾 Work Summary
+Merged [#67](https://github.com/DavidHuber-NOAA/global-workflow/pull/67), which fixed issue #5143 by implementing a secure shellcheck/shfmt CI using a two-workflow reviewdog pattern in global-workflow. This update enhanced security by utilizing a more secure workflow setup, avoiding the use of pull_request_target. In-progress work on branch global-workflow/fix/workflow focused on further refining the CI process, including reporting errors as comments and fixing workflow issues. Opened [#5149](https://github.com/NOAA-EMC/global-workflow/pull/5149) to create a more secure pair of code analysis workflows, splitting shfmt and shellcheck into runtime and reporting workflows for improved security.
+
+---
+
 ## July 21, 2026
 _Tuesday_
 
@@ -13,7 +38,6 @@ _No issue activity for this date._
 | Repository (branch) | Work Description |
 |---------------------|------------------|
 | global-workflow (feature/aux_update branch) | Remove gdas_anlstat from the auxiliary · Revert ROTDIR declaration · Update anlstat option for archiving |
-
 
 ### 💾 Work Summary
 Updated settings for the auxiliary workflow in [#5142](https://github.com/NOAA-EMC/global-workflow/pull/5142) to align with current job execution requirements and establish test archives. Removed gdas_anlstat from the auxiliary and reverted the ROTDIR declaration to ensure compatibility. Adjusted the anlstat option for archiving and retained archvrfy directories for Fit2Obs. Utilized pslot for the archive, which is necessary for metp jobs. Continued work on the branch global-workflow/feature/aux_update, implementing the aforementioned changes to enhance the functionality and reliability of the auxiliary workflow.
