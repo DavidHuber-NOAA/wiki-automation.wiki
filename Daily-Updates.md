@@ -1,3 +1,33 @@
+## July 23, 2026
+_Thursday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#72](https://github.com/DavidHuber-NOAA/global-workflow/pull/72) | global-workflow | Fix/workflow v17 | 🟣 Merged |
+| [#69](https://github.com/DavidHuber-NOAA/global-workflow/pull/69) | global-workflow | Fix/workflow | 🟣 Merged |
+| [#5149](https://github.com/NOAA-EMC/global-workflow/pull/5149) | global-workflow | (develop) Create a more secure pair of code analysis workflows | 🟣 Merged |
+| [#5150](https://github.com/NOAA-EMC/global-workflow/pull/5150) | global-workflow | (dev/gfs.v17) Update code-checking workflows to security-compliant versions | 🟢 Open |
+| [#73](https://github.com/DavidHuber-NOAA/global-workflow/pull/73) | global-workflow | Intentional shellcheck and shfmt bug | 🟢 Open |
+| [#5142](https://github.com/NOAA-EMC/global-workflow/pull/5142) | global-workflow | (dev/gfs.v17) Updates for the auxiliary workflow | ⬜ Draft |
+
+### 🐛 Issues
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5143](https://github.com/NOAA-EMC/global-workflow/issues/5143) | global-workflow | Shellcheck and shfmt CI tests are failing following a new GitHub security policy | ✅ Closed |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (dev/gfs.v17 branch) | Fix/workflow v17 (#72) |
+| global-workflow (feature/aux_update branch) | Move auxiliary workflow variables out of config.base · Fix tabbing · Delay the gdas steps further |
+
+
+### 💾 Work Summary
+Merged multiple pull requests in the global-workflow repository, including [#72](https://github.com/DavidHuber-NOAA/global-workflow/pull/72) and [#69](https://github.com/DavidHuber-NOAA/global-workflow/pull/69), which focused on fixing workflow issues. Implemented a more secure pair of code analysis workflows in [#5149](https://github.com/NOAA-EMC/global-workflow/pull/5149), enhancing security by splitting workflows. Continued work on the branch global-workflow/dev/gfs.v17, addressing workflow v17 issues, and on global-workflow/feature/aux_update, which involved moving auxiliary workflow variables out of config.base, fixing tabbing, and delaying GDAS steps further. Opened new pull requests for ongoing updates, including [#5150](https://github.com/NOAA-EMC/global-workflow/pull/5150) and [#5142](https://github.com/NOAA-EMC/global-workflow/pull/5142).
+
+---
+
 ## July 22, 2026
 _Wednesday_
 
@@ -16,7 +46,6 @@ _Wednesday_
 | Repository (branch) | Work Description |
 |---------------------|------------------|
 | global-workflow (fix/workflow branch) | Fix #5143: secure shellcheck/shfmt CI via two-workflow reviewdog pattern… · Fix workflow · Report errors as comments |
-
 
 ### 💾 Work Summary
 Merged [#67](https://github.com/DavidHuber-NOAA/global-workflow/pull/67), which fixed issue #5143 by implementing a secure shellcheck/shfmt CI using a two-workflow reviewdog pattern in global-workflow. This update enhanced security by utilizing a more secure workflow setup, avoiding the use of pull_request_target. In-progress work on branch global-workflow/fix/workflow focused on further refining the CI process, including reporting errors as comments and fixing workflow issues. Opened [#5149](https://github.com/NOAA-EMC/global-workflow/pull/5149) to create a more secure pair of code analysis workflows, splitting shfmt and shellcheck into runtime and reporting workflows for improved security.
