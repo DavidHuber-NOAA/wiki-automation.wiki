@@ -1,3 +1,31 @@
+## Week of 7/20/2026-7/24/2026
+_Automatically maintained log of weekly GitHub activity._
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#72](https://github.com/DavidHuber-NOAA/global-workflow/pull/72) | global-workflow | Fix/workflow v17 | 🟣 Merged |
+| [#69](https://github.com/DavidHuber-NOAA/global-workflow/pull/69) | global-workflow | Fix/workflow | 🟣 Merged |
+| [#5149](https://github.com/NOAA-EMC/global-workflow/pull/5149) | global-workflow | (develop) Create a more secure pair of code analysis workflows | 🟣 Merged |
+| [#67](https://github.com/DavidHuber-NOAA/global-workflow/pull/67) | global-workflow | Fix #5143: secure shellcheck/shfmt CI via two-workflow reviewdog pattern | 🟣 Merged |
+| [#5151](https://github.com/NOAA-EMC/global-workflow/pull/5151) | global-workflow | Remove GOES simulated imagery DBN alerts; enable DBN alerts in ecflow | 🟢 Open |
+| [#5150](https://github.com/NOAA-EMC/global-workflow/pull/5150) | global-workflow | (dev/gfs.v17) Update code-checking workflows to security-compliant versions | 🟢 Open |
+| [#73](https://github.com/DavidHuber-NOAA/global-workflow/pull/73) | global-workflow | Intentional shellcheck and shfmt bug | 🟢 Open |
+| [#5142](https://github.com/NOAA-EMC/global-workflow/pull/5142) | global-workflow | (dev/gfs.v17) Updates for the auxiliary workflow | ⬜ Draft |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (dev/gfs.v17 branch) | Fix/workflow v17 (#72) |
+| global-workflow (feature/aux_update branch) | Create the archive directory if it doesn't already exist · Update paths and dates for auxiliary workflow · Define DO_GSI_ANLSTAT |
+| global-workflow (fix/dbn branch) | Remove GOES simulated imagery DBN alerts · Set SENDDBN to YES by default |
+
+
+### 💾 Work Summary
+Merged several pull requests in the global-workflow repository, including updates to enhance security in code analysis workflows and fixes for workflow version 17. Continued work in the branch global-workflow/dev/gfs.v17 focused on fixing workflow issues. In the branch global-workflow/feature/aux_update, tasks included creating an archive directory, updating paths and dates for the auxiliary workflow, and defining DO_GSI_ANLSTAT. Addressed issues by opening [#5152](https://github.com/NOAA-EMC/global-workflow/issues/5152) regarding COMROOT settings and [#5143](https://github.com/NOAA-EMC/global-workflow/issues/5143) related to CI test failures due to new GitHub security policies. Reviewed multiple pull requests, providing comments and feedback to improve code quality.
+
+---
+
 ## Week of 7/13/2026-7/17/2026
 _Automatically maintained log of weekly GitHub activity._
 
@@ -18,7 +46,6 @@ _Automatically maintained log of weekly GitHub activity._
 | global-workflow (feature/no_pdy_dep branch) | Rename cycle_end to cycle_begin · Add a cycle_end script and a python ecflow tool for triggering past-due … · Actually use the python script |
 | global-workflow (fix/builds branch) | Cherry-pick multiple EE2-related and stability updates from develop and … |
 | global-workflow (fix/fsm_logs_and_triggers branch) | Fix undefined FSM array indexes and trigger on completion logs · Make less-verbose comments · Declare empty arrays and populate as target files are found |
-
 
 ### 💾 Work Summary
 Merged hotfix [#5131](https://github.com/NOAA-EMC/global-workflow/pull/5131) to adjust walltime settings for GAEAC6, enabling CI builds to complete while addressing head node issues. Removed references to ukmet and ecmwf in [#5111](https://github.com/NOAA-EMC/global-workflow/pull/5111) as part of ongoing cleanup efforts. Continued work in the global-workflow/dev/gfs.v17 branch, focusing on cherry-picking EE2-related updates and stability improvements. Addressed undefined FSM array indexes and completion log triggers in the global-workflow/fix/fsm_logs_and_triggers branch. Opened several issues, including [#5141](https://github.com/NOAA-EMC/global-workflow/issues/5141) regarding malformed wave bulletins and [#5124](https://github.com/NOAA-EMC/global-workflow/issues/5124) for undefined array indexes. Reviewed multiple PRs, providing feedback on improvements and bug fixes.
