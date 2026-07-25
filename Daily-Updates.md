@@ -1,3 +1,30 @@
+## July 24, 2026
+_Friday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5151](https://github.com/NOAA-EMC/global-workflow/pull/5151) | global-workflow | Remove GOES simulated imagery DBN alerts; enable DBN alerts in ecflow | 🟢 Open |
+| [#5142](https://github.com/NOAA-EMC/global-workflow/pull/5142) | global-workflow | (dev/gfs.v17) Updates for the auxiliary workflow | ⬜ Draft |
+
+### 🐛 Issues
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5152](https://github.com/NOAA-EMC/global-workflow/issues/5152) | global-workflow | (dev/gfs.v17) COMROOT is being set to ROTDIR and shouldn't be in operations `GFS v17 - GW Team` | 🟢 Open |
+| [#5002](https://github.com/NOAA-EMC/global-workflow/issues/5002) | global-workflow | (dev/gfs.v17) Rework the prep FSM job to trigger only when needed `GFS v17 - GW Team` | 🟢 Open |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/aux_update branch) | Even the gfs cycle needs to wait 12 hours · Make the XML optional · Update aux.yaml to a more official name |
+| global-workflow (fix/dbn branch) | Remove GOES simulated imagery DBN alerts · Set SENDDBN to YES by default |
+
+
+### 💾 Work Summary
+Removed GOES simulated imagery DBN alerts and enabled DBN alerts in ecflow in the global-workflow repository, addressing issues [#4785](https://github.com/NOAA-EMC/global-workflow/issues/4785) and [#4962](https://github.com/NOAA-EMC/global-workflow/issues/4962). Updated settings for the auxiliary workflow to align with current job requirements and establish test archives in PR [#5142](https://github.com/NOAA-EMC/global-workflow/pull/5142). Continued work on branch global-workflow/feature/aux_update, implementing a 12-hour wait for the gfs cycle, making XML optional, and updating aux.yaml to a more official name. Progressed on branch global-workflow/fix/dbn, which included setting SENDDBN to YES by default.
+
+---
+
 ## July 23, 2026
 _Thursday_
 
@@ -21,7 +48,6 @@ _Thursday_
 |---------------------|------------------|
 | global-workflow (dev/gfs.v17 branch) | Fix/workflow v17 (#72) |
 | global-workflow (feature/aux_update branch) | Move auxiliary workflow variables out of config.base · Fix tabbing · Delay the gdas steps further |
-
 
 ### 💾 Work Summary
 Merged multiple pull requests in the global-workflow repository, including [#72](https://github.com/DavidHuber-NOAA/global-workflow/pull/72) and [#69](https://github.com/DavidHuber-NOAA/global-workflow/pull/69), which focused on fixing workflow issues. Implemented a more secure pair of code analysis workflows in [#5149](https://github.com/NOAA-EMC/global-workflow/pull/5149), enhancing security by splitting workflows. Continued work on the branch global-workflow/dev/gfs.v17, addressing workflow v17 issues, and on global-workflow/feature/aux_update, which involved moving auxiliary workflow variables out of config.base, fixing tabbing, and delaying GDAS steps further. Opened new pull requests for ongoing updates, including [#5150](https://github.com/NOAA-EMC/global-workflow/pull/5150) and [#5142](https://github.com/NOAA-EMC/global-workflow/pull/5142).
