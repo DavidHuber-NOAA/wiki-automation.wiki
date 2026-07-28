@@ -1,3 +1,37 @@
+## July 27, 2026
+_Monday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5150](https://github.com/NOAA-EMC/global-workflow/pull/5150) | global-workflow | (dev/gfs.v17) Update code-checking workflows to security-compliant versions | 🟣 Merged |
+| [#5151](https://github.com/NOAA-EMC/global-workflow/pull/5151) | global-workflow | (dev/gfs.v17) Remove GOES simulated imagery DBN alerts; enable DBN alerts in ecflow | 🟢 Open |
+| [#5142](https://github.com/NOAA-EMC/global-workflow/pull/5142) | global-workflow | (dev/gfs.v17) Updates for the auxiliary workflow | ⬜ Draft |
+| [#5125](https://github.com/NOAA-EMC/global-workflow/pull/5125) | global-workflow | (dev/gfs.v17) Fix undefined FSM array indexes and trigger on completion logs | 🟢 Open |
+| [#5119](https://github.com/NOAA-EMC/global-workflow/pull/5119) | global-workflow | (dev/gfs.v17) Manage PDY in ecflow suite for near-real-time GFS runs | 🟢 Open |
+| [#5109](https://github.com/NOAA-EMC/global-workflow/pull/5109) | global-workflow | (dev/gfs.v17) Fix build failure detection in build_all.sh and generate_workflows.sh | 🟢 Open |
+| [#5154](https://github.com/NOAA-EMC/global-workflow/pull/5154) | global-workflow | (develop) Increase Hera's wallclock for the prep_emissions jobs | 🟢 Open |
+
+### 🐛 Issues
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4829](https://github.com/NOAA-EMC/global-workflow/issues/4829) | global-workflow | Multiple Branch Awareness in the MCP | ✅ Closed |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/aux_update branch) | (dev/gfs.v17) Update code-checking workflows to security-compliant versi… · Delete extra space · Spaces to tabs |
+| global-workflow (feature/no_pdy_dep branch) | (dev/gfs.v17) Update code-checking workflows to security-compliant versi… |
+| global-workflow (fix/builds branch) | (dev/gfs.v17) Update code-checking workflows to security-compliant versi… |
+| global-workflow (fix/dbn branch) | (dev/gfs.v17) Update code-checking workflows to security-compliant versi… · Enable DBN logging by default |
+| global-workflow (fix/fsm_logs_and_triggers branch) | (dev/gfs.v17) Update code-checking workflows to security-compliant versi… |
+
+
+### 💾 Work Summary
+Merged [#5150](https://github.com/NOAA-EMC/global-workflow/pull/5150) in global-workflow, updating code-checking workflows to security-compliant versions. Continued work on several open pull requests, including [#5151](https://github.com/NOAA-EMC/global-workflow/pull/5151) to remove GOES simulated imagery DBN alerts and enable DBN alerts in ecflow, and [#5142](https://github.com/NOAA-EMC/global-workflow/pull/5142) for updates to the auxiliary workflow. Addressed undefined FSM array indexes in [#5125](https://github.com/NOAA-EMC/global-workflow/pull/5125) and managed PDY in the ecflow suite for near-real-time GFS runs in [#5119](https://github.com/NOAA-EMC/global-workflow/pull/5119). Increased wallclock for prep_emissions jobs in [#5154](https://github.com/NOAA-EMC/global-workflow/pull/5154). Progressed work on branches global-workflow/feature/aux_update, global-workflow/feature/no_pdy_dep, global-workflow/fix/builds, global-workflow/fix/dbn, and global-workflow/fix/fsm_logs_and_triggers.
+
+---
+
 ## July 24, 2026
 _Friday_
 
@@ -18,7 +52,6 @@ _Friday_
 |---------------------|------------------|
 | global-workflow (feature/aux_update branch) | Even the gfs cycle needs to wait 12 hours · Make the XML optional · Update aux.yaml to a more official name |
 | global-workflow (fix/dbn branch) | Remove GOES simulated imagery DBN alerts · Set SENDDBN to YES by default |
-
 
 ### 💾 Work Summary
 Removed GOES simulated imagery DBN alerts and enabled DBN alerts in ecflow in the global-workflow repository, addressing issues [#4785](https://github.com/NOAA-EMC/global-workflow/issues/4785) and [#4962](https://github.com/NOAA-EMC/global-workflow/issues/4962). Updated settings for the auxiliary workflow to align with current job requirements and establish test archives in PR [#5142](https://github.com/NOAA-EMC/global-workflow/pull/5142). Continued work on branch global-workflow/feature/aux_update, implementing a 12-hour wait for the gfs cycle, making XML optional, and updating aux.yaml to a more official name. Progressed on branch global-workflow/fix/dbn, which included setting SENDDBN to YES by default.
