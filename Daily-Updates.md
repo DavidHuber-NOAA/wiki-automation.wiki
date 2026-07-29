@@ -1,3 +1,46 @@
+## July 28, 2026
+_Tuesday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5154](https://github.com/NOAA-EMC/global-workflow/pull/5154) | global-workflow | (develop) Increase Hera's wallclock for the prep_emissions jobs | 🟣 Merged |
+| [#5151](https://github.com/NOAA-EMC/global-workflow/pull/5151) | global-workflow | (dev/gfs.v17) Remove GOES simulated imagery DBN alerts; enable DBN alerts in ecflow | 🟣 Merged |
+| [#5125](https://github.com/NOAA-EMC/global-workflow/pull/5125) | global-workflow | (dev/gfs.v17) Fix undefined FSM array indexes and trigger on completion logs | 🟣 Merged |
+| [#5109](https://github.com/NOAA-EMC/global-workflow/pull/5109) | global-workflow | (dev/gfs.v17) Fix build failure detection in build_all.sh and generate_workflows.sh | 🟣 Merged |
+| [#5142](https://github.com/NOAA-EMC/global-workflow/pull/5142) | global-workflow | (dev/gfs.v17) Updates for the auxiliary workflow | ⬜ Draft |
+
+### 🐛 Issues
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5165](https://github.com/NOAA-EMC/global-workflow/issues/5165) | global-workflow | (dev/gfs.v17) [EE2] Stale NWGES comment, dev/debug toggles, and hardcoded-email dead code | 🟢 Open |
+| [#5164](https://github.com/NOAA-EMC/global-workflow/issues/5164) | global-workflow | (dev/gfs.v17) [EE2] ecflow_client child commands not consistently guarded by SENDECF `GFS v17 - GW Team` | 🟢 Open |
+| [#5163](https://github.com/NOAA-EMC/global-workflow/issues/5163) | global-workflow | (dev/gfs.v17) [EE2] SENDCOM is defined but never honored; copies to $COMOUT are unconditional `GFS v17 - GW Team` | 🟢 Open |
+| [#5162](https://github.com/NOAA-EMC/global-workflow/issues/5162) | global-workflow | (dev/gfs.v17) [EE2] Script cleanup and compliance `GFS v17 - GW Team` | 🟢 Open |
+| [#5161](https://github.com/NOAA-EMC/global-workflow/issues/5161) | global-workflow | (dev/gfs.v17) [EE2] Remove dead/commented code and burn down TODO/FIXME markers `GFS v17 - GW Team` | 🟢 Open |
+| [#5160](https://github.com/NOAA-EMC/global-workflow/issues/5160) | global-workflow | (dev/gfs.v17) [EE2] Standardize Python/Perl interpreters `GFS v17 - GW Team` | 🟢 Open |
+| [#5159](https://github.com/NOAA-EMC/global-workflow/issues/5159) | global-workflow | (dev/gfs.v17) [EE2] Fix ush file-naming: extensionless Python scripts and uppercase names `GFS v17 - GW Team` | 🟢 Open |
+| [#5158](https://github.com/NOAA-EMC/global-workflow/issues/5158) | global-workflow | (dev/gfs.v17) EE2: Remove non-ascii characters from scripts `GFS v17 - GW Team` | 🟢 Open |
+| [#5157](https://github.com/NOAA-EMC/global-workflow/issues/5157) | global-workflow | (dev/gfs.v17) Update HOMENHC references in the syndat_qc scripts | 🟢 Open |
+| [#5124](https://github.com/NOAA-EMC/global-workflow/issues/5124) | global-workflow | (dev/gfs.v17) Undefined array indexes in exglobal_fsm.sh `GFS v17 - GW Team` | ✅ Closed |
+| [#5080](https://github.com/NOAA-EMC/global-workflow/issues/5080) | global-workflow | (dev/gfs.v17) build_all.sh and generate_workflows.sh sometimes fails to fail properly `GFS v17 - GW Team` | ✅ Closed |
+| [#5052](https://github.com/NOAA-EMC/global-workflow/issues/5052) | global-workflow | (dev/gfs.v17) Remove references to config.com `GFS v17 - GW Team` | ✅ Closed |
+| [#4900](https://github.com/NOAA-EMC/global-workflow/issues/4900) | global-workflow | Remove features not needed (or unusable) in production | ✅ Closed |
+| [#4825](https://github.com/NOAA-EMC/global-workflow/issues/4825) | global-workflow | (dev/gfs.v17) Remove hard-coded paths from package `ee2` | ✅ Closed |
+| [#4822](https://github.com/NOAA-EMC/global-workflow/issues/4822) | global-workflow | (dev/gfs.v17) Develop a forecast manager for the global workflow `GFS v17 - GW Team` | ✅ Closed |
+| [#4773](https://github.com/NOAA-EMC/global-workflow/issues/4773) | global-workflow | Remove extraneous directory separators (i.e. `//`) from paths as much as possible `ee2` | 🟢 Open |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (feature/aux_update branch) | (dev/gfs.v17) Fix undefined FSM array indexes and trigger on completion … · (dev/gfs.v17) Remove GOES simulated imagery DBN alerts; enable DBN alert… · (dev/gfs.v17) Fix build failure detection in build_all.sh and generate_w… |
+
+
+### 💾 Work Summary
+Merged several pull requests in the global-workflow repository, addressing critical issues such as increasing Hera's wallclock for the prep_emissions jobs to prevent timeouts and removing obsolete DBN alerts for retired products. Resolved undefined FSM array index issues and improved build failure detection in scripts, ensuring more reliable execution. Continued work on the branch global-workflow/feature/aux_update, implementing updates for the auxiliary workflow to align job execution with current requirements and establish test archives. This collective effort aimed to enhance the robustness and functionality of the workflows within the global-workflow project.
+
+---
+
 ## July 27, 2026
 _Monday_
 
@@ -25,7 +68,6 @@ _Monday_
 | global-workflow (fix/builds branch) | (dev/gfs.v17) Update code-checking workflows to security-compliant versi… |
 | global-workflow (fix/dbn branch) | (dev/gfs.v17) Update code-checking workflows to security-compliant versi… · Enable DBN logging by default |
 | global-workflow (fix/fsm_logs_and_triggers branch) | (dev/gfs.v17) Update code-checking workflows to security-compliant versi… |
-
 
 ### 💾 Work Summary
 Merged [#5150](https://github.com/NOAA-EMC/global-workflow/pull/5150) in global-workflow, updating code-checking workflows to security-compliant versions. Continued work on several open pull requests, including [#5151](https://github.com/NOAA-EMC/global-workflow/pull/5151) to remove GOES simulated imagery DBN alerts and enable DBN alerts in ecflow, and [#5142](https://github.com/NOAA-EMC/global-workflow/pull/5142) for updates to the auxiliary workflow. Addressed undefined FSM array indexes in [#5125](https://github.com/NOAA-EMC/global-workflow/pull/5125) and managed PDY in the ecflow suite for near-real-time GFS runs in [#5119](https://github.com/NOAA-EMC/global-workflow/pull/5119). Increased wallclock for prep_emissions jobs in [#5154](https://github.com/NOAA-EMC/global-workflow/pull/5154). Progressed work on branches global-workflow/feature/aux_update, global-workflow/feature/no_pdy_dep, global-workflow/fix/builds, global-workflow/fix/dbn, and global-workflow/fix/fsm_logs_and_triggers.
