@@ -1,3 +1,31 @@
+## July 29, 2026
+_Wednesday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5142](https://github.com/NOAA-EMC/global-workflow/pull/5142) | global-workflow | (dev/gfs.v17) Updates for the auxiliary workflow | 🟢 Open |
+
+### 🐛 Issues
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5152](https://github.com/NOAA-EMC/global-workflow/issues/5152) | global-workflow | (dev/gfs.v17) COMROOT is being set to ROTDIR and shouldn't be in operations `GFS v17 - GW Team` | 🟢 Open |
+| [#4773](https://github.com/NOAA-EMC/global-workflow/issues/4773) | global-workflow | Remove extraneous directory separators (i.e. `//`) from paths as much as possible `ee2` | 🟢 Open |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| ufsatm (diagnostic/dump_restarts branch) | Write restarts after IAU · Write restarts after initialization |
+| global-workflow (feature/aux_update branch) | Missed an SDATE:- |
+| global-workflow (feature/diagnostic_dumps branch) | Simplify the workflow to enable faster ecflow tests of the gfs forecast · Update ufs model hash to include diagnostic dumps |
+| ufs-weather-model (diagnostic/dump_restarts branch) | Add restart dumping diagnostics |
+
+
+### 💾 Work Summary
+Updated settings for the auxiliary workflow in the global-workflow repository through the open pull request [#5142](https://github.com/NOAA-EMC/global-workflow/pull/5142) to align with current job execution requirements and establish test archives. Addressed a missed SDATE in the branch global-workflow/feature/aux_update. Continued work on the branch ufsatm/diagnostic/dump_restarts to implement restart dumping after IAU and initialization. Simplified the workflow in the branch global-workflow/feature/diagnostic_dumps to enable faster ecflow tests of the GFS forecast and updated the UFS model hash to include diagnostic dumps. Added restart dumping diagnostics in the branch ufs-weather-model/diagnostic/dump_restarts.
+
+---
+
 ## July 28, 2026
 _Tuesday_
 
@@ -34,7 +62,6 @@ _Tuesday_
 | Repository (branch) | Work Description |
 |---------------------|------------------|
 | global-workflow (feature/aux_update branch) | (dev/gfs.v17) Fix undefined FSM array indexes and trigger on completion … · (dev/gfs.v17) Remove GOES simulated imagery DBN alerts; enable DBN alert… · (dev/gfs.v17) Fix build failure detection in build_all.sh and generate_w… |
-
 
 ### 💾 Work Summary
 Merged several pull requests in the global-workflow repository, addressing critical issues such as increasing Hera's wallclock for the prep_emissions jobs to prevent timeouts and removing obsolete DBN alerts for retired products. Resolved undefined FSM array index issues and improved build failure detection in scripts, ensuring more reliable execution. Continued work on the branch global-workflow/feature/aux_update, implementing updates for the auxiliary workflow to align job execution with current requirements and establish test archives. This collective effort aimed to enhance the robustness and functionality of the workflows within the global-workflow project.
