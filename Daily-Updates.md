@@ -1,3 +1,41 @@
+## July 30, 2026
+_Thursday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5182](https://github.com/NOAA-EMC/global-workflow/pull/5182) | global-workflow | (develop) Use ROTDIR when constructing temporary DATAROOT paths | 🟢 Open |
+| [#5181](https://github.com/NOAA-EMC/global-workflow/pull/5181) | global-workflow | (dev/gfs.v17) Remove COMROOT declarations from the workflow | 🟢 Open |
+| [#5180](https://github.com/NOAA-EMC/global-workflow/pull/5180) | global-workflow | (dev/gfs.v17) Disable UFS DA tests on Hera and Ursa | 🟢 Open |
+| [#5142](https://github.com/NOAA-EMC/global-workflow/pull/5142) | global-workflow | (dev/gfs.v17) Updates for the auxiliary workflow | 🟢 Open |
+
+### 🐛 Issues
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5188](https://github.com/NOAA-EMC/global-workflow/issues/5188) | global-workflow | Perform a parallel copy into DATA when running the forecast | 🟢 Open |
+| [#5186](https://github.com/NOAA-EMC/global-workflow/issues/5186) | global-workflow | (dev/gfs.v17) [EE2] Remove full paths to commands `GFS v17 - GW Team` | 🟢 Open |
+| [#5185](https://github.com/NOAA-EMC/global-workflow/issues/5185) | global-workflow | (dev/gfs.v17) Create a launcher script to set up an ecflow workflow on WCOSS2 | 🟢 Open |
+| [#5184](https://github.com/NOAA-EMC/global-workflow/issues/5184) | global-workflow | (dev/gfs.v17) [EE2] Add SECONDS to PS4 `GFS v17 - GW Team` | 🟢 Open |
+| [#5178](https://github.com/NOAA-EMC/global-workflow/issues/5178) | global-workflow | (dev/gfs.v17) C96C48_ufsgsi_hybatmDA and C96C48_ufs_hybatmDA tests fail on Ursa | 🟢 Open |
+| [#4773](https://github.com/NOAA-EMC/global-workflow/issues/4773) | global-workflow | Remove extraneous directory separators (i.e. `//`) from paths as much as possible `ee2` | 🟢 Open |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| ufsatm (diagnostic/dump_restarts_attempt2 branch) | Add diagnostic dumps · Add missing line continuation |
+| global-workflow (feature/aux_update branch) | Remove SDATE references from config.base |
+| global-workflow (feature/diagnostic_dumps branch) | Add corrected diagnostic dump |
+| global-workflow (feature/no_comroot branch) | Remove COMROOT declarations from the workflow |
+| global-workflow (feature/rotdir_dataroot branch) | Use ROTDIR when constructing temporary DATAROOT paths |
+| global-workflow (hotfix/disable_ufs_tests branch) | Disable UFS DA tests on Hera and Ursa |
+| ufs-weather-model (diagnostic/dump_restarts branch) | Add corrected diagnostic dump |
+
+
+### 💾 Work Summary
+Pull request activity centred on: [#5182](https://github.com/NOAA-EMC/global-workflow/pull/5182) (develop) Use ROTDIR when constructing temporary DATAROOT pa; [#5181](https://github.com/NOAA-EMC/global-workflow/pull/5181) (dev/gfs.v17) Remove COMROOT declarations from the workflow; [#5180](https://github.com/NOAA-EMC/global-workflow/pull/5180) (dev/gfs.v17) Disable UFS DA tests on Hera and Ursa. Commit work included: [global-workflow]: Use ROTDIR when constructing temporary DATAROOT paths; [global-workflow]: Remove COMROOT declarations from the workflow; [global-workflow]: Disable UFS DA tests on Hera and Ursa; [global-workflow]: Remove SDATE references from config.base. In-progress work: Add diagnostic dumps; Add missing line continuation; Remove SDATE references from config.base; Add corrected diagnostic dump.
+
+---
+
 ## July 29, 2026
 _Wednesday_
 
@@ -19,7 +57,6 @@ _Wednesday_
 | global-workflow (feature/aux_update branch) | Missed an SDATE:- |
 | global-workflow (feature/diagnostic_dumps branch) | Simplify the workflow to enable faster ecflow tests of the gfs forecast · Update ufs model hash to include diagnostic dumps |
 | ufs-weather-model (diagnostic/dump_restarts branch) | Add restart dumping diagnostics |
-
 
 ### 💾 Work Summary
 Updated settings for the auxiliary workflow in the global-workflow repository through the open pull request [#5142](https://github.com/NOAA-EMC/global-workflow/pull/5142) to align with current job execution requirements and establish test archives. Addressed a missed SDATE in the branch global-workflow/feature/aux_update. Continued work on the branch ufsatm/diagnostic/dump_restarts to implement restart dumping after IAU and initialization. Simplified the workflow in the branch global-workflow/feature/diagnostic_dumps to enable faster ecflow tests of the GFS forecast and updated the UFS model hash to include diagnostic dumps. Added restart dumping diagnostics in the branch ufs-weather-model/diagnostic/dump_restarts.
