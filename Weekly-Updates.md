@@ -1,3 +1,42 @@
+## Week of 7/27/2026-7/31/2026
+_Automatically maintained log of weekly GitHub activity._
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5154](https://github.com/NOAA-EMC/global-workflow/pull/5154) | global-workflow | (develop) Increase Hera's wallclock for the prep_emissions jobs | 🟣 Merged |
+| [#5151](https://github.com/NOAA-EMC/global-workflow/pull/5151) | global-workflow | (dev/gfs.v17) Remove GOES simulated imagery DBN alerts; enable DBN alerts in ecflow | 🟣 Merged |
+| [#5150](https://github.com/NOAA-EMC/global-workflow/pull/5150) | global-workflow | (dev/gfs.v17) Update code-checking workflows to security-compliant versions | 🟣 Merged |
+| [#5125](https://github.com/NOAA-EMC/global-workflow/pull/5125) | global-workflow | (dev/gfs.v17) Fix undefined FSM array indexes and trigger on completion logs | 🟣 Merged |
+| [#5109](https://github.com/NOAA-EMC/global-workflow/pull/5109) | global-workflow | (dev/gfs.v17) Fix build failure detection in build_all.sh and generate_workflows.sh | 🟣 Merged |
+| [#5182](https://github.com/NOAA-EMC/global-workflow/pull/5182) | global-workflow | (develop) Use ROTDIR when constructing temporary DATAROOT paths | 🟢 Open |
+| [#5181](https://github.com/NOAA-EMC/global-workflow/pull/5181) | global-workflow | (dev/gfs.v17) Remove COMROOT declarations from the workflow | 🟢 Open |
+| [#5180](https://github.com/NOAA-EMC/global-workflow/pull/5180) | global-workflow | (dev/gfs.v17) Disable UFS DA tests on Hera and Ursa | 🟢 Open |
+| [#5142](https://github.com/NOAA-EMC/global-workflow/pull/5142) | global-workflow | (dev/gfs.v17) Updates for the auxiliary workflow | 🟢 Open |
+| [#5119](https://github.com/NOAA-EMC/global-workflow/pull/5119) | global-workflow | (dev/gfs.v17) Manage PDY in ecflow suite for near-real-time GFS runs | 🟢 Open |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| ufsatm (diagnostic/dump_restarts_attempt2 branch) | Add diagnostic dumps · Add missing line continuation |
+| ufsatm (diagnostic/dump_restarts branch) | Write restarts after IAU · Write restarts after initialization |
+| global-workflow (feature/aux_update branch) | (dev/gfs.v17) Update code-checking workflows to security-compliant versi… · Delete extra space · Spaces to tabs |
+| global-workflow (feature/diagnostic_dumps branch) | (dev/gfs.v17) Update code-checking workflows to security-compliant versi… · (dev/gfs.v17) Fix undefined FSM array indexes and trigger on completion … · (dev/gfs.v17) Remove GOES simulated imagery DBN alerts; enable DBN alert… |
+| global-workflow (feature/no_comroot branch) | (dev/gfs.v17) Update code-checking workflows to security-compliant versi… · (dev/gfs.v17) Fix undefined FSM array indexes and trigger on completion … · (dev/gfs.v17) Remove GOES simulated imagery DBN alerts; enable DBN alert… |
+| global-workflow (feature/no_pdy_dep branch) | (dev/gfs.v17) Update code-checking workflows to security-compliant versi… · (dev/gfs.v17) Fix undefined FSM array indexes and trigger on completion … · (dev/gfs.v17) Remove GOES simulated imagery DBN alerts; enable DBN alert… |
+| global-workflow (feature/rotdir_dataroot branch) | (develop) Increase Hera's wallclock for the prep_emissions jobs (#5154) · Use ROTDIR when constructing temporary DATAROOT paths |
+| global-workflow (fix/builds branch) | (dev/gfs.v17) Update code-checking workflows to security-compliant versi… |
+| global-workflow (fix/dbn branch) | (dev/gfs.v17) Update code-checking workflows to security-compliant versi… · Enable DBN logging by default |
+| global-workflow (fix/fsm_logs_and_triggers branch) | (dev/gfs.v17) Update code-checking workflows to security-compliant versi… |
+| global-workflow (hotfix/disable_ufs_tests branch) | (dev/gfs.v17) Update code-checking workflows to security-compliant versi… · (dev/gfs.v17) Fix undefined FSM array indexes and trigger on completion … · (dev/gfs.v17) Remove GOES simulated imagery DBN alerts; enable DBN alert… |
+| ufs-weather-model (diagnostic/dump_restarts branch) | Add restart dumping diagnostics · Add corrected diagnostic dump |
+
+
+### 💾 Work Summary
+This week's work covered: [#5154](https://github.com/NOAA-EMC/global-workflow/pull/5154) (develop) Increase Hera's wallclock for the prep_emissions j; [#5151](https://github.com/NOAA-EMC/global-workflow/pull/5151) (dev/gfs.v17) Remove GOES simulated imagery DBN alerts; enab; [#5150](https://github.com/NOAA-EMC/global-workflow/pull/5150) (dev/gfs.v17) Update code-checking workflows to security-com. Commit work included: [global-workflow]: (develop) Increase Hera's wallclock for the prep_emissions jobs (#5154); [global-workflow]: Use ROTDIR when constructing temporary DATAROOT paths; [global-workflow]: (dev/gfs.v17) Update code-checking workflows to security-compliant versions (#5150); [global-workflow]: (dev/gfs.v17) Fix undefined FSM array indexes and trigger on completion logs (#5125). In-progress work: Add diagnostic dumps; Add missing line continuation; Write restarts after IAU. Issues opened: [#5188](https://github.com/NOAA-EMC/global-workflow/issues/5188) Perform a parallel copy into DATA when running the forecast; [#5186](https://github.com/NOAA-EMC/global-workflow/issues/5186) (dev/gfs.v17) [EE2] Remove full paths to commands; [#5185](https://github.com/NOAA-EMC/global-workflow/issues/5185) (dev/gfs.v17) Create a launcher script to set up an ecflow w. PRs reviewed: [#5134]() ; [#5155](https://github.com/NOAA-EMC/global-workflow/pull/5155) (develop) Update marineanalysis rundirs to include $RUN  (#4; [#5171](https://github.com/NOAA-EMC/global-workflow/pull/5171) (dev/gfsv17) remove // from gfs_bfr2gpk.sh . Overall, 5 PRs merged and 5 PRs open with commits across global-workflow.
+
+---
+
 ## Week of 7/20/2026-7/24/2026
 _Automatically maintained log of weekly GitHub activity._
 
@@ -19,7 +58,6 @@ _Automatically maintained log of weekly GitHub activity._
 | global-workflow (dev/gfs.v17 branch) | Fix/workflow v17 (#72) |
 | global-workflow (feature/aux_update branch) | Create the archive directory if it doesn't already exist · Update paths and dates for auxiliary workflow · Define DO_GSI_ANLSTAT |
 | global-workflow (fix/dbn branch) | Remove GOES simulated imagery DBN alerts · Set SENDDBN to YES by default |
-
 
 ### 💾 Work Summary
 Merged several pull requests in the global-workflow repository, including updates to enhance security in code analysis workflows and fixes for workflow version 17. Continued work in the branch global-workflow/dev/gfs.v17 focused on fixing workflow issues. In the branch global-workflow/feature/aux_update, tasks included creating an archive directory, updating paths and dates for the auxiliary workflow, and defining DO_GSI_ANLSTAT. Addressed issues by opening [#5152](https://github.com/NOAA-EMC/global-workflow/issues/5152) regarding COMROOT settings and [#5143](https://github.com/NOAA-EMC/global-workflow/issues/5143) related to CI test failures due to new GitHub security policies. Reviewed multiple pull requests, providing comments and feedback to improve code quality.
