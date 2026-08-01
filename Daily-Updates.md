@@ -1,3 +1,17 @@
+## July 31, 2026
+_Friday_
+
+### 🔀 Pull Requests
+_No pull request activity for this date._
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 💾 Work Summary
+_No activity recorded for July 31, 2026._
+
+---
+
 ## July 30, 2026
 _Thursday_
 
@@ -29,7 +43,6 @@ _Thursday_
 | global-workflow (feature/rotdir_dataroot branch) | Use ROTDIR when constructing temporary DATAROOT paths |
 | global-workflow (hotfix/disable_ufs_tests branch) | Disable UFS DA tests on Hera and Ursa |
 | ufs-weather-model (diagnostic/dump_restarts branch) | Add corrected diagnostic dump |
-
 
 ### 💾 Work Summary
 Pull request activity centred on: [#5182](https://github.com/NOAA-EMC/global-workflow/pull/5182) (develop) Use ROTDIR when constructing temporary DATAROOT pa; [#5181](https://github.com/NOAA-EMC/global-workflow/pull/5181) (dev/gfs.v17) Remove COMROOT declarations from the workflow; [#5180](https://github.com/NOAA-EMC/global-workflow/pull/5180) (dev/gfs.v17) Disable UFS DA tests on Hera and Ursa. Commit work included: [global-workflow]: Use ROTDIR when constructing temporary DATAROOT paths; [global-workflow]: Remove COMROOT declarations from the workflow; [global-workflow]: Disable UFS DA tests on Hera and Ursa; [global-workflow]: Remove SDATE references from config.base. In-progress work: Add diagnostic dumps; Add missing line continuation; Remove SDATE references from config.base; Add corrected diagnostic dump.
