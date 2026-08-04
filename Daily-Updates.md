@@ -1,3 +1,34 @@
+## August 3, 2026
+_Monday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5191](https://github.com/NOAA-EMC/global-workflow/pull/5191) | global-workflow | (dev/gfs.v17) [EE2] Explicitly add `set -x` to the top of all ex-scripts and log seconds | 🟢 Open |
+
+### 🐛 Issues
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5190](https://github.com/NOAA-EMC/global-workflow/issues/5190) | global-workflow | (dev/gfs.v17) GDAS CICE products not written to COM correctly | 🟢 Open |
+| [#5184](https://github.com/NOAA-EMC/global-workflow/issues/5184) | global-workflow | (dev/gfs.v17) [EE2] Add SECONDS to PS4 `GFS v17 - GW Team` | ✅ Closed |
+| [#5163](https://github.com/NOAA-EMC/global-workflow/issues/5163) | global-workflow | (dev/gfs.v17) [EE2] Update COM-copying control variables (e.g. `copy_back`) to the standard `SENDCOM` control `GFS v17 - GW Team` | 🟢 Open |
+| [#5162](https://github.com/NOAA-EMC/global-workflow/issues/5162) | global-workflow | (dev/gfs.v17) [EE2] Script cleanup and compliance `GFS v17 - GW Team` | 🟢 Open |
+| [#4773](https://github.com/NOAA-EMC/global-workflow/issues/4773) | global-workflow | Remove extraneous directory separators (i.e. `//`) from paths as much as possible `ee2` | 🟢 Open |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| ufsatm (diagnostic/dump_restarts_v3 branch) | Diagnostic restart dumps via frestart schedule |
+| global-workflow (feature/diagnostic_dumps branch) | Fix diagnostic restarts |
+| global-workflow (fix/seconds branch) | Add set -x to all ex-scripts · Add seconds to PS4 · Trace the manager jobs explicitly as well |
+| ufs-weather-model (diagnostic/dump_restarts branch) | Fix diagnostic restart dumps |
+
+
+### 💾 Work Summary
+Pull request activity centred on: [#5191](https://github.com/NOAA-EMC/global-workflow/pull/5191) (dev/gfs.v17) [EE2] Explicitly add `set -x` to the top of al. Commit work included: [global-workflow]: Add set -x to all ex-scripts; [global-workflow]: Add seconds to PS4; [global-workflow]: Trace the manager jobs explicitly as well; [global-workflow]: Use bin/bash instead of env bash. In-progress work: Diagnostic restart dumps via frestart schedule; Fix diagnostic restarts; Add set -x to all ex-scripts; Add seconds to PS4.
+
+---
+
 ## July 31, 2026
 _Friday_
 
