@@ -1,3 +1,35 @@
+## Week of 8/3/2026-8/7/2026
+_Automatically maintained log of weekly GitHub activity._
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#5191](https://github.com/NOAA-EMC/global-workflow/pull/5191) | global-workflow | (dev/gfs.v17) [EE2] Explicitly add `set -x` to the top of all ex-scripts and log seconds | 🟣 Merged |
+| [#5181](https://github.com/NOAA-EMC/global-workflow/pull/5181) | global-workflow | (dev/gfs.v17) Remove COMROOT declarations from the workflow | 🟣 Merged |
+| [#5180](https://github.com/NOAA-EMC/global-workflow/pull/5180) | global-workflow | (dev/gfs.v17) Disable UFS DA tests on Hera and Ursa | 🟣 Merged |
+| [#5142](https://github.com/NOAA-EMC/global-workflow/pull/5142) | global-workflow | (dev/gfs.v17) Updates for the auxiliary workflow | 🟣 Merged |
+| [#5206](https://github.com/NOAA-EMC/global-workflow/pull/5206) | global-workflow | (dev/gfs.v17) Remove most full paths from dev/gfs.v17 scripts | ⬜ Draft |
+| [#5205](https://github.com/NOAA-EMC/global-workflow/pull/5205) | global-workflow | (dev/gfs.v17) Remove non-ascii characters | 🟢 Open |
+| [#5119](https://github.com/NOAA-EMC/global-workflow/pull/5119) | global-workflow | (dev/gfs.v17) Manage PDY in ecflow suite for near-real-time GFS runs | ⬜ Draft |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| ufsatm (diagnostic/dump_restarts_v3 branch) | Diagnostic restart dumps via frestart schedule |
+| global-workflow (feature/aux_update branch) | Add missing DO_ANLSTAT variable to archiving |
+| global-workflow (feature/diagnostic_dumps branch) | Fix diagnostic restarts |
+| global-workflow (feature/no_pdy_dep branch) | (dev/gfs.v17) Updates for the auxiliary workflow (#5142) · (dev/gfs.v17) Remove COMROOT declarations from the workflow (#5181) · (dev/gfs.v17) [EE2] Explicitly add `set -x` to the top of all ex-scripts… |
+| global-workflow (feature/remove_non_ascii branch) | (dev/gfs.v17) Updates for the auxiliary workflow (#5142) · (dev/gfs.v17) Remove COMROOT declarations from the workflow (#5181) · (dev/gfs.v17) [EE2] Explicitly add `set -x` to the top of all ex-scripts… |
+| global-workflow (fix/full-path branch) | (dev/gfs.v17) Updates for the auxiliary workflow (#5142) · (dev/gfs.v17) Remove COMROOT declarations from the workflow (#5181) · (dev/gfs.v17) [EE2] Explicitly add `set -x` to the top of all ex-scripts… |
+| global-workflow (fix/seconds branch) | Add set -x to all ex-scripts · Add seconds to PS4 · Trace the manager jobs explicitly as well |
+| ufs-weather-model (diagnostic/dump_restarts branch) | Fix diagnostic restart dumps |
+
+
+### 💾 Work Summary
+This week's work covered: [#5191](https://github.com/NOAA-EMC/global-workflow/pull/5191) (dev/gfs.v17) [EE2] Explicitly add `set -x` to the top of al; [#5181](https://github.com/NOAA-EMC/global-workflow/pull/5181) (dev/gfs.v17) Remove COMROOT declarations from the workflow; [#5180](https://github.com/NOAA-EMC/global-workflow/pull/5180) (dev/gfs.v17) Disable UFS DA tests on Hera and Ursa. Commit work included: [global-workflow]: (dev/gfs.v17) Updates for the auxiliary workflow (#5142); [global-workflow]: (dev/gfs.v17) Remove COMROOT declarations from the workflow (#5181); [global-workflow]: (dev/gfs.v17) [EE2] Explicitly add `set -x` to the top of all ex-scripts and log seconds (#5191); [global-workflow]: (dev/gfs.v17) Disable UFS DA tests on Hera and Ursa (#5180). In-progress work: Diagnostic restart dumps via frestart schedule; Add missing DO_ANLSTAT variable to archiving; Fix diagnostic restarts. Issues opened: [#5204](https://github.com/NOAA-EMC/global-workflow/issues/5204) (dev/gfs.v17) Remove dead code from sorc/ scripts (link_work; [#5203](https://github.com/NOAA-EMC/global-workflow/issues/5203) Remove make_ntc_bull.pl from the workflow; [#5190](https://github.com/NOAA-EMC/global-workflow/issues/5190) (dev/gfs.v17) GDAS CICE products not written to COM correctl. PRs reviewed: [#5205]() ; [#5132](https://github.com/NOAA-EMC/global-workflow/pull/5132) (dev/gfs.v17) Remove tropical cyclone relocation from the tr; [#5156](https://github.com/NOAA-EMC/global-workflow/pull/5156) [dev/gfs.v17] Production module update 2: New ve and update . Overall, 4 PRs merged and 3 PRs open with commits across global-workflow.
+
+---
+
 ## Week of 7/27/2026-7/31/2026
 _Automatically maintained log of weekly GitHub activity._
 
@@ -30,7 +62,6 @@ _Automatically maintained log of weekly GitHub activity._
 | global-workflow (fix/fsm_logs_and_triggers branch) | (dev/gfs.v17) Update code-checking workflows to security-compliant versi… |
 | global-workflow (hotfix/disable_ufs_tests branch) | (dev/gfs.v17) Update code-checking workflows to security-compliant versi… · (dev/gfs.v17) Fix undefined FSM array indexes and trigger on completion … · (dev/gfs.v17) Remove GOES simulated imagery DBN alerts; enable DBN alert… |
 | ufs-weather-model (diagnostic/dump_restarts branch) | Add restart dumping diagnostics · Add corrected diagnostic dump |
-
 
 ### 💾 Work Summary
 This week's work covered: [#5154](https://github.com/NOAA-EMC/global-workflow/pull/5154) (develop) Increase Hera's wallclock for the prep_emissions j; [#5151](https://github.com/NOAA-EMC/global-workflow/pull/5151) (dev/gfs.v17) Remove GOES simulated imagery DBN alerts; enab; [#5150](https://github.com/NOAA-EMC/global-workflow/pull/5150) (dev/gfs.v17) Update code-checking workflows to security-com. Commit work included: [global-workflow]: (develop) Increase Hera's wallclock for the prep_emissions jobs (#5154); [global-workflow]: Use ROTDIR when constructing temporary DATAROOT paths; [global-workflow]: (dev/gfs.v17) Update code-checking workflows to security-compliant versions (#5150); [global-workflow]: (dev/gfs.v17) Fix undefined FSM array indexes and trigger on completion logs (#5125). In-progress work: Add diagnostic dumps; Add missing line continuation; Write restarts after IAU. Issues opened: [#5188](https://github.com/NOAA-EMC/global-workflow/issues/5188) Perform a parallel copy into DATA when running the forecast; [#5186](https://github.com/NOAA-EMC/global-workflow/issues/5186) (dev/gfs.v17) [EE2] Remove full paths to commands; [#5185](https://github.com/NOAA-EMC/global-workflow/issues/5185) (dev/gfs.v17) Create a launcher script to set up an ecflow w. PRs reviewed: [#5134]() ; [#5155](https://github.com/NOAA-EMC/global-workflow/pull/5155) (develop) Update marineanalysis rundirs to include $RUN  (#4; [#5171](https://github.com/NOAA-EMC/global-workflow/pull/5171) (dev/gfsv17) remove // from gfs_bfr2gpk.sh . Overall, 5 PRs merged and 5 PRs open with commits across global-workflow.
